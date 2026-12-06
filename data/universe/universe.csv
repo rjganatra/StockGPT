@@ -6,7 +6,7 @@ symbol,company_name,series,isin,sector,industry
 3MINDIA,3M India Limited,EQ,INE470A01017,Industrials,Conglomerates
 3PLAND,3P Land Holdings Limited,EQ,INE105C01023,Real Estate,Real Estate Services
 5PAISA,5Paisa Capital Limited,EQ,INE618L01018,Financial Services,Capital Markets
-63MOONS,63 moons technologies limited,EQ,INE111B01023,Technology,Software - Application
+63MOONS,63 moons technologies limited,EQ,INE111B01023,Unknown,Unknown
 A2ZINFRA,A2Z Infra Engineering Limited,EQ,INE619I01012,Industrials,Engineering & Construction
 AAATECH,AAA Technologies Limited,EQ,INE0D0U01013,Technology,Information Technology Services
 AADHARHFC,Aadhar Housing Finance Limited,EQ,INE883F01010,Financial Services,Mortgage Finance
@@ -23,10 +23,10 @@ AARVI,Aarvi Encon Limited,EQ,INE754X01016,Industrials,Staffing & Employment Serv
 AASTHA,Aastha Spintex Limited,EQ,INE2FMX01012,Consumer Cyclical,Textile Manufacturing
 AAVAS,Aavas Financiers Limited,EQ,INE216P01012,Financial Services,Mortgage Finance
 ABANSENT,Abans Enterprises Limited,EQ,INE365O01028,Financial Services,Capital Markets
-ABB,ABB India Limited,EQ,INE117A01022,Industrials,Specialty Industrial Machinery
+ABB,ABB India Limited,EQ,INE117A01022,Industrials,Electrical Equipment & Parts
 ABBOTINDIA,Abbott India Limited,EQ,INE358A01014,Healthcare,Drug Manufacturers - Specialty & Generic
 ABCAPITAL,Aditya Birla Capital Limited,EQ,INE674K01013,Financial Services,Financial Conglomerates
-ABCIND,ABC Industries India Limited,EQ,INE08PH01015,Consumer Cyclical,Textile Manufacturing
+ABCIND,ABC Industries India Limited,EQ,INE08PH01015,Unknown,Unknown
 ABDL,Allied Blenders and Distillers Limited,EQ,INE552Z01027,Consumer Defensive,Beverages - Wineries & Distilleries
 ABFRL,Aditya Birla Fashion and Retail Limited,EQ,INE647O01011,Consumer Cyclical,Apparel Manufacturing
 ABINFRA,A B Infrabuild Limited,EQ,INE00YB01025,Industrials,Engineering & Construction
@@ -51,13 +51,13 @@ ADANIGREEN,Adani Green Energy Limited,EQ,INE364U01010,Utilities,Utilities - Rene
 ADANIPORTS,Adani Ports and Special Economic Zone Limited,EQ,INE742F01042,Industrials,Marine Shipping
 ADANIPOWER,Adani Power Limited,EQ,INE814H01029,Utilities,Utilities - Independent Power Producers
 ADDIND,Addi Industries Limited,EQ,INE757C01021,Consumer Cyclical,Textile Manufacturing
-ADFFOODS,ADF Foods Limited,EQ,INE982B01027,Consumer Defensive,Packaged Foods
+ADFFOODS,ADF Foods Limited,EQ,INE982B01027,Unknown,Unknown
 ADL,Archidply Decor Limited,EQ,INE0CHO01012,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 ADOR,Ador Welding Limited,EQ,INE045A01017,Industrials,Specialty Industrial Machinery
 ADROITIND,Adroit Industries (India) Limited,EQ,INE505M01015,Unknown,Unknown
 ADSL,Allied Digital Services Limited,EQ,INE102I01027,Technology,Information Technology Services
 ADVAIT,Advait Energy Transitions Limited,EQ,INE0ALI01010,Industrials,Specialty Industrial Machinery
-ADVANCE,Advance Agrolife Limited,EQ,INE1B0W01010,Unknown,Unknown
+ADVANCE,Advance Agrolife Limited,EQ,INE1B0W01010,Basic Materials,Agricultural Inputs
 ADVANIHOTR,Advani Hotels & Resorts (India) Limited,EQ,INE199C01026,Consumer Cyclical,Lodging
 ADVENTHTL,Advent Hotels International Limited,EQ,INE28GN01010,Consumer Cyclical,Lodging
 ADVENZYMES,Advanced Enzyme Technologies Limited,EQ,INE837H01020,Basic Materials,Specialty Chemicals
@@ -79,7 +79,7 @@ AGARIND,Agarwal Industrial Corporation Limited,EQ,INE204E01012,Basic Materials,S
 AGARWALEYE,Dr. Agarwal's Health Care Limited,EQ,INE943P01029,Healthcare,Medical Instruments & Supplies
 AGI,AGI Greenpac Limited,EQ,INE415A01038,Consumer Cyclical,Packaging & Containers
 AGIIL,Agi Infra Limited,EQ,INE976R01033,Real Estate,Real Estate - Development
-AGL,Allcargo Global Limited,EQ,INE1YPB01014,Industrials,Integrated Freight & Logistics
+AGL,Allcargo Global Limited,EQ,INE1YPB01014,Unknown,Unknown
 AGRITECH,Agri-Tech (India) Limited,EQ,INE449G01018,Consumer Defensive,Farm Products
 AGROPHOS,Agro Phos India Limited,EQ,INE740V01019,Basic Materials,Agricultural Inputs
 AHCL,Anlon Healthcare Limited,EQ,INE0Y8W01025,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -98,7 +98,7 @@ AKASH,Akash Infra-Projects Limited,EQ,INE737W01013,Industrials,Engineering & Con
 AKCAPIT,AK Capital Services Limited,EQ,INE701G01012,Financial Services,Capital Markets
 AKG,Akg Exim Limited,EQ,INE00Y801016,Industrials,Industrial Distribution
 AKSHAR,Akshar Spintex Limited,EQ,INE256Z01025,Consumer Cyclical,Textile Manufacturing
-AKSHARCHEM,AksharChem India Limited,EQ,INE542B01011,Unknown,Unknown
+AKSHARCHEM,AksharChem India Limited,EQ,INE542B01011,Basic Materials,Specialty Chemicals
 AKUMS,Akums Drugs and Pharmaceuticals Limited,EQ,INE09XN01023,Healthcare,Drug Manufacturers - Specialty & Generic
 ALANKIT,Alankit Limited,EQ,INE914E01040,Technology,Information Technology Services
 ALBERTDAVD,Albert David Limited,EQ,INE155C01010,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -135,19 +135,19 @@ ANDHRSUGAR,The Andhra Sugars Limited,EQ,INE715B01021,Basic Materials,Chemicals
 ANDREWYU,Andrew Yule & Company Limited,EQ,INE449C01025,Consumer Defensive,Farm Products
 ANGELONE,Angel One Limited,EQ,INE732I01021,Financial Services,Capital Markets
 ANIKINDS,Anik Industries Limited,EQ,INE087B01017,Consumer Defensive,Food Distribution
-ANNAPURNA,Annapurna Swadisht Limited,EQ,INE0MGM01017,Unknown,Unknown
-ANNU,Annu Projects Limited,EQ,INE103001017,Unknown,Unknown
+ANNAPURNA,Annapurna Swadisht Limited,EQ,INE0MGM01017,Consumer Defensive,Packaged Foods
+ANNU,Annu Projects Limited,EQ,INE103001017,Industrials,Infrastructure Operations
 ANSALBU,Ansal Buildwell Limited,EQ,INE030C01015,Real Estate,Real Estate - Development
 ANTELOPUS,Antelopus Selan Energy Limited,EQ,INE818A01017,Energy,Oil & Gas E&P
-ANTGRAPHIC,Antarctica Limited,EQ,INE414B01021,Unknown,Unknown
+ANTGRAPHIC,Antarctica Limited,EQ,INE414B01021,Consumer Cyclical,Packaging & Containers
 ANTHEM,Anthem Biosciences Limited,EQ,INE0CZ201020,Healthcare,Biotechnology
 ANUHPHR,Anuh Pharma Limited,EQ,INE489G01022,Healthcare,Drug Manufacturers - Specialty & Generic
 ANUP,The Anup Engineering Limited,EQ,INE294Z01018,Industrials,Specialty Industrial Machinery
 ANURAS,Anupam Rasayan India Limited,EQ,INE930P01018,Basic Materials,Specialty Chemicals
 AONESTEELS,A-One Steels India Limited,EQ,INE0OTC01025,Unknown,Unknown
-APARINDS,Apar Industries Limited,EQ,INE372A01015,Unknown,Unknown
+APARINDS,Apar Industries Limited,EQ,INE372A01015,Industrials,Electrical Equipment & Parts
 APCL,Anjani Portland Cement Limited,EQ,INE071F01012,Basic Materials,Building Materials
-APCOTEXIND,Apcotex Industries Limited,EQ,INE116A01032,Unknown,Unknown
+APCOTEXIND,Apcotex Industries Limited,EQ,INE116A01032,Basic Materials,Specialty Chemicals
 APEX,Apex Frozen Foods Limited,EQ,INE346W01013,Consumer Defensive,Farm Products
 APLAPOLLO,APL Apollo Tubes Limited,EQ,INE702C01027,Basic Materials,Steel
 APLLTD,Alembic Pharmaceuticals Limited,EQ,INE901L01018,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -186,7 +186,7 @@ ARVSMART,Arvind SmartSpaces Limited,EQ,INE034S01021,Real Estate,Real Estate - De
 ARYAMAN,Aryaman Financial Services Limited,EQ,INE032E01017,Financial Services,Capital Markets
 ASAHIINDIA,Asahi India Glass Limited,EQ,INE439A01020,Consumer Cyclical,Auto Parts
 ASAHISONG,Asahi Songwon Colors Limited,EQ,INE228I01012,Basic Materials,Specialty Chemicals
-ASAL,Automotive Stampings and Assemblies Limited,EQ,INE900C01027,Unknown,Unknown
+ASAL,Automotive Stampings and Assemblies Limited,EQ,INE900C01027,Consumer Cyclical,Auto Parts
 ASALCBR,Associated Alcohols & Breweries Ltd.,EQ,INE073G01016,Consumer Defensive,Beverages - Wineries & Distilleries
 ASHAPURMIN,Ashapura Minechem Limited,EQ,INE348A01023,Basic Materials,Other Industrial Metals & Mining
 ASHIANA,Ashiana Housing Limited,EQ,INE365D01021,Real Estate,Real Estate - Development
@@ -212,7 +212,7 @@ ASTRAMICRO,Astra Microwave Products Limited,EQ,INE386C01029,Technology,Communica
 ASTRAZEN,AstraZeneca Pharma India Limited,EQ,INE203A01020,Healthcare,Drug Manufacturers - Specialty & Generic
 ATALREAL,Atal Realtech Limited,EQ,INE0ALR01029,Industrials,Engineering & Construction
 ATAM,Atam Valves Limited,EQ,INE09KD01013,Industrials,Specialty Industrial Machinery
-ATGL,Adani Total Gas Limited,EQ,INE399L01023,Utilities,Utilities - Regulated Gas
+ATGL,Adani Total Gas Limited,EQ,INE399L01023,Unknown,Unknown
 ATHERENERG,Ather Energy Limited,EQ,INE0LEZ01016,Consumer Cyclical,Auto Manufacturers
 ATL,Allcargo Terminals Limited,EQ,INE0NN701020,Industrials,Integrated Freight & Logistics
 ATLANTAELE,Atlanta Electricals Limited,EQ,INE0Z4F01028,Industrials,Electrical Equipment & Parts
@@ -235,9 +235,9 @@ AVANCE,Avance Technologies Limited,EQ,INE758A01072,Technology,Information Techno
 AVANTEL,Avantel Limited,EQ,INE005B01027,Technology,Communication Equipment
 AVANTIFEED,Avanti Feeds Limited,EQ,INE871C01038,Consumer Defensive,Packaged Foods
 AVG,AVG Logistics Limited,EQ,INE680Z01018,Industrials,Integrated Freight & Logistics
-AVL,Aditya Vision Limited,EQ,INE679V01027,Consumer Cyclical,Specialty Retail
+AVL,Aditya Vision Limited,EQ,INE679V01027,Unknown,Unknown
 AVONMORE,Avonmore Capital & Management Services Limited,EQ,INE323B01024,Financial Services,Capital Markets
-AVROIND,AVRO INDIA LIMITED,EQ,INE652Z01025,Unknown,Unknown
+AVROIND,AVRO INDIA LIMITED,EQ,INE652Z01025,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 AVTNPL,AVT Natural Products Limited,EQ,INE488D01021,Basic Materials,Specialty Chemicals
 AWFIS,Awfis Space Solutions Limited,EQ,INE108V01019,Industrials,Rental & Leasing Services
 AWHCL,Antony Waste Handling Cell Limited,EQ,INE01BK01022,Industrials,Waste Management
@@ -259,7 +259,7 @@ BAJAJELEC,Bajaj Electricals Limited,EQ,INE193E01025,Consumer Cyclical,"Furnishin
 BAJAJFINSV,Bajaj Finserv Limited,EQ,INE918I01026,Financial Services,Financial Conglomerates
 BAJAJHCARE,Bajaj Healthcare Limited,EQ,INE411U01027,Healthcare,Drug Manufacturers - Specialty & Generic
 BAJAJHFL,Bajaj Housing Finance Limited,EQ,INE377Y01014,Financial Services,Mortgage Finance
-BAJAJHIND,Bajaj Hindusthan Sugar Limited,EQ,INE306A01021,Consumer Defensive,Confectioners
+BAJAJHIND,Bajaj Hindusthan Sugar Limited,EQ,INE306A01021,Unknown,Unknown
 BAJAJHLDNG,Bajaj Holdings & Investment Limited,EQ,INE118A01012,Financial Services,Asset Management
 BAJAJINDEF,Indef Manufacturing Limited,EQ,INE0O9T01021,Industrials,Farm & Heavy Construction Machinery
 BAJAJST,Bajaj Steel Industries Limited,EQ,INE704G01024,Industrials,Specialty Industrial Machinery
@@ -282,16 +282,16 @@ BANKINDIA,Bank of India,EQ,INE084A01016,Financial Services,Banks - Regional
 BANSALWIRE,Bansal Wire Industries Limited,EQ,INE0B9K01033,Basic Materials,Steel
 BANSWRAS,Banswara Syntex Limited,EQ,INE629D01020,Consumer Cyclical,Textile Manufacturing
 BASF,BASF India Limited,EQ,INE373A01013,Basic Materials,Specialty Chemicals
-BASML,Bannari Amman Spinning Mills Limited,EQ,INE186H01022,Unknown,Unknown
+BASML,Bannari Amman Spinning Mills Limited,EQ,INE186H01022,Consumer Cyclical,Textile Manufacturing
 BATAINDIA,Bata India Limited,EQ,INE176A01028,Consumer Cyclical,Footwear & Accessories
 BATLIBOI,Batliboi Limited,EQ,INE177C01022,Industrials,Specialty Industrial Machinery
-BAYERCROP,Bayer Cropscience Limited,EQ,INE462A01022,Unknown,Unknown
+BAYERCROP,Bayer Cropscience Limited,EQ,INE462A01022,Basic Materials,Agricultural Inputs
 BBL,Bharat Bijlee Limited,EQ,INE464A01036,Industrials,Electrical Equipment & Parts
-BBOX,Black Box Limited,EQ,INE676A01027,Technology,Software - Application
+BBOX,Black Box Limited,EQ,INE676A01027,Technology,Information Technology Services
 BBTC,The Bombay Burmah Trading Corporation Limited,EQ,INE050A01025,Consumer Defensive,Packaged Foods
 BBTCL,B&B Triplewall Containers Limited,EQ,INE01EE01011,Consumer Cyclical,Packaging & Containers
 BCG,Brightcom Group Limited,EQ,INE425B01027,Communication Services,Advertising Agencies
-BCLIND,Bcl Industries Limited,EQ,INE412G01024,Consumer Defensive,Beverages - Wineries & Distilleries
+BCLIND,Bcl Industries Limited,EQ,INE412G01024,Unknown,Unknown
 BCONCEPTS,Brand Concepts Limited,EQ,INE977Y01011,Consumer Cyclical,Footwear & Accessories
 BCPL,BCPL Railway Infrastructure Limited,EQ,INE00SW01015,Industrials,Infrastructure Operations
 BCSSL,Bombay Coated and Special Steels Limited,EQ,INE0XFY01011,Unknown,Unknown
@@ -319,7 +319,7 @@ BHANDARI,Bhandari Hosiery Exports Limited,EQ,INE474E01029,Consumer Cyclical,Appa
 BHARATCOAL,Bharat Coking Coal Limited,EQ,INE05XR01022,Basic Materials,Coking Coal
 BHARATFORG,Bharat Forge Limited,EQ,INE465A01025,Industrials,Metal Fabrication
 BHARATGEAR,Bharat Gears Limited,EQ,INE561C01019,Consumer Cyclical,Auto Parts
-BHARATRAS,Bharat Rasayan Limited,EQ,INE838B01021,Basic Materials,Agricultural Inputs
+BHARATRAS,Bharat Rasayan Limited,EQ,INE838B01021,Unknown,Unknown
 BHARATSE,Bharat Seats Limited,EQ,INE415D01024,Consumer Cyclical,Auto Parts
 BHARATWIRE,Bharat Wire Ropes Limited,EQ,INE316L01019,Basic Materials,Steel
 BHARTIARTL,Bharti Airtel Limited,EQ,INE397D01024,Communication Services,Telecom Services
@@ -334,7 +334,7 @@ BIOCON,Biocon Limited,EQ,INE376G01013,Healthcare,Biotechnology
 BIOFILCHEM,Biofil Chemicals & Pharmaceuticals Limited,EQ,INE829A01014,Healthcare,Drug Manufacturers - Specialty & Generic
 BIRLACABLE,Birla Cable Limited,EQ,INE800A01015,Technology,Communication Equipment
 BIRLACORPN,Birla Corporation Limited,EQ,INE340A01012,Basic Materials,Building Materials
-BIRLAMONEY,Aditya Birla Money Limited,EQ,INE865C01022,Unknown,Unknown
+BIRLAMONEY,Aditya Birla Money Limited,EQ,INE865C01022,Financial Services,Capital Markets
 BIRLANU,BirlaNu Limited,EQ,INE557A01011,Industrials,Building Products & Equipment
 BLACKBUCK,BLACKBUCK LIMITED,EQ,INE0UIZ01018,Technology,Software - Application
 BLACKROSE,Black Rose Inds. Limited,EQ,INE761G01016,Basic Materials,Specialty Chemicals
@@ -408,7 +408,7 @@ CASTROLIND,Castrol India Limited,EQ,INE172A01027,Energy,Oil & Gas Refining & Mar
 CCAVENUE,AvenuesAI Limited,EQ,INE483S01038,Technology,Software - Infrastructure
 CCCL,Consolidated Construction Consortium Limited,EQ,INE429I01024,Industrials,Engineering & Construction
 CCHHL,Country Club Hospitality & Holidays Limited,EQ,INE652F01027,Consumer Cyclical,Lodging
-CCL,CCL Products (India) Limited,EQ,INE421D01022,Unknown,Unknown
+CCL,CCL Products (India) Limited,EQ,INE421D01022,Consumer Defensive,Packaged Foods
 CDSL,Central Depository Services (India) Limited,EQ,INE736A01011,Financial Services,Capital Markets
 CEATLTD,CEAT Limited,EQ,INE482A01020,Consumer Cyclical,Auto Parts
 CEIGALL,Ceigall India Limited,EQ,INE0AG901020,Industrials,Engineering & Construction
@@ -440,14 +440,14 @@ CHENNPETRO,Chennai Petroleum Corporation Limited,EQ,INE178A01016,Energy,Oil & Ga
 CHEVIOT,Cheviot Company Limited,EQ,INE974B01016,Consumer Cyclical,Textile Manufacturing
 CHOICEIN,Choice International Limited,EQ,INE102B01014,Financial Services,Capital Markets
 CHOLAFIN,Cholamandalam Investment and Finance Company Limited,EQ,INE121A01024,Financial Services,Credit Services
-CHOLAHLDNG,Cholamandalam Financial Holdings Limited,EQ,INE149A01033,Financial Services,Credit Services
+CHOLAHLDNG,Cholamandalam Financial Holdings Limited,EQ,INE149A01033,Unknown,Unknown
 CIEINDIA,CIE Automotive India Limited,EQ,INE536H01010,Consumer Cyclical,Auto Parts
-CIFL,Capital India Finance Limited,EQ,INE345H01024,Unknown,Unknown
+CIFL,Capital India Finance Limited,EQ,INE345H01024,Financial Services,Credit Services
 CINELINE,Cineline India Limited,EQ,INE704H01022,Communication Services,Entertainment
 CINEVISTA,Cinevista Limited,EQ,INE039B01026,Communication Services,Entertainment
 CIPLA,Cipla Limited,EQ,INE059A01026,Healthcare,Drug Manufacturers - Specialty & Generic
 CLEAN,Clean Science and Technology Limited,EQ,INE227W01023,Basic Materials,Specialty Chemicals
-CLEANMAX,Clean Max Enviro Energy Solutions Limited,EQ,INE647U01026,Unknown,Unknown
+CLEANMAX,Clean Max Enviro Energy Solutions Limited,EQ,INE647U01026,Utilities,Utilities - Renewable
 CLEDUCATE,CL Educate Limited,EQ,INE201M01029,Consumer Defensive,Education & Training Services
 CLSEL,Chaman Lal Setia Exports Limited,EQ,INE419D01026,Consumer Defensive,Packaged Foods
 CMLL,Caliber Mining and Logistics Limited,EQ,INE11XY01018,Energy,Thermal Coal
@@ -485,8 +485,8 @@ CRAMC,Canara Robeco Asset Management Company Limited,EQ,INE218I01013,Financial S
 CRAVATEX,Cravatex Limited,EQ,INE145E01017,Consumer Cyclical,Leisure
 CREATIVEYE,Creative Eye Limited,EQ,INE230B01021,Communication Services,Entertainment
 CREDITACC,CREDITACCESS GRAMEEN LIMITED,EQ,INE741K01010,Financial Services,Credit Services
-CREST,Crest Ventures Limited,EQ,INE559D01011,Unknown,Unknown
-CRESTO,CRESTO TECHNO LIMITED,EQ,INE203Y01012,Communication Services,Entertainment
+CREST,Crest Ventures Limited,EQ,INE559D01011,Financial Services,Financial Conglomerates
+CRESTO,CRESTO TECHNO LIMITED,EQ,INE203Y01012,Unknown,Unknown
 CRISIL,Crisil Limited,EQ,INE007A01025,Financial Services,Financial Data & Stock Exchanges
 CRIZAC,Crizac Limited,EQ,INE0S4R01014,Consumer Defensive,Education & Training Services
 CROMPTON,Crompton Greaves Consumer Electricals Limited,EQ,INE299U01018,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
@@ -495,7 +495,7 @@ CRYSTALCP,Crystal Crop Protection Limited,EQ,INE101P01016,Unknown,Unknown
 CSBBANK,CSB Bank Limited,EQ,INE679A01013,Financial Services,Banks - Regional
 CSLFINANCE,CSL Finance Limited,EQ,INE718F01018,Financial Services,Credit Services
 CSM,CSM Technologies Limited,EQ,INE0ZK601013,Technology,Information Technology Services
-CTE,Cambridge Technology Enterprises Limited,EQ,INE627H01017,Unknown,Unknown
+CTE,Cambridge Technology Enterprises Limited,EQ,INE627H01017,Technology,Information Technology Services
 CUB,City Union Bank Limited,EQ,INE491A01021,Financial Services,Banks - Regional
 CUMMINSIND,Cummins India Limited,EQ,INE298A01020,Industrials,Specialty Industrial Machinery
 CUPID,Cupid Limited,EQ,INE509F01029,Consumer Defensive,Household & Personal Products
@@ -522,7 +522,7 @@ DCAL,Dishman Carbogen Amcis Limited,EQ,INE385W01011,Healthcare,Biotechnology
 DCBBANK,DCB Bank Limited,EQ,INE503A01015,Financial Services,Banks - Regional
 DCM,DCM  Limited,EQ,INE498A01018,Industrials,Metal Fabrication
 DCMFINSERV,DCM Financial Services Limited,EQ,INE891B01012,Financial Services,Credit Services
-DCMSHRIRAM,DCM Shriram Limited,EQ,INE499A01024,Unknown,Unknown
+DCMSHRIRAM,DCM Shriram Limited,EQ,INE499A01024,Industrials,Conglomerates
 DCMSIL,DCM Shriram International Limited,EQ,INE0OU201013,Industrials,Industrial Distribution
 DCW,DCW Limited,EQ,INE500A01029,Basic Materials,Chemicals
 DCXINDIA,DCX Systems Limited,EQ,INE0KL801015,Industrials,Aerospace & Defense
@@ -595,7 +595,7 @@ DYCL,Dynamic Cables Limited,EQ,INE600Y01019,Industrials,Electrical Equipment & P
 DYNAMATECH,Dynamatic Technologies Limited,EQ,INE221B01012,Consumer Cyclical,Auto Parts
 DYNPRO,Dynemic Products Limited,EQ,INE256H01015,Basic Materials,Specialty Chemicals
 E2E,E2E Networks Limited,EQ,INE255Z01027,Technology,Software - Infrastructure
-EASEMYTRIP,Easy Trip Planners Limited,EQ,INE07O001026,Unknown,Unknown
+EASEMYTRIP,Easy Trip Planners Limited,EQ,INE07O001026,Consumer Cyclical,Travel Services
 EASTWEST,East West Freight Carriers Limited,EQ,INE595R01023,Industrials,Integrated Freight & Logistics
 EBGNG,GNG Electronics Limited,EQ,INE18JU01028,Technology,Computer Hardware
 EBIX,EBIX Limited,EQ,INE432F01032,Technology,Software - Application
@@ -608,16 +608,16 @@ EFCIL,EFC (I) Limited,EQ,INE886D01026,Real Estate,Real Estate Services
 EICHERMOT,Eicher Motors Limited,EQ,INE066A01021,Consumer Cyclical,Auto Manufacturers
 EIDPARRY,EID Parry India Limited,EQ,INE126A01031,Basic Materials,Agricultural Inputs
 EIEL,Enviro Infra Engineers Limited,EQ,INE0LLY01014,Industrials,Engineering & Construction
-EIFFL,Euro India Fresh Foods Limited,EQ,INE546V01010,Unknown,Unknown
+EIFFL,Euro India Fresh Foods Limited,EQ,INE546V01010,Consumer Defensive,Packaged Foods
 EIHAHOTELS,EIH Associated Hotels Limited,EQ,INE276C01014,Consumer Cyclical,Lodging
 EIHOTEL,EIH Limited,EQ,INE230A01023,Consumer Cyclical,Lodging
 EIMCOELECO,Eimco Elecon (India) Limited,EQ,INE158B01016,Industrials,Farm & Heavy Construction Machinery
 EKC,Everest Kanto Cylinder Limited,EQ,INE184H01027,Industrials,Specialty Industrial Machinery
 EKI,EKI Energy Services Limited,EQ,INE0CPR01018,Industrials,Consulting Services
 ELANTAS,Elantas Beck India Limited,EQ,INE280B01018,Basic Materials,Specialty Chemicals
-ELDEHSG,Eldeco Housing And Industries Limited,EQ,INE668G01021,Unknown,Unknown
+ELDEHSG,Eldeco Housing And Industries Limited,EQ,INE668G01021,Real Estate,Real Estate Services
 ELECON,Elecon Engineering Company Limited,EQ,INE205B01031,Industrials,Specialty Industrial Machinery
-ELECTCAST,Electrosteel Castings Limited,EQ,INE086A01029,Industrials,Building Products & Equipment
+ELECTCAST,Electrosteel Castings Limited,EQ,INE086A01029,Unknown,Unknown
 ELECTHERM,Electrotherm (India) Limited,EQ,INE822G01016,Basic Materials,Steel
 ELEVATE,Elevate Campuses Limited,EQ,INE147X01013,Unknown,Unknown
 ELGIEQUIP,Elgi Equipments Limited,EQ,INE285A01027,Industrials,Specialty Industrial Machinery
@@ -633,7 +633,7 @@ EMCURE,Emcure Pharmaceuticals Limited,EQ,INE168P01015,Healthcare,Drug Manufactur
 EMIL,Electronics Mart India Limited,EQ,INE02YR01019,Consumer Cyclical,Specialty Retail
 EMKAY,Emkay Global Financial Services Limited,EQ,INE296H01011,Financial Services,Capital Markets
 EMMBI,Emmbi Industries Limited,EQ,INE753K01015,Consumer Cyclical,Packaging & Containers
-EMMVEE,Emmvee Photovoltaic Power Limited,EQ,INE1C6T01020,Technology,Solar
+EMMVEE,Emmvee Photovoltaic Power Limited,EQ,INE1C6T01020,Unknown,Unknown
 EMPIND,Empire Industries Limited,EQ,INE515H01014,Industrials,Conglomerates
 EMPOWER,Empower India Limited,EQ,INE507F01023,Technology,Electronics & Computer Distribution
 EMSLIMITED,EMS Limited,EQ,INE0OV601013,Industrials,Engineering & Construction
@@ -644,7 +644,7 @@ ENGINERSIN,Engineers India Limited,EQ,INE510A01028,Industrials,Engineering & Con
 ENIL,Entertainment Network (India) Limited,EQ,INE265F01028,Communication Services,Broadcasting
 ENKEIWHEL,Enkei Wheels (India) Limited,EQ,INE130L01014,Consumer Cyclical,Auto Parts
 ENNATURE,Ennature Bio Pharma Limited,EQ,INE2WCT01016,Unknown,Unknown
-ENRIN,Siemens Energy India Limited,EQ,INE1NPP01017,Utilities,Utilities - Renewable
+ENRIN,Siemens Energy India Limited,EQ,INE1NPP01017,Industrials,Electrical Equipment & Parts
 ENTERO,Entero Healthcare Solutions Limited,EQ,INE010601016,Healthcare,Medical Distribution
 EPACK,EPACK Durable Limited,EQ,INE0G5901015,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 EPACKPEB,EPack Prefab Technologies Limited,EQ,INE0MLS01022,Industrials,Engineering & Construction
@@ -655,7 +655,7 @@ ERIS,Eris Lifesciences Limited,EQ,INE406M01024,Healthcare,Drug Manufacturers - S
 ESABINDIA,Esab India Limited,EQ,INE284A01012,Industrials,Tools & Accessories
 ESAFSFB,ESAF Small Finance Bank Limited,EQ,INE818W01011,Financial Services,Banks - Regional
 ESCORTS,Escorts Kubota Limited,EQ,INE042A01014,Industrials,Farm & Heavy Construction Machinery
-ESDS,ESDS Software Solution Limited,EQ,INE0DRI01029,Unknown,Unknown
+ESDS,ESDS Software Solution Limited,EQ,INE0DRI01029,Technology,Information Technology Services
 ESFL,Essen Speciality Films Limited,EQ,INE0ITO01014,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 ESSARSHPNG,Essar Shipping Limited,EQ,INE122M01019,Industrials,Marine Shipping
 ESSENTIA,Integra Essentia Limited,EQ,INE418N01035,Consumer Defensive,Food Distribution
@@ -705,7 +705,7 @@ FOCUS,Focus Lighting and Fixtures Limited,EQ,INE593W01028,Consumer Cyclical,"Fur
 FOODLINK,Foodlink F&B Holdings (India) Limited,EQ,INE0PJD01021,Unknown,Unknown
 FOODSIN,Foods & Inns Limited,EQ,INE976E01023,Consumer Defensive,Packaged Foods
 FORCEMOT,FORCE MOTORS LTD,EQ,INE451A01017,Consumer Cyclical,Auto Manufacturers
-FORTIS,Fortis Healthcare Limited,EQ,INE061F01013,Healthcare,Medical Care Facilities
+FORTIS,Fortis Healthcare Limited,EQ,INE061F01013,Unknown,Unknown
 FOSECOIND,Foseco India Limited,EQ,INE519A01011,Basic Materials,Chemicals
 FRACTAL,Fractal Analytics Limited,EQ,INE212S01015,Technology,Software - Infrastructure
 FREDUN,Fredun Pharmaceuticals Limited,EQ,INE194R01017,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -716,7 +716,7 @@ FUSIONCX,Fusion CX Limited,EQ,INE0N2201019,Unknown,Unknown
 GABRIEL,Gabriel India Limited,EQ,INE524A01029,Consumer Cyclical,Auto Parts
 GAEL,Gujarat Ambuja Exports Limited,EQ,INE036B01030,Consumer Defensive,Packaged Foods
 GAIL,GAIL (India) Limited,EQ,INE129A01019,Utilities,Utilities - Regulated Gas
-GAJA,Gaja Alternative Asset Management Limited,EQ,INE18UN01038,Unknown,Unknown
+GAJA,Gaja Alternative Asset Management Limited,EQ,INE18UN01038,Financial Services,Asset Management
 GALAPREC,Gala Precision Engineering Limited,EQ,INE0RE001014,Industrials,Specialty Industrial Machinery
 GALAXYSURF,Galaxy Surfactants Limited,EQ,INE600K01018,Basic Materials,Specialty Chemicals
 GALLANTT,Gallantt Ispat Limited,EQ,INE297H01019,Basic Materials,Steel
@@ -726,7 +726,7 @@ GANECOS,Ganesha Ecosphere Limited,EQ,INE845D01014,Consumer Cyclical,Textile Manu
 GANESHBE,Ganesh Benzoplast Limited,EQ,INE388A01029,Basic Materials,Specialty Chemicals
 GANESHCP,Ganesh Consumer Products Limited,EQ,INE652V01016,Consumer Defensive,Packaged Foods
 GANESHHOU,GANESH HOUSING LIMITED,EQ,INE460C01014,Real Estate,Real Estate - Development
-GANGAFORGE,Ganga Forging Limited,EQ,INE691Z01023,Unknown,Unknown
+GANGAFORGE,Ganga Forging Limited,EQ,INE691Z01023,Industrials,Metal Fabrication
 GANGESSECU,Ganges Securities Limited,EQ,INE335W01016,Consumer Defensive,Packaged Foods
 GARFIBRES,Garware Technical Fibres Limited,EQ,INE276A01018,Consumer Cyclical,Textile Manufacturing
 GARUDA,Garuda Construction and Engineering Limited,EQ,INE0JVO01026,Industrials,Engineering & Construction
@@ -734,7 +734,7 @@ GATECH,GACM Technologies Limited,EQ,INE224E01028,Financial Services,Asset Manage
 GATECHDVR,GACM Technologies Limited,EQ,INE224E01036,Financial Services,Asset Management
 GATEWAY,Gateway Distriparks Limited,EQ,INE079J01017,Industrials,Integrated Freight & Logistics
 GAUDIUMIVF,Gaudium IVF and Women Health Limited,EQ,INE0P8B01020,Healthcare,Medical Care Facilities
-GAYAHWS,Gayatri Highways Limited,EQ,INE287Z01012,Industrials,Infrastructure Operations
+GAYAHWS,Gayatri Highways Limited,EQ,INE287Z01012,Unknown,Unknown
 GAYAPROJ,Gayatri Projects Limited,EQ,INE336H01023,Industrials,Engineering & Construction
 GCSL,Gretex Corporate Services Limited,EQ,INE199P01028,Financial Services,Capital Markets
 GEECEE,GeeCee Ventures Limited,EQ,INE916G01016,Real Estate,Real Estate - Development
@@ -750,7 +750,7 @@ GESHIP,The Great Eastern Shipping Company Limited,EQ,INE017A01032,Industrials,Ma
 GFLLIMITED,GFL Limited,EQ,INE538A01037,Financial Services,Asset Management
 GHCL,GHCL Limited,EQ,INE539A01019,Basic Materials,Chemicals
 GHCLTEXTIL,GHCL Textiles Limited,EQ,INE0PA801013,Consumer Cyclical,Textile Manufacturing
-GICHSGFIN,GIC Housing Finance Limited,EQ,INE289B01019,Financial Services,Mortgage Finance
+GICHSGFIN,GIC Housing Finance Limited,EQ,INE289B01019,Unknown,Unknown
 GICRE,General Insurance Corporation of India,EQ,INE481Y01014,Financial Services,Insurance - Reinsurance
 GILLANDERS,Gillanders Arbuthnot & Company Limited,EQ,INE047B01011,Consumer Defensive,Farm Products
 GILLETTE,Gillette India Limited,EQ,INE322A01010,Consumer Defensive,Household & Personal Products
@@ -793,7 +793,7 @@ GODREJPROP,Godrej Properties Limited,EQ,INE484J01027,Real Estate,Real Estate - D
 GOKEX,Gokaldas Exports Limited,EQ,INE887G01027,Consumer Cyclical,Apparel Manufacturing
 GOKUL,Gokul Refoils and Solvent Limited,EQ,INE020J01029,Consumer Defensive,Packaged Foods
 GOKULAGRO,Gokul Agro Resources Limited,EQ,INE314T01033,Consumer Defensive,Packaged Foods
-GOLDIAM,Goldiam International Limited,EQ,INE025B01025,Unknown,Unknown
+GOLDIAM,Goldiam International Limited,EQ,INE025B01025,Consumer Cyclical,Luxury Goods
 GOLDTECH,AION-TECH SOLUTIONS LIMITED,EQ,INE805A01014,Technology,Information Technology Services
 GOODLUCK,Goodluck India Limited,EQ,INE127I01024,Basic Materials,Steel
 GOODYEAR,Goodyear India Limited,EQ,INE533A01012,Consumer Cyclical,Auto Parts
@@ -808,7 +808,7 @@ GRANULES,Granules India Limited,EQ,INE101D01020,Healthcare,Drug Manufacturers - 
 GRAPHITE,Graphite India Limited,EQ,INE371A01025,Industrials,Electrical Equipment & Parts
 GRASIM,Grasim Industries Limited,EQ,INE047A01021,Basic Materials,Building Materials
 GRAUWEIL,Grauer & Weil India Limited,EQ,INE266D01021,Basic Materials,Specialty Chemicals
-GRAVITA,Gravita India Limited,EQ,INE024L01027,Industrials,Metal Fabrication
+GRAVITA,Gravita India Limited,EQ,INE024L01027,Unknown,Unknown
 GREAVESCOT,Greaves Cotton Limited,EQ,INE224A01026,Industrials,Specialty Industrial Machinery
 GREENLAM,Greenlam Industries Limited,EQ,INE544R01021,Basic Materials,Lumber & Wood Production
 GREENPANEL,Greenpanel Industries Limited,EQ,INE08ZM01014,Basic Materials,Lumber & Wood Production
@@ -831,7 +831,7 @@ GTLINFRA,GTL Infrastructure Limited,EQ,INE221H01019,Technology,Communication Equ
 GTPL,GTPL Hathway Limited,EQ,INE869I01013,Communication Services,Entertainment
 GUFICBIO,Gufic Biosciences Limited,EQ,INE742B01025,Healthcare,Drug Manufacturers - Specialty & Generic
 GUJALKALI,Gujarat Alkalies and Chemicals Limited,EQ,INE186A01019,Basic Materials,Chemicals
-GUJAPOLLO,Gujarat Apollo Industries Limited,EQ,INE826C01016,Industrials,Specialty Industrial Machinery
+GUJAPOLLO,Gujarat Apollo Industries Limited,EQ,INE826C01016,Unknown,Unknown
 GUJENERGY,GUJARAT ENERGY LIMITED,EQ,INE844O01030,Utilities,Utilities - Regulated Gas
 GUJTHEM,Gujarat Themis Biosyn Limited,EQ,INE942C01045,Healthcare,Drug Manufacturers - Specialty & Generic
 GULFOILLUB,Gulf Oil Lubricants India Limited,EQ,INE635Q01029,Basic Materials,Specialty Chemicals
@@ -851,8 +851,8 @@ HARRMALAYA,Harrisons  Malayalam Limited,EQ,INE544A01019,Consumer Defensive,Farm 
 HARSHA,Harsha Engineers International Limited,EQ,INE0JUS01029,Industrials,Tools & Accessories
 HATHWAY,Hathway Cable & Datacom Limited,EQ,INE982F01036,Communication Services,Entertainment
 HATSUN,Hatsun Agro Product Limited,EQ,INE473B01035,Consumer Defensive,Packaged Foods
-HAVELLS,Havells India Limited,EQ,INE176B01034,Unknown,Unknown
-HAVISHA,Sri Havisha Hospitality and Infrastructure Limited,EQ,INE293B01029,Unknown,Unknown
+HAVELLS,Havells India Limited,EQ,INE176B01034,Industrials,Electrical Equipment & Parts
+HAVISHA,Sri Havisha Hospitality and Infrastructure Limited,EQ,INE293B01029,Consumer Cyclical,Lodging
 HAWKINCOOK,Hawkins Cookers Limited,EQ,INE979B01015,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 HAZOOR,Hazoor Multi Projects Limited,EQ,INE550F01049,Real Estate,Real Estate - Development
 HBESD,HB Estate Developers Limited,EQ,INE640B01021,Consumer Cyclical,Lodging
@@ -868,7 +868,7 @@ HDFCAMC,HDFC Asset Management Company Limited,EQ,INE127D01025,Financial Services
 HDFCBANK,HDFC Bank Limited,EQ,INE040A01034,Financial Services,Banks - Regional
 HDFCLIFE,HDFC Life Insurance Company Limited,EQ,INE795G01014,Financial Services,Insurance - Life
 HDFIRE,HD Fire Protect Limited,EQ,INE18AK01028,Unknown,Unknown
-HEADSUP,Heads UP Ventures Limited,EQ,INE759V01019,Unknown,Unknown
+HEADSUP,Heads UP Ventures Limited,EQ,INE759V01019,Consumer Cyclical,Apparel Retail
 HEALTHX,Health X Platform Limited,EQ,INE019J01013,Healthcare,Pharmaceutical Retailers
 HECPROJECT,HEC Infra Projects Limited,EQ,INE558R01013,Industrials,Engineering & Construction
 HEGAM,HEG Advanced Materials Limited,EQ,INE545A01024,Industrials,Electrical Equipment & Parts
@@ -884,7 +884,7 @@ HEXATRADEX,Hexa Tradex Limited,EQ,INE750M01017,Financial Services,Credit Service
 HEXT,Hexaware Technologies Limited,EQ,INE093A01041,Technology,Information Technology Services
 HGINFRA,H.G. Infra Engineering Limited,EQ,INE926X01010,Industrials,Engineering & Construction
 HGM,HandsOn Global Management (HGM) Limited,EQ,INE596H01014,Technology,Information Technology Services
-HGS,Hinduja Global Solutions Limited,EQ,INE170I01016,Unknown,Unknown
+HGS,Hinduja Global Solutions Limited,EQ,INE170I01016,Industrials,Specialty Business Services
 HIKAL,Hikal Limited,EQ,INE475B01022,Healthcare,Drug Manufacturers - Specialty & Generic
 HILTON,Hilton Metal Forging Limited,EQ,INE788H01017,Industrials,Metal Fabrication
 HIMATSEIDE,Himatsingka Seide Limited,EQ,INE049A01027,Consumer Cyclical,Textile Manufacturing
@@ -896,7 +896,7 @@ HINDCOPPER,Hindustan Copper Limited,EQ,INE531E01026,Basic Materials,Copper
 HINDOILEXP,Hindustan Oil Exploration Company Limited,EQ,INE345A01011,Energy,Oil & Gas E&P
 HINDPETRO,Hindustan Petroleum Corporation Limited,EQ,INE094A01015,Energy,Oil & Gas Refining & Marketing
 HINDUNILVR,Hindustan Unilever Limited,EQ,INE030A01027,Consumer Defensive,Household & Personal Products
-HINDWAREAP,Hindware Home Innovation Limited,EQ,INE05AN01011,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+HINDWAREAP,Hindware Home Innovation Limited,EQ,INE05AN01011,Unknown,Unknown
 HINDZINC,Hindustan Zinc Limited,EQ,INE267A01025,Basic Materials,Other Industrial Metals & Mining
 HIRECT,Hirect Limited,EQ,INE835D01023,Industrials,Electrical Equipment & Parts
 HISARMETAL,Hisar Metal Industries Limited,EQ,INE598C01011,Basic Materials,Steel
@@ -916,7 +916,7 @@ HPIL,Hindprakash Industries Limited,EQ,INE05X901010,Basic Materials,Specialty Ch
 HPL,HPL Electric & Power Limited,EQ,INE495S01016,Industrials,Electrical Equipment & Parts
 HRYNSHP,Hariyana Ship Breakers Limited,EQ,INE400G01011,Industrials,Waste Management
 HSCL,Himadri Speciality Chemical Limited,EQ,INE019C01026,Basic Materials,Specialty Chemicals
-HTEL,Hy-Tech Engineers Limited,EQ,INE0LEG01024,Unknown,Unknown
+HTEL,Hy-Tech Engineers Limited,EQ,INE0LEG01024,Industrials,Specialty Industrial Machinery
 HTMEDIA,HT Media Limited,EQ,INE501G01024,Communication Services,Publishing
 HUBTOWN,Hubtown Limited,EQ,INE703H01016,Real Estate,Real Estate - Development
 HUDCO,Housing & Urban Development Corporation Limited,EQ,INE031A01017,Financial Services,Credit Services
@@ -952,26 +952,26 @@ IIRM,IIRM Holdings India Limited,EQ,INE670C01026,Unknown,Unknown
 IITL,Industrial Investment Trust Limited,EQ,INE886A01014,Financial Services,Credit Services
 IKIO,IKIO Technologies Limited,EQ,INE0LOJ01019,Technology,Electronic Components
 IKS,Inventurus Knowledge Solutions Limited,EQ,INE115Q01022,Healthcare,Health Information Services
-IMAGICAA,Imagicaaworld Entertainment Limited,EQ,INE172N01012,Communication Services,Entertainment
+IMAGICAA,Imagicaaworld Entertainment Limited,EQ,INE172N01012,Unknown,Unknown
 IMFA,Indian Metals & Ferro Alloys Limited,EQ,INE919H01018,Basic Materials,Other Industrial Metals & Mining
 IMPAL,India Motor Parts and Accessories Limited,EQ,INE547E01014,Consumer Cyclical,Auto Parts
-INA,Insolation Energy Limited,EQ,INE0LGX01024,Technology,Solar
+INA,Insolation Energy Limited,EQ,INE0LGX01024,Unknown,Unknown
 INCREDIBLE,INCREDIBLE INDUSTRIES LIMITED,EQ,INE452L01012,Basic Materials,Steel
 INDBANK,Indbank Merchant Banking Services Limited,EQ,INE841B01017,Financial Services,Capital Markets
 INDGN,Indegene Limited,EQ,INE065X01017,Healthcare,Health Information Services
 INDHOTEL,The Indian Hotels Company Limited,EQ,INE053A01029,Consumer Cyclical,Lodging
 INDIACEM,The India Cements Limited,EQ,INE383A01012,Basic Materials,Building Materials
 INDIAGLYCO,India Glycols Limited,EQ,INE560A01023,Basic Materials,Chemicals
-INDIAMART,Indiamart Intermesh Limited,EQ,INE933S01016,Unknown,Unknown
+INDIAMART,Indiamart Intermesh Limited,EQ,INE933S01016,Consumer Cyclical,Internet Retail
 INDIANB,Indian Bank,EQ,INE562A01011,Financial Services,Banks - Regional
 INDIANCARD,Indian Card Clothing Company Limited,EQ,INE061A01014,Consumer Cyclical,Textile Manufacturing
-INDIANHUME,Indian Hume Pipe Company Limited,EQ,INE323C01030,Industrials,Engineering & Construction
+INDIANHUME,Indian Hume Pipe Company Limited,EQ,INE323C01030,Unknown,Unknown
 INDIASHLTR,India Shelter Finance Corporation Limited,EQ,INE922K01024,Financial Services,Mortgage Finance
 INDIGO,InterGlobe Aviation Limited,EQ,INE646L01027,Industrials,Airlines
 INDIGOPNTS,Indigo Paints Limited,EQ,INE09VQ01012,Basic Materials,Specialty Chemicals
 INDIQUBE,Indiqube Spaces Limited,EQ,INE06ST01018,Real Estate,Real Estate Services
 INDNIPPON,India Nippon Electricals Limited,EQ,INE092B01025,Consumer Cyclical,Auto Parts
-INDOAMIN,Indo Amines Limited,EQ,INE760F01028,Basic Materials,Chemicals
+INDOAMIN,Indo Amines Limited,EQ,INE760F01028,Unknown,Unknown
 INDOBORAX,Indo Borax & Chemicals Limited,EQ,INE803D01021,Basic Materials,Chemicals
 INDOCO,Indoco Remedies Limited,EQ,INE873D01024,Healthcare,Drug Manufacturers - Specialty & Generic
 INDOFARM,Indo Farm Equipment Limited,EQ,INE622H01018,Industrials,Farm & Heavy Construction Machinery
@@ -1006,7 +1006,7 @@ INTELLECT,Intellect Design Arena Limited,EQ,INE306R01017,Technology,Software - A
 INTENTECH,Intense Technologies Limited,EQ,INE781A01025,Technology,Software - Infrastructure
 INTERARCH,Interarch Building Solutions Limited,EQ,INE00M901026,Industrials,Engineering & Construction
 INTLCONV,International Conveyors Limited,EQ,INE575C01027,Industrials,Specialty Industrial Machinery
-INVENTURE,Inventure Growth & Securities Limited,EQ,INE878H01024,Unknown,Unknown
+INVENTURE,Inventure Growth & Securities Limited,EQ,INE878H01024,Financial Services,Capital Markets
 INVPRECQ,Investment & Precision Castings Limited,EQ,INE155E01016,Basic Materials,Steel
 IOB,Indian Overseas Bank,EQ,INE565A01014,Financial Services,Banks - Regional
 IOC,Indian Oil Corporation Limited,EQ,INE242A01010,Energy,Oil & Gas Refining & Marketing
@@ -1052,7 +1052,7 @@ JAYBARMARU,Jay Bharat Maruti Limited,EQ,INE571B01036,Consumer Cyclical,Auto Part
 JAYKAY,Jaykay Enterprises Limited,EQ,INE903A01025,Industrials,Specialty Business Services
 JAYNECOIND,Jayaswal Neco Industries Limited,EQ,INE854B01010,Basic Materials,Steel
 JAYSREETEA,Jayshree Tea & Industries Limited,EQ,INE364A01020,Consumer Defensive,Farm Products
-JBMA,JBM Auto Limited,EQ,INE927D01051,Consumer Cyclical,Auto Parts
+JBMA,JBM Auto Limited,EQ,INE927D01051,Unknown,Unknown
 JENBURPH,Jenburkt Pharmaceuticals Limited,EQ,INE354A01013,Healthcare,Drug Manufacturers - Specialty & Generic
 JETFREIGHT,Jet Freight Logistics Limited,EQ,INE982V01025,Industrials,Integrated Freight & Logistics
 JGCHEM,J.G.Chemicals Limited,EQ,INE0MB501011,Basic Materials,Other Industrial Metals & Mining
@@ -1067,7 +1067,7 @@ JISLDVREQS,Jain Irrigation Systems Limited,EQ,IN9175A01010,Industrials,Conglomer
 JISLJALEQS,Jain Irrigation Systems Limited,EQ,INE175A01038,Industrials,Conglomerates
 JITFINFRA,JITF Infralogistics Limited,EQ,INE863T01013,Industrials,Engineering & Construction
 JKCEMENT,JK Cement Limited,EQ,INE823G01014,Basic Materials,Building Materials
-JKIL,J.Kumar Infraprojects Limited,EQ,INE576I01022,Industrials,Engineering & Construction
+JKIL,J.Kumar Infraprojects Limited,EQ,INE576I01022,Unknown,Unknown
 JKIPL,Jinkushal Industries Limited,EQ,INE1FF001016,Industrials,Industrial Distribution
 JKLAKSHMI,JK Lakshmi Cement Limited,EQ,INE786A01032,Basic Materials,Building Materials
 JKPAPER,JK Paper Limited,EQ,INE789E01012,Basic Materials,Paper & Paper Products
@@ -1077,7 +1077,7 @@ JLHL,Jupiter Life Line Hospitals Limited,EQ,INE682M01020,Healthcare,Medical Care
 JMA,Jullundur Motor Agency (Delhi) Limited,EQ,INE412C01023,Consumer Cyclical,Auto Parts
 JMFINANCIL,JM Financial Limited,EQ,INE780C01023,Financial Services,Capital Markets
 JNKINDIA,JNK India Limited,EQ,INE0OAF01028,Industrials,Specialty Industrial Machinery
-JNPR,Juniper Green Energy Limited,EQ,INE05C901015,Utilities,Utilities - Renewable
+JNPR,Juniper Green Energy Limited,EQ,INE05C901015,Unknown,Unknown
 JOCIL,Jocil Limited,EQ,INE839G01010,Basic Materials,Specialty Chemicals
 JPL,Jio Platforms Limited,EQ,INE0BJO01010,Unknown,Unknown
 JPOLYINVST,Jindal Poly Investment and Finance Company Limited,EQ,INE147P01019,Financial Services,Asset Management
@@ -1094,29 +1094,29 @@ JSWSTEEL,JSW Steel Limited,EQ,INE019A01038,Basic Materials,Steel
 JTEKTINDIA,Jtekt India Limited,EQ,INE643A01035,Consumer Cyclical,Auto Parts
 JTLIND,JTL INDUSTRIES LIMITED,EQ,INE391J01032,Basic Materials,Steel
 JUBLCPL,Jubilant Agri and Consumer Products Limited,EQ,INE03CC01015,Basic Materials,Specialty Chemicals
-JUBLFOOD,Jubilant Foodworks Limited,EQ,INE797F01020,Consumer Cyclical,Restaurants
+JUBLFOOD,Jubilant Foodworks Limited,EQ,INE797F01020,Unknown,Unknown
 JUBLINGREA,Jubilant Ingrevia Limited,EQ,INE0BY001018,Basic Materials,Specialty Chemicals
 JUBLPHARMA,Jubilant Pharmova Limited,EQ,INE700A01033,Healthcare,Drug Manufacturers - Specialty & Generic
 JUNIPER,Juniper Hotels Limited,EQ,INE696F01016,Consumer Cyclical,Lodging
 JUSTDIAL,Just Dial Limited,EQ,INE599M01018,Communication Services,Internet Content & Information
 JWL,Jupiter Wagons Limited,EQ,INE209L01016,Industrials,Railroads
-JYOTHYLAB,Jyothy Labs Limited,EQ,INE668F01031,Consumer Defensive,Household & Personal Products
+JYOTHYLAB,Jyothy Labs Limited,EQ,INE668F01031,Unknown,Unknown
 JYOTICNC,Jyoti CNC Automation Limited,EQ,INE980O01024,Industrials,Specialty Industrial Machinery
 JYOTIRES,Jyoti Resins & Adhesives Limited,EQ,INE577D01013,Basic Materials,Specialty Chemicals
 JYOTISTRUC,Jyoti Structures Limited,EQ,INE197A01024,Industrials,Specialty Industrial Machinery
 KAJARIACER,Kajaria Ceramics Limited,EQ,INE217B01036,Industrials,Building Products & Equipment
 KAKATCEM,Kakatiya Cement Sugar & Industries Limited,EQ,INE437B01014,Basic Materials,Building Materials
 KALAMANDIR,Sai Silks (Kalamandir) Limited,EQ,INE438K01021,Consumer Cyclical,Apparel Retail
-KALPATARU,Kalpataru Limited,EQ,INE227J01012,Real Estate,Real Estate - Development
+KALPATARU,Kalpataru Limited,EQ,INE227J01012,Unknown,Unknown
 KALYANKJIL,Kalyan Jewellers India Limited,EQ,INE303R01014,Consumer Cyclical,Luxury Goods
 KAMAHOLD,Kama Holdings Limited,EQ,INE411F01010,Industrials,Conglomerates
-KAMANWALA,Kamanwala Housing Construction Limited,EQ,INE344D01018,Real Estate,Real Estate - Development
+KAMANWALA,Kamanwala Housing Construction Limited,EQ,INE344D01018,Unknown,Unknown
 KAMATHOTEL,Kamat Hotels (I) Limited,EQ,INE967C01018,Consumer Cyclical,Lodging
 KAMDHENU,Kamdhenu Limited,EQ,INE390H01020,Basic Materials,Steel
-KAMOPAINTS,Kamdhenu Ventures Limited,EQ,INE0BTI01037,Unknown,Unknown
+KAMOPAINTS,Kamdhenu Ventures Limited,EQ,INE0BTI01037,Basic Materials,Steel
 KANANIIND,Kanani Industries Limited,EQ,INE879E01037,Consumer Cyclical,Luxury Goods
 KANCHI,Kanchi Karpooram Limited,EQ,INE081G01019,Basic Materials,Specialty Chemicals
-KANCOTEA,Kanco Tea & Industries Limited,EQ,INE398L01017,Unknown,Unknown
+KANCOTEA,Kanco Tea & Industries Limited,EQ,INE398L01017,Consumer Defensive,Farm Products
 KANOHAR,Kanohar Electricals Limited,EQ,INE877D01025,Unknown,Unknown
 KANPRPLA,Kanpur Plastipack Limited,EQ,INE694E01014,Consumer Cyclical,Packaging & Containers
 KANSAINER,Kansai Nerolac Paints Limited,EQ,INE531A01024,Basic Materials,Specialty Chemicals
@@ -1156,7 +1156,7 @@ KIRLFER,Kirloskar Ferrous Industries Limited,EQ,INE884B01025,Industrials,Metal F
 KIRLOSBROS,Kirloskar Brothers Limited,EQ,INE732A01036,Industrials,Specialty Industrial Machinery
 KIRLOSENG,Kirloskar Oil Engines Limited,EQ,INE146L01010,Industrials,Specialty Industrial Machinery
 KIRLOSIND,Kirloskar Industries Limited,EQ,INE250A01039,Industrials,Metal Fabrication
-KIRLPNU,Kirloskar Pneumatic Company Limited,EQ,INE811A01038,Unknown,Unknown
+KIRLPNU,Kirloskar Pneumatic Company Limited,EQ,INE811A01038,Industrials,Specialty Industrial Machinery
 KISSHT,OnEMI Technology Solutions Limited,EQ,INE12F801023,Financial Services,Credit Services
 KITEX,Kitex Garments Limited,EQ,INE602G01020,Consumer Cyclical,Apparel Manufacturing
 KJMCFIN,KJMC Financial Services Limited,EQ,INE533C01018,Financial Services,Capital Markets
@@ -1173,29 +1173,29 @@ KOKUYOCMLN,Kokuyo Camlin Limited,EQ,INE760A01029,Industrials,Business Equipment 
 KOLTEPATIL,Kolte - Patil Developers Limited,EQ,INE094I01018,Real Estate,Real Estate - Development
 KOPRAN,Kopran Limited,EQ,INE082A01010,Healthcare,Drug Manufacturers - General
 KOTAKBANK,Kotak Mahindra Bank Limited,EQ,INE237A01036,Financial Services,Banks - Regional
-KOTARISUG,Kothari Sugars And Chemicals Limited,EQ,INE419A01022,Unknown,Unknown
+KOTARISUG,Kothari Sugars And Chemicals Limited,EQ,INE419A01022,Consumer Defensive,Confectioners
 KOTHARIPET,Kothari Petrochemicals Limited,EQ,INE720A01015,Basic Materials,Specialty Chemicals
 KOTHARIPRO,Kothari Products Limited,EQ,INE823A01017,Industrials,Conglomerates
 KOTIC,Kothari Industrial Corporation Limited,EQ,INE972A01020,Basic Materials,Agricultural Inputs
-KOTYARK,Kotyark Industries Limited,EQ,INE0J0B01017,Basic Materials,Specialty Chemicals
+KOTYARK,Kotyark Industries Limited,EQ,INE0J0B01017,Unknown,Unknown
 KOVAI,Kovai Medical Center & Hospital Limited,EQ,INE177F01017,Healthcare,Medical Care Facilities
 KPEL,K.P. Energy Limited,EQ,INE127T01021,Industrials,Engineering & Construction
 KPIGREEN,KPI Green Energy Limited,EQ,INE542W01025,Utilities,Utilities - Renewable
 KPIL,Kalpataru Projects International Limited,EQ,INE220B01022,Industrials,Engineering & Construction
-KPITTECH,KPIT Technologies Limited,EQ,INE04I401011,Technology,Software - Application
+KPITTECH,KPIT Technologies Limited,EQ,INE04I401011,Unknown,Unknown
 KPL,Kwality Pharmaceuticals Limited,EQ,INE552U01010,Healthcare,Drug Manufacturers - Specialty & Generic
 KPRMILL,K.P.R. Mill Limited,EQ,INE930H01031,Consumer Cyclical,Textile Manufacturing
 KRBL,KRBL Limited,EQ,INE001B01026,Consumer Defensive,Packaged Foods
 KREBSBIO,Krebs Biochemicals and Industries Limited,EQ,INE268B01013,Healthcare,Drug Manufacturers - Specialty & Generic
-KRIDHANINF,Kridhan Infra Limited,EQ,INE524L01026,Basic Materials,Steel
+KRIDHANINF,Kridhan Infra Limited,EQ,INE524L01026,Unknown,Unknown
 KRISHANA,Krishana Phoschem Limited,EQ,INE506W01020,Basic Materials,Agricultural Inputs
 KRISHIVAL,Krishival Foods Limited,EQ,INE0GGO01015,Consumer Defensive,Packaged Foods
 KRISHNADEF,Krishna Defence And Allied Industries Limited,EQ,INE0J5601015,Industrials,Specialty Industrial Machinery
 KRITI,Kriti Industries (India) Limited,EQ,INE479D01038,Industrials,Building Products & Equipment
 KRITIKA,Kritika Wires Limited,EQ,INE00Z501029,Basic Materials,Steel
-KRITINUT,Kriti Nutrients Limited,EQ,INE798K01010,Consumer Defensive,Packaged Foods
+KRITINUT,Kriti Nutrients Limited,EQ,INE798K01010,Unknown,Unknown
 KRN,KRN Heat Exchanger and Refrigeration Limited,EQ,INE0Q3J01015,Technology,Electronic Components
-KRONOX,Kronox Lab Sciences Limited,EQ,INE0ATZ01017,Unknown,Unknown
+KRONOX,Kronox Lab Sciences Limited,EQ,INE0ATZ01017,Basic Materials,Specialty Chemicals
 KROSS,Kross Limited,EQ,INE0O6601022,Consumer Cyclical,Auto Parts
 KRSNAA,Krsnaa Diagnostics Limited,EQ,INE08LI01020,Healthcare,Diagnostics & Research
 KRYSTAL,Krystal Integrated Services Limited,EQ,INE0QN801017,Industrials,Specialty Business Services
@@ -1204,7 +1204,7 @@ KSCL,Kaveri Seed Company Limited,EQ,INE455I01029,Basic Materials,Agricultural In
 KSE,KSE Limited,EQ,INE953E01022,Consumer Defensive,Packaged Foods
 KSHINTL,KSH International Limited,EQ,INE987S01020,Industrials,Electrical Equipment & Parts
 KSL,Kalyani Steels Limited,EQ,INE907A01026,Basic Materials,Steel
-KSOLVES,Ksolves India Limited,EQ,INE0D6I01023,Unknown,Unknown
+KSOLVES,Ksolves India Limited,EQ,INE0D6I01023,Technology,Software - Application
 KTKBANK,The Karnataka Bank Limited,EQ,INE614B01018,Financial Services,Banks - Regional
 KUANTUM,Kuantum Papers Limited,EQ,INE529I01021,Basic Materials,Paper & Paper Products
 KUSUMGAR,Kusumgar Limited,EQ,INE0ISX01025,Consumer Cyclical,Textile Manufacturing
@@ -1216,10 +1216,10 @@ LALITHAA,Lalithaa Jewellery Mart Limited,EQ,INE0K9O01026,Consumer Cyclical,Luxur
 LALPATHLAB,Dr. Lal Path Labs Ltd.,EQ,INE600L01024,Healthcare,Diagnostics & Research
 LAMBODHARA,Lambodhara Textiles Limited,EQ,INE112F01022,Consumer Cyclical,Textile Manufacturing
 LANCER,Lancer Container Lines Limited,EQ,INE359U01028,Industrials,Integrated Freight & Logistics
-LANDMARK,Landmark Cars Limited,EQ,INE559R01029,Consumer Cyclical,Auto & Truck Dealerships
+LANDMARK,Landmark Cars Limited,EQ,INE559R01029,Unknown,Unknown
 LAOPALA,La Opala RG Limited,EQ,INE059D01020,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 LASERPOWER,Laser Power & Infra Limited,EQ,INE17IR01028,Industrials,Electrical Equipment & Parts
-LATENTVIEW,Latent View Analytics Limited,EQ,INE0I7C01011,Industrials,Consulting Services
+LATENTVIEW,Latent View Analytics Limited,EQ,INE0I7C01011,Unknown,Unknown
 LATTEYS,Latteys Industries Limited,EQ,INE262Z01023,Industrials,Specialty Industrial Machinery
 LAURUSLABS,Laurus Labs Limited,EQ,INE947Q01028,Healthcare,Drug Manufacturers - Specialty & Generic
 LAXMICOT,Laxmi Cotspin Limited,EQ,INE801V01019,Consumer Cyclical,Textile Manufacturing
@@ -1228,7 +1228,7 @@ LAXMIINDIA,Laxmi India Finance Limited,EQ,INE06WU01026,Financial Services,Credit
 LCCINFOTEC,LCC Infotech Limited,EQ,INE938A01021,Consumer Defensive,Education & Training Services
 LCCPROJECT,LCC Projects Limited,EQ,INE1FPN01026,Unknown,Unknown
 LCL,Lohia Corp Limited,EQ,INE0QJW01029,Industrials,Specialty Industrial Machinery
-LEAPIND,LEAP India Limited,EQ,INE00GO01025,Unknown,Unknown
+LEAPIND,LEAP India Limited,EQ,INE00GO01025,Industrials,Integrated Freight & Logistics
 LEENEE,Lee & Nee Softwares Exports Limited,EQ,INE791B01014,Technology,Information Technology Services
 LEMONTREE,Lemon Tree Hotels Limited,EQ,INE970X01018,Consumer Cyclical,Lodging
 LENSKART,Lenskart Solutions Limited,EQ,INE956O01016,Healthcare,Medical Instruments & Supplies
@@ -1252,7 +1252,7 @@ LMW,LMW Limited,EQ,INE269B01029,Industrials,Specialty Industrial Machinery
 LODHA,Lodha Developers Limited,EQ,INE670K01029,Real Estate,Real Estate - Development
 LOKESHMACH,Lokesh Machines Limited,EQ,INE397H01017,Industrials,Specialty Industrial Machinery
 LORDSCHLO,Lords Chloro Alkali Limited,EQ,INE846D01012,Basic Materials,Chemicals
-LOTUSCHO,Lotus Chocolate Company Limited,EQ,INE026D01011,Unknown,Unknown
+LOTUSCHO,Lotus Chocolate Company Limited,EQ,INE026D01011,Consumer Defensive,Confectioners
 LOTUSDEV,Sri Lotus Developers and Realty Limited,EQ,INE0V9Q01010,Industrials,Engineering & Construction
 LOTUSEYE,Lotus Eye Hospital and Institute Limited,EQ,INE947I01017,Healthcare,Medical Care Facilities
 LOVABLE,Lovable Lingerie Limited,EQ,INE597L01014,Consumer Cyclical,Apparel Manufacturing
@@ -1260,12 +1260,12 @@ LOYALTEX,Loyal Textile Mills Limited,EQ,INE970D01010,Consumer Cyclical,Textile M
 LPDC,Landmark Property Development Company Limited,EQ,INE197J01017,Real Estate,Real Estate Services
 LT,Larsen & Toubro Limited,EQ,INE018A01030,Industrials,Engineering & Construction
 LTF,L&T Finance Limited,EQ,INE498L01015,Financial Services,Credit Services
-LTFOODS,LT Foods Limited,EQ,INE818H01020,Consumer Defensive,Packaged Foods
+LTFOODS,LT Foods Limited,EQ,INE818H01020,Unknown,Unknown
 LTM,LTM Limited,EQ,INE214T01019,Technology,Information Technology Services
 LTTS,L&T Technology Services Limited,EQ,INE010V01017,Technology,Information Technology Services
 LUMAXIND,Lumax Industries Limited,EQ,INE162B01018,Consumer Cyclical,Auto Parts
 LUMAXTECH,Lumax Auto Technologies Limited,EQ,INE872H01027,Consumer Cyclical,Auto Parts
-LUMINO,Lumino Industries Limited,EQ,INE185Q01025,Unknown,Unknown
+LUMINO,Lumino Industries Limited,EQ,INE185Q01025,Industrials,Electrical Equipment & Parts
 LUPIN,Lupin Limited,EQ,INE326A01037,Healthcare,Drug Manufacturers - Specialty & Generic
 LUXIND,Lux Industries Limited,EQ,INE150G01020,Consumer Cyclical,Apparel Manufacturing
 LXCHEM,Laxmi Organic Industries Limited,EQ,INE576O01020,Basic Materials,Specialty Chemicals
@@ -1289,7 +1289,7 @@ MAHLIFE,Mahindra Lifespace Developers Limited,EQ,INE813A01018,Real Estate,Real E
 MAHLOG,Mahindra Logistics Limited,EQ,INE766P01016,Industrials,Integrated Freight & Logistics
 MAHSCOOTER,Maharashtra Scooters Limited,EQ,INE288A01013,Financial Services,Asset Management
 MAHSEAMLES,Maharashtra Seamless Limited,EQ,INE271B01025,Basic Materials,Steel
-MAITHANALL,Maithan Alloys Limited,EQ,INE683C01011,Basic Materials,Steel
+MAITHANALL,Maithan Alloys Limited,EQ,INE683C01011,Unknown,Unknown
 MAJESAUT,Majestic Auto Limited,EQ,INE201B01022,Real Estate,Real Estate Services
 MALLCOM,Mallcom (India) Limited,EQ,INE389C01015,Industrials,Security & Protection Services
 MALUPAPER,Malu Paper Mills Limited,EQ,INE383H01017,Basic Materials,Paper & Paper Products
@@ -1299,7 +1299,7 @@ MANAKCOAT,Manaksia Coated Metals & Industries Limited,EQ,INE830Q01018,Industrial
 MANAKSIA,Manaksia Limited,EQ,INE015D01022,Industrials,Metal Fabrication
 MANALIPETC,Manali Petrochemicals Limited,EQ,INE201A01024,Basic Materials,Specialty Chemicals
 MANAPPURAM,Manappuram Finance Limited,EQ,INE522D01027,Financial Services,Credit Services
-MANBA,Manba Finance Limited,EQ,INE939X01013,Unknown,Unknown
+MANBA,Manba Finance Limited,EQ,INE939X01013,Financial Services,Credit Services
 MANCREDIT,Mangal Credit and Fincorp Limited,EQ,INE545L01039,Financial Services,Credit Services
 MANGALAM,Mangalam Drugs And Organics Limited,EQ,INE584F01014,Healthcare,Drug Manufacturers - Specialty & Generic
 MANGLMCEM,Mangalam Cement Limited,EQ,INE347A01017,Basic Materials,Building Materials
@@ -1314,7 +1314,7 @@ MANORG,Mangalam Organics Limited,EQ,INE370D01013,Basic Materials,Specialty Chemi
 MANYAVAR,Vedant Fashions Limited,EQ,INE825V01034,Consumer Cyclical,Apparel Manufacturing
 MAPMYINDIA,C.E. Info Systems Limited,EQ,INE0BV301023,Technology,Software - Infrastructure
 MARALOVER,Maral Overseas Limited,EQ,INE882A01013,Consumer Cyclical,Textile Manufacturing
-MARATHON,Marathon Nextgen Realty Limited,EQ,INE182D01020,Real Estate,Real Estate - Development
+MARATHON,Marathon Nextgen Realty Limited,EQ,INE182D01020,Unknown,Unknown
 MARICO,Marico Limited,EQ,INE196A01026,Consumer Defensive,Household & Personal Products
 MARINE,Marine Electricals (India) Limited,EQ,INE01JE01028,Industrials,Electrical Equipment & Parts
 MARKOLINES,Markolines Pavement Technologies Limited,EQ,INE0FW001016,Industrials,Infrastructure Operations
@@ -1338,7 +1338,7 @@ MBLINFRA,MBL Infrastructure Limited,EQ,INE912H01013,Industrials,Engineering & Co
 MCCHRLS-B,Mac Charles India Limited,EQ,INE435D01014,Industrials,Conglomerates
 MCL,M TEK COPPER LIMITED,EQ,INE813V01022,Basic Materials,Copper
 MCLEODRUSS,Mcleod Russel India Limited,EQ,INE942G01012,Consumer Defensive,Packaged Foods
-MCLOUD,Magellanic Cloud Limited,EQ,INE613C01026,Technology,Information Technology Services
+MCLOUD,Magellanic Cloud Limited,EQ,INE613C01026,Unknown,Unknown
 MCX,Multi Commodity Exchange of India Limited,EQ,INE745G01043,Financial Services,Financial Data & Stock Exchanges
 MEDANTA,Global Health Limited,EQ,INE474Q01031,Healthcare,Medical Care Facilities
 MEDIASSIST,Medi Assist Healthcare Services Limited,EQ,INE456Z01021,Healthcare,Healthcare Plans
@@ -1364,7 +1364,7 @@ MICEL,MIC Electronics Limited,EQ,INE287C01037,Technology,Electronic Components
 MIDHANI,Mishra Dhatu Nigam Limited,EQ,INE099Z01011,Basic Materials,Steel
 MIIL,Meghna Infracon Infrastructure Limited,EQ,INE898Q01015,Real Estate,Real Estate - Development
 MILKYMIST,Milky Mist Dairy Food Limited,EQ,INE00IT01020,Consumer Defensive,Packaged Foods
-MINALIND,Minal Industries Limited,EQ,INE097E01028,Unknown,Unknown
+MINALIND,Minal Industries Limited,EQ,INE097E01028,Consumer Cyclical,Luxury Goods
 MINDACORP,Minda Corporation Limited,EQ,INE842C01021,Consumer Cyclical,Auto Parts
 MINDTECK,Mindteck (India) Limited,EQ,INE110B01017,Technology,Information Technology Services
 MIRZAINT,Mirza International Limited,EQ,INE771A01026,Consumer Cyclical,Footwear & Accessories
@@ -1382,8 +1382,8 @@ MOBIKWIK,One Mobikwik Systems Limited,EQ,INE0HLU01028,Technology,Software - Infr
 MODINATUR,Modi Naturals Limited,EQ,INE537F01012,Consumer Defensive,Packaged Foods
 MODIRUBBER,Modi Rubber Limited,EQ,INE832A01018,Real Estate,Real Estate Services
 MODIS,Modis Navnirman Limited,EQ,INE0L0L01012,Real Estate,Real Estate - Development
-MODTHREAD,Modern Threads (India) Limited,EQ,INE794W01014,Consumer Cyclical,Textile Manufacturing
-MOHITE,Mohite Industries Limited,EQ,INE154B01023,Unknown,Unknown
+MODTHREAD,Modern Threads (India) Limited,EQ,INE794W01014,Unknown,Unknown
+MOHITE,Mohite Industries Limited,EQ,INE154B01023,Consumer Cyclical,Textile Manufacturing
 MOHITIND,Mohit Industries Limited,EQ,INE954E01012,Consumer Cyclical,Textile Manufacturing
 MOIL,MOIL Limited,EQ,INE490G01020,Basic Materials,Other Industrial Metals & Mining
 MOKSH,Moksh Ornaments Limited,EQ,INE514Y01020,Consumer Cyclical,Luxury Goods
@@ -1395,20 +1395,20 @@ MOMSBELIEF,Rays of Belief Limited,EQ,INE1FCO01014,Unknown,Unknown
 MONARCH,Monarch Networth Capital Limited,EQ,INE903D01011,Financial Services,Capital Markets
 MONEYBOXX,Moneyboxx Finance Limited,EQ,INE296Q01012,Financial Services,Credit Services
 MONEYVIEW,Moneyview Limited,EQ,INE0PTN01011,Unknown,Unknown
-MONTECARLO,Monte Carlo Fashions Limited,EQ,INE950M01013,Unknown,Unknown
+MONTECARLO,Monte Carlo Fashions Limited,EQ,INE950M01013,Consumer Cyclical,Apparel Manufacturing
 MOSCHIP,Moschip Technologies Limited,EQ,INE935B01025,Technology,Semiconductor Equipment & Materials
 MOTHERSON,Samvardhana Motherson International Limited,EQ,INE775A01035,Consumer Cyclical,Auto Parts
 MOTILALOFS,Motilal Oswal Financial Services Limited,EQ,INE338I01027,Financial Services,Capital Markets
 MOTISONS,Motisons Jewellers Limited,EQ,INE0FRK01020,Consumer Cyclical,Luxury Goods
 MOTOGENFIN,The Motor & General Finance Limited,EQ,INE861B01023,Real Estate,Real Estate Services
-MPDL,MPDL Limited,EQ,INE493H01014,Unknown,Unknown
+MPDL,MPDL Limited,EQ,INE493H01014,Real Estate,Real Estate - Development
 MPHASIS,MphasiS Limited,EQ,INE356A01018,Technology,Information Technology Services
 MPIMANIPAL,Manipal Payment and Identity Solutions Limited,EQ,INE241U01028,Unknown,Unknown
 MPSLTD,MPS Limited,EQ,INE943D01017,Communication Services,Publishing
 MRF,MRF Limited,EQ,INE883A01011,Consumer Cyclical,Auto Parts
-MROTEK,MRO-TEK Networks Limited,EQ,INE398B01018,Unknown,Unknown
+MROTEK,MRO-TEK Networks Limited,EQ,INE398B01018,Technology,Communication Equipment
 MRPL,Mangalore Refinery and Petrochemicals Limited,EQ,INE103A01014,Energy,Oil & Gas Refining & Marketing
-MSL,Mangalam Seeds Limited,EQ,INE829S01016,Basic Materials,Agricultural Inputs
+MSL,Mangalam Seeds Limited,EQ,INE829S01016,Unknown,Unknown
 MSPL,MSP Steel & Power Limited,EQ,INE752G01015,Basic Materials,Steel
 MSTCLTD,Mstc Limited,EQ,INE255X01014,Industrials,Conglomerates
 MSUMI,Motherson Sumi Wiring India Limited,EQ,INE0FS801015,Consumer Cyclical,Auto Parts
@@ -1416,10 +1416,10 @@ MTARTECH,Mtar Technologies Limited,EQ,INE864I01014,Industrials,Specialty Industr
 MTNL,Mahanagar Telephone Nigam Limited,EQ,INE153A01019,Communication Services,Telecom Services
 MUFIN,Mufin Green Finance Limited,EQ,INE08KJ01020,Financial Services,Credit Services
 MUFTI,Credo Brands Marketing Limited,EQ,INE220Q01020,Consumer Cyclical,Apparel Retail
-MUKANDLTD,Mukand Limited,EQ,INE304A01026,Unknown,Unknown
+MUKANDLTD,Mukand Limited,EQ,INE304A01026,Basic Materials,Steel
 MUKESHB,Mukesh Babu Financial Services Limited,EQ,INE596B01017,Financial Services,Capital Markets
 MUKTAARTS,Mukta Arts Limited,EQ,INE374B01019,Communication Services,Entertainment
-MUNJALAU,Munjal Auto Industries Limited,EQ,INE672B01032,Consumer Cyclical,Auto Parts
+MUNJALAU,Munjal Auto Industries Limited,EQ,INE672B01032,Unknown,Unknown
 MUNJALSHOW,Munjal Showa Limited,EQ,INE577A01027,Consumer Cyclical,Auto Parts
 MURUDCERA,Murudeshwar Ceramics Limited,EQ,INE692B01014,Industrials,Building Products & Equipment
 MUTHOOTCAP,Muthoot Capital Services Limited,EQ,INE296G01013,Financial Services,Credit Services
@@ -1428,14 +1428,14 @@ MUTHOOTMF,Muthoot Microfin Limited,EQ,INE046W01019,Financial Services,Credit Ser
 MVELECTRO,MV Electrosystems Limited,EQ,INE0OWZ01020,Industrials,Electrical Equipment & Parts
 MVGJL,Manoj Vaibhav Gems N Jewellers Limited,EQ,INE0KNT01012,Consumer Cyclical,Luxury Goods
 MWL,Mangalam Worldwide Limited,EQ,INE0JYY01029,Basic Materials,Steel
-MYSORPETRO,Mysore Petro Chemicals Limited,EQ,INE741A01011,Unknown,Unknown
+MYSORPETRO,Mysore Petro Chemicals Limited,EQ,INE741A01011,Basic Materials,Chemicals
 NACLIND,NACL Industries Limited,EQ,INE295D01020,Basic Materials,Agricultural Inputs
 NAGREEKCAP,Nagreeka Capital & Infrastructure Limited,EQ,INE245I01016,Financial Services,Asset Management
 NAGREEKEXP,Nagreeka Exports Limited,EQ,INE123B01028,Consumer Cyclical,Textile Manufacturing
 NAHARCAP,Nahar Capital and Financial Services Limited,EQ,INE049I01012,Financial Services,Capital Markets
 NAHARINDUS,Nahar Industrial Enterprises Limited,EQ,INE289A01011,Consumer Cyclical,Textile Manufacturing
 NAHARPOLY,Nahar Poly Films Limited,EQ,INE308A01027,Consumer Cyclical,Packaging & Containers
-NAHARSPING,Nahar Spinning Mills Limited,EQ,INE290A01027,Unknown,Unknown
+NAHARSPING,Nahar Spinning Mills Limited,EQ,INE290A01027,Consumer Cyclical,Textile Manufacturing
 NAM-INDIA,Nippon Life India Asset Management Limited,EQ,INE298J01013,Financial Services,Asset Management
 NARMADA,Narmada Agrobase Limited,EQ,INE117Z01029,Basic Materials,Agricultural Inputs
 NATCOPHARM,Natco Pharma Limited,EQ,INE987B01026,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -1467,7 +1467,7 @@ NEPHROPLUS,Nephrocare Health Services Limited,EQ,INE428V01029,Healthcare,Medical
 NESCO,Nesco Limited,EQ,INE317F01035,Industrials,Conglomerates
 NESTLEIND,Nestle India Limited,EQ,INE239A01024,Consumer Defensive,Packaged Foods
 NETWEB,Netweb Technologies India Limited,EQ,INE0NT901020,Technology,Computer Hardware
-NETWORK18,Network18 Media & Investments Limited,EQ,INE870H01013,Communication Services,Entertainment
+NETWORK18,Network18 Media & Investments Limited,EQ,INE870H01013,Unknown,Unknown
 NEULANDLAB,Neuland Laboratories Limited,EQ,INE794A01010,Healthcare,Drug Manufacturers - Specialty & Generic
 NEWGEN,Newgen Software Technologies Limited,EQ,INE619B01017,Technology,Software - Infrastructure
 NEXTMEDIA,Next Mediaworks Limited,EQ,INE747B01016,Communication Services,Broadcasting
@@ -1489,7 +1489,7 @@ NILKAMAL,Nilkamal Limited,EQ,INE310A01015,Consumer Cyclical,"Furnishings, Fixtur
 NIMBSPROJ,Nimbus Projects Limited,EQ,INE875B01015,Real Estate,Real Estate - Development
 NINSYS,NINtec Systems Limited,EQ,INE395U01014,Technology,Information Technology Services
 NIPPOBATRY,Indo-National Limited,EQ,INE567A01028,Industrials,Electrical Equipment & Parts
-NIRAJ,Niraj Cement Structurals Limited,EQ,INE368I01016,Unknown,Unknown
+NIRAJ,Niraj Cement Structurals Limited,EQ,INE368I01016,Industrials,Engineering & Construction
 NIRLON,Nirlon Limited,EQ,INE910A01012,Real Estate,Real Estate Services
 NITCO,Nitco Limited,EQ,INE858F01012,Industrials,Building Products & Equipment
 NITINSPIN,Nitin Spinners Limited,EQ,INE229H01012,Consumer Cyclical,Textile Manufacturing
@@ -1535,11 +1535,11 @@ OMINFRAL,OM INFRA LIMITED,EQ,INE239D01028,Industrials,Engineering & Construction
 OMPOWER,Om Power Transmission Limited,EQ,INE25E901019,Industrials,Engineering & Construction
 ONEGLOBAL,One Global Service Provider Limited,EQ,INE670O01013,Healthcare,Pharmaceutical Retailers
 ONEPOINT,One Point One Solutions Limited,EQ,INE840Y01029,Industrials,Specialty Business Services
-ONESOURCE,Onesource Specialty Pharma Limited,EQ,INE013P01021,Healthcare,Biotechnology
+ONESOURCE,Onesource Specialty Pharma Limited,EQ,INE013P01021,Unknown,Unknown
 ONGC,Oil & Natural Gas Corporation Limited,EQ,INE213A01029,Energy,Oil & Gas Integrated
 ONIDA,Onida Electronics Limited,EQ,INE831A01028,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 ONIXSOLAR,Onix Solar Energy Limited,EQ,INE173M01012,Technology,Solar
-ONMOBILE,OnMobile Global Limited,EQ,INE809I01019,Unknown,Unknown
+ONMOBILE,OnMobile Global Limited,EQ,INE809I01019,Communication Services,Telecom Services
 OPTIEMUS,Optiemus Infracom Limited,EQ,INE350C01017,Technology,Electronics & Computer Distribution
 ORBTEXP,Orbit Exports Limited,EQ,INE231G01010,Consumer Cyclical,Textile Manufacturing
 ORCHASP,Orchasp Limited,EQ,INE215B01022,Technology,Software - Application
@@ -1558,7 +1558,7 @@ ORIENTTECH,Orient Technologies Limited,EQ,INE0PPK01015,Technology,Information Te
 ORIRAIL,Oriental Rail Infrastructure Limited,EQ,INE457G01029,Industrials,Railroads
 ORISSAMINE,The Orissa Minerals Development Company Limited,EQ,INE725E01024,Basic Materials,Steel
 ORKLAINDIA,Orkla India Limited,EQ,INE16NZ01023,Consumer Defensive,Packaged Foods
-ORTINGLOBE,ORTIN GLOBAL LIMITED,EQ,INE749B01020,Healthcare,Drug Manufacturers - Specialty & Generic
+ORTINGLOBE,ORTIN GLOBAL LIMITED,EQ,INE749B01020,Unknown,Unknown
 OSWALAGRO,Oswal Agro Mills Limited,EQ,INE142A01012,Real Estate,Real Estate - Development
 OSWALGREEN,Oswal Greentech Limited,EQ,INE143A01010,Financial Services,Asset Management
 OSWALPUMPS,Oswal Pumps Limited,EQ,INE0BYP01024,Industrials,Electrical Equipment & Parts
@@ -1574,7 +1574,7 @@ PANACEABIO,Panacea Biotec Limited,EQ,INE922B01023,Healthcare,Biotechnology
 PANAMAPET,Panama Petrochem Limited,EQ,INE305C01029,Energy,Oil & Gas Refining & Marketing
 PANCHMAHQ,Panchmahal Steel Limited,EQ,INE798F01010,Basic Materials,Steel
 PANORAMA,Panorama Studios International Limited,EQ,INE258R01028,Communication Services,Entertainment
-PANSARI,Pansari Developers Limited,EQ,INE697V01011,Real Estate,Real Estate - Development
+PANSARI,Pansari Developers Limited,EQ,INE697V01011,Unknown,Unknown
 PARACABLES,Paramount Communications Limited,EQ,INE074B01023,Technology,Communication Equipment
 PARADEEP,Paradeep Phosphates Limited,EQ,INE088F01024,Basic Materials,Agricultural Inputs
 PARAGMILK,Parag Milk Foods Limited,EQ,INE883N01014,Consumer Defensive,Packaged Foods
@@ -1585,7 +1585,7 @@ PARIN,Parin Enterprises Limited,EQ,INE00U801010,Consumer Cyclical,"Furnishings, 
 PARKHOSPS,Park Medi World Limited,EQ,INE119201023,Healthcare,Medical Care Facilities
 PARKHOTELS,Apeejay Surrendra Park Hotels Limited,EQ,INE988S01028,Consumer Cyclical,Lodging
 PARNAXLAB,Parnax Lab Limited,EQ,INE383L01019,Healthcare,Drug Manufacturers - Specialty & Generic
-PASHUPATI,Pashupati Cotspin Limited,EQ,INE124Y01028,Consumer Cyclical,Textile Manufacturing
+PASHUPATI,Pashupati Cotspin Limited,EQ,INE124Y01028,Unknown,Unknown
 PASUPTAC,Pasupati Acrylon Limited,EQ,INE818B01023,Consumer Cyclical,Textile Manufacturing
 PATANJALI,Patanjali Foods Limited,EQ,INE619A01035,Consumer Defensive,Packaged Foods
 PATELENG,Patel Engineering Limited,EQ,INE244B01030,Industrials,Engineering & Construction
@@ -1603,7 +1603,7 @@ PEARLPOLY,Pearl Polymers Limited,EQ,INE844A01013,Consumer Cyclical,Packaging & C
 PENIND,Pennar Industries Limited,EQ,INE932A01024,Industrials,Specialty Industrial Machinery
 PENINLAND,Peninsula Land Limited,EQ,INE138A01028,Real Estate,Real Estate - Development
 PERMAGN,Permanent Magnets Limited,EQ,INE418E01018,Industrials,Electrical Equipment & Parts
-PERNIASPOP,Purple Style Labs Limited,EQ,INE0I1B01016,Unknown,Unknown
+PERNIASPOP,Purple Style Labs Limited,EQ,INE0I1B01016,Consumer Cyclical,Apparel Retail
 PERSISTENT,Persistent Systems Limited,EQ,INE262H01021,Technology,Information Technology Services
 PETRONET,Petronet LNG Limited,EQ,INE347G01014,Energy,Oil & Gas Refining & Marketing
 PFC,Power Finance Corporation Limited,EQ,INE134E01011,Financial Services,Credit Services
@@ -1619,7 +1619,7 @@ PHOENXINTL,Phoenix International Limited,EQ,INE245B01011,Real Estate,Real Estate
 PICCADIL,Piccadily Agro Industries Limited,EQ,INE546C01010,Consumer Defensive,Beverages - Wineries & Distilleries
 PIDILITIND,Pidilite Industries Limited,EQ,INE318A01026,Basic Materials,Specialty Chemicals
 PIGL,Power & Instrumentation (Gujarat) Limited,EQ,INE557Z01018,Industrials,Engineering & Construction
-PIIND,PI Industries Limited,EQ,INE603J01030,Unknown,Unknown
+PIIND,PI Industries Limited,EQ,INE603J01030,Basic Materials,Agricultural Inputs
 PILANIINVS,Pilani Investment and Industries Corporation Limited,EQ,INE417C01014,Financial Services,Asset Management
 PILITA,PIL ITALICA LIFESTYLE LIMITED,EQ,INE600A01035,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 PINELABS,Pine Labs Limited,EQ,INE15B701018,Technology,Software - Infrastructure
@@ -1628,7 +1628,7 @@ PIONRINV,Pioneer Investcorp Limited,EQ,INE746D01014,Financial Services,Capital M
 PIRAMALFIN,Piramal Finance Limited,EQ,INE202B01038,Financial Services,Credit Services
 PITTIENG,Pitti Engineering Limited,EQ,INE450D01021,Industrials,Metal Fabrication
 PIXTRANS,Pix Transmissions Limited,EQ,INE751B01018,Industrials,Specialty Industrial Machinery
-PLASTIBLEN,Plastiblends India Limited,EQ,INE083C01022,Unknown,Unknown
+PLASTIBLEN,Plastiblends India Limited,EQ,INE083C01022,Basic Materials,Specialty Chemicals
 PLATIND,Platinum Industries Limited,EQ,INE0PT501018,Basic Materials,Specialty Chemicals
 PLAZACABLE,Plaza Wires Limited,EQ,INE0INJ01017,Industrials,Electrical Equipment & Parts
 PML,Paul Merchants Limited,EQ,INE291E01019,Financial Services,Capital Markets
@@ -1694,7 +1694,7 @@ PTCIL,PTC Industries Limited,EQ,INE596F01018,Industrials,Metal Fabrication
 PTL,PTL Enterprises Limited,EQ,INE034D01049,Real Estate,Real Estate Services
 PUNJABCHEM,Punjab Chemicals & Crop Protection Limited,EQ,INE277B01014,Basic Materials,Chemicals
 PURVA,Puravankara Limited,EQ,INE323I01011,Real Estate,Real Estate - Development
-PVP,PVP Ventures Limited,EQ,INE362A01016,Unknown,Unknown
+PVP,PVP Ventures Limited,EQ,INE362A01016,Industrials,Conglomerates
 PVRINOX,PVR INOX Limited,EQ,INE191H01014,Communication Services,Entertainment
 PVSL,Popular Vehicles and Services Limited,EQ,INE772T01024,Consumer Cyclical,Auto & Truck Dealerships
 PWL,Physicswallah Limited,EQ,INE0LP301011,Consumer Defensive,Education & Training Services
@@ -1706,7 +1706,7 @@ QUICKHEAL,Quick Heal Technologies Limited,EQ,INE306L01010,Technology,Software - 
 RACE,Race Eco Chain Limited,EQ,INE084Q01012,Industrials,Waste Management
 RACLGEAR,RACL Geartech Limited,EQ,INE704B01017,Consumer Cyclical,Auto Parts
 RADAAN,Radaan Mediaworks India Limited,EQ,INE874F01027,Communication Services,Entertainment
-RADIANTCMS,Radiant Cash Management Services Limited,EQ,INE855R01021,Unknown,Unknown
+RADIANTCMS,Radiant Cash Management Services Limited,EQ,INE855R01021,Industrials,Specialty Business Services
 RADICO,Radico Khaitan Limited,EQ,INE944F01028,Consumer Defensive,Beverages - Wineries & Distilleries
 RADIOCITY,Music Broadcast Limited,EQ,INE919I01024,Communication Services,Broadcasting
 RAILTEL,Railtel Corporation Of India Limited,EQ,INE0DD101019,Communication Services,Telecom Services
@@ -1718,7 +1718,7 @@ RAJPALAYAM,Rajapalayam Mills Limited,EQ,INE296E01026,Consumer Cyclical,Textile M
 RAJRATAN,Rajratan Global Wire Limited,EQ,INE451D01029,Basic Materials,Steel
 RAJSREESUG,Rajshree Sugars & Chemicals Limited,EQ,INE562B01019,Consumer Defensive,Confectioners
 RAJTV,Raj Television Network Limited,EQ,INE952H01027,Communication Services,Broadcasting
-RALLIS,Rallis India Limited,EQ,INE613A01020,Basic Materials,Agricultural Inputs
+RALLIS,Rallis India Limited,EQ,INE613A01020,Unknown,Unknown
 RAMANEWS,Shree Rama Newsprint Limited,EQ,INE278B01020,Consumer Defensive,Beverages - Non-Alcoholic
 RAMAPHO,Rama Phosphates Limited,EQ,INE809A01032,Basic Materials,Agricultural Inputs
 RAMASTEEL,Rama Steel Tubes Limited,EQ,INE230R01035,Basic Materials,Steel
@@ -1765,18 +1765,18 @@ RIIL,Reliance Industrial Infrastructure Limited,EQ,INE046A01015,Industrials,Engi
 RIR,RIR Power Electronics Limited,EQ,INE302D01024,Technology,Semiconductors
 RISHABH,Rishabh Instruments Limited,EQ,INE0N2P01017,Technology,Scientific & Technical Instruments
 RITCO,Ritco Logistics Limited,EQ,INE01EG01016,Industrials,Integrated Freight & Logistics
-RITES,RITES Limited,EQ,INE320J01015,Industrials,Engineering & Construction
+RITES,RITES Limited,EQ,INE320J01015,Unknown,Unknown
 RKDL,Ravi Kumar Distilleries Limited,EQ,INE722J01012,Consumer Defensive,Beverages - Wineries & Distilleries
 RKEC,RKEC Projects Limited,EQ,INE786W01010,Industrials,Engineering & Construction
 RKFORGE,Ramkrishna Forgings Limited,EQ,INE399G01023,Industrials,Metal Fabrication
 RKSWAMY,R K Swamy Limited,EQ,INE0NQ801033,Communication Services,Advertising Agencies
 RMC,RMC Switchgears Limited,EQ,INE655V01019,Industrials,Electrical Equipment & Parts
-RMDRIP,R M Drip and Sprinklers Systems Limited,EQ,INE219Y01026,Unknown,Unknown
+RMDRIP,R M Drip and Sprinklers Systems Limited,EQ,INE219Y01026,Industrials,Farm & Heavy Construction Machinery
 RML,Rane (Madras) Limited,EQ,INE050H01012,Consumer Cyclical,Auto Parts
 ROHLTD,Royal Orchid Hotels Limited,EQ,INE283H01019,Consumer Cyclical,Lodging
 ROLEXRINGS,Rolex Rings Limited,EQ,INE645S01024,Industrials,Metal Fabrication
-ROML,Raj Oil Mills Limited,EQ,INE294G01026,Unknown,Unknown
-ROSSARI,Rossari Biotech Limited,EQ,INE02A801020,Basic Materials,Specialty Chemicals
+ROML,Raj Oil Mills Limited,EQ,INE294G01026,Consumer Defensive,Packaged Foods
+ROSSARI,Rossari Biotech Limited,EQ,INE02A801020,Unknown,Unknown
 ROSSELLIND,Rossell India Limited,EQ,INE847C01020,Consumer Defensive,Farm Products
 ROSSTECH,Rossell Techsys Limited,EQ,INE0OJW01016,Industrials,Aerospace & Defense
 ROTO,Roto Pumps Limited,EQ,INE535D01037,Industrials,Specialty Industrial Machinery
@@ -1801,7 +1801,7 @@ RTNPOWER,RattanIndia Power Limited,EQ,INE399K01017,Utilities,Utilities - Indepen
 RUBFILA,Rubfila International Limited,EQ,INE642C01025,Basic Materials,Specialty Chemicals
 RUBICON,Rubicon Research Limited,EQ,INE506V01022,Healthcare,Drug Manufacturers - General
 RUBYMILLS,The Ruby Mills Limited,EQ,INE301D01026,Consumer Cyclical,Textile Manufacturing
-RUCHINFRA,Ruchi Infrastructure Limited,EQ,INE413B01023,Industrials,Specialty Business Services
+RUCHINFRA,Ruchi Infrastructure Limited,EQ,INE413B01023,Unknown,Unknown
 RUCHIRA,Ruchira Papers Limited,EQ,INE803H01014,Basic Materials,Paper & Paper Products
 RUDRA,Rudra Global Infra Products Limited,EQ,INE027T01023,Basic Materials,Steel
 RUNWALENTR,Runwal Enterprises Limited,EQ,INE804W01029,Unknown,Unknown
@@ -1817,13 +1817,13 @@ SADBHAV,Sadbhav Engineering Limited,EQ,INE226H01026,Industrials,Engineering & Co
 SADBHIN,Sadbhav Infrastructure Project Limited,EQ,INE764L01010,Industrials,Engineering & Construction
 SADHNANIQ,Sadhana Nitrochem Limited,EQ,INE888C01040,Basic Materials,Chemicals
 SAFARI,Safari Industries (India) Limited,EQ,INE429E01023,Consumer Cyclical,Footwear & Accessories
-SAGARDEEP,Sagardeep Alloys Limited,EQ,INE976T01013,Unknown,Unknown
+SAGARDEEP,Sagardeep Alloys Limited,EQ,INE976T01013,Basic Materials,Copper
 SAGCEM,Sagar Cements Limited,EQ,INE229C01021,Basic Materials,Building Materials
 SAGILITY,SAGILITY LIMITED,EQ,INE0W2G01015,Healthcare,Health Information Services
 SAHLIBHFI,Shalibhadra Finance Limited,EQ,INE861D01011,Financial Services,Credit Services
 SAHYADRI,Sahyadri Industries Limited,EQ,INE280H01015,Industrials,Building Products & Equipment
 SAICAPI,Sai Capital Limited,EQ,INE531X01018,Financial Services,Capital Markets
-SAIL,Steel Authority of India Limited,EQ,INE114A01011,Unknown,Unknown
+SAIL,Steel Authority of India Limited,EQ,INE114A01011,Basic Materials,Steel
 SAILIFE,Sai Life Sciences Limited,EQ,INE570L01029,Healthcare,Diagnostics & Research
 SAIPARENT,Sai Parenterals Limited,EQ,INE0H9F01037,Healthcare,Drug Manufacturers - General
 SAKAR,Sakar Healthcare Limited,EQ,INE732S01012,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -1843,16 +1843,16 @@ SAMPANN,Sampann Utpadan India Limited,EQ,INE735M01018,Basic Materials,Specialty 
 SANATHAN,Sanathan Textiles Limited,EQ,INE0JPD01013,Consumer Cyclical,Textile Manufacturing
 SANDESH,The Sandesh Limited,EQ,INE583B01015,Communication Services,Publishing
 SANDHAR,Sandhar Technologies Limited,EQ,INE278H01035,Consumer Cyclical,Auto Parts
-SANDUMA,Sandur Manganese & Iron Ores Limited,EQ,INE149K01016,Basic Materials,Steel
+SANDUMA,Sandur Manganese & Iron Ores Limited,EQ,INE149K01016,Unknown,Unknown
 SANGAMIND,Sangam (India) Limited,EQ,INE495C01010,Consumer Cyclical,Textile Manufacturing
 SANGHVIMOV,Sanghvi Movers Limited,EQ,INE989A01032,Industrials,Rental & Leasing Services
 SANOFI,Sanofi India Limited,EQ,INE058A01010,Healthcare,Drug Manufacturers - General
 SANOFICONR,Sanofi Consumer Healthcare India Limited,EQ,INE0UOS01011,Healthcare,Drug Manufacturers - General
 SANSERA,Sansera Engineering Limited,EQ,INE953O01021,Consumer Cyclical,Auto Parts
 SANSTAR,Sanstar Limited,EQ,INE08NE01025,Basic Materials,Chemicals
-SAPPHIRE,Sapphire Foods India Limited,EQ,INE806T01020,Consumer Cyclical,Restaurants
+SAPPHIRE,Sapphire Foods India Limited,EQ,INE806T01020,Unknown,Unknown
 SAPPL,Shree Ajit Pulp & Paper Limited,EQ,INE185C01017,Basic Materials,Paper & Paper Products
-SARDAEN,Sarda Energy & Minerals Limited,EQ,INE385C01021,Basic Materials,Steel
+SARDAEN,Sarda Energy & Minerals Limited,EQ,INE385C01021,Unknown,Unknown
 SAREGAMA,Saregama India Limited,EQ,INE979A01025,Communication Services,Entertainment
 SARLAPOLY,Sarla Performance Fibers Limited,EQ,INE453D01025,Consumer Cyclical,Textile Manufacturing
 SARVESHWAR,Sarveshwar Foods Limited,EQ,INE324X01026,Consumer Defensive,Packaged Foods
@@ -1872,7 +1872,7 @@ SBILIFE,SBI Life Insurance Company Limited,EQ,INE123W01016,Financial Services,In
 SBIN,State Bank of India,EQ,INE062A01020,Financial Services,Banks - Regional
 SCANSTL,Scan Steels Limited,EQ,INE099G01011,Basic Materials,Steel
 SCHAEFFLER,Schaeffler India Limited,EQ,INE513A01022,Consumer Cyclical,Auto Parts
-SCHAND,S Chand And Company Limited,EQ,INE807K01035,Unknown,Unknown
+SCHAND,S Chand And Company Limited,EQ,INE807K01035,Communication Services,Publishing
 SCHNEIDER,Schneider Electric Infrastructure Limited,EQ,INE839M01018,Industrials,Electrical Equipment & Parts
 SCI,Shipping Corporation Of India Limited,EQ,INE109A01011,Industrials,Marine Shipping
 SCILAL,Shipping Corporation of India Land and Assets Limited,EQ,INE0PB301013,Real Estate,Real Estate Services
@@ -1907,7 +1907,7 @@ SHAH,Shah Metacorp Limited,EQ,INE482J01021,Basic Materials,Steel
 SHAHINVEST,Shah Investor's Home Limited,EQ,INE029N01014,Unknown,Unknown
 SHAILY,Shaily Engineering Plastics Limited,EQ,INE151G01028,Basic Materials,Specialty Chemicals
 SHAKTIPUMP,Shakti Pumps (India) Limited,EQ,INE908D01010,Industrials,Specialty Industrial Machinery
-SHALBY,Shalby Limited,EQ,INE597J01018,Healthcare,Medical Care Facilities
+SHALBY,Shalby Limited,EQ,INE597J01018,Unknown,Unknown
 SHALPAINTS,Shalimar Paints Limited,EQ,INE849C01026,Basic Materials,Specialty Chemicals
 SHANKARA,Shankara Building Products Limited,EQ,INE274V01019,Consumer Cyclical,Home Improvement Retail
 SHANKESH,Shankesh Jewellers Limited,EQ,INE1WFC01025,Consumer Cyclical,Luxury Goods
@@ -1918,7 +1918,7 @@ SHARDACROP,Sharda Cropchem Limited,EQ,INE221J01015,Basic Materials,Agricultural 
 SHARDAMOTR,Sharda Motor Industries Limited,EQ,INE597I01028,Consumer Cyclical,Auto Parts
 SHARDUL,Shardul Securities Limited,EQ,INE037B01020,Financial Services,Capital Markets
 SHAREINDIA,Share India Securities Limited,EQ,INE932X01026,Financial Services,Capital Markets
-SHBAJRG,Shri Bajrang Alliance Limited,EQ,INE402H01015,Basic Materials,Steel
+SHBAJRG,Shri Bajrang Alliance Limited,EQ,INE402H01015,Unknown,Unknown
 SHEMAROO,Shemaroo Entertainment Limited,EQ,INE363M01019,Communication Services,Entertainment
 SHERVANI,Shervani Industrial Syndicate Limited,EQ,INE011D01013,Real Estate,Real Estate - Development
 SHILCTECH,Shilchar Technologies Limited,EQ,INE024F01011,Industrials,Electrical Equipment & Parts
@@ -1957,9 +1957,9 @@ SICALLOG,Sical Logistics Limited,EQ,INE075B01020,Industrials,Integrated Freight 
 SIEL,Superior Industrial Enterprises Limited,EQ,INE843L01012,Consumer Cyclical,Packaging & Containers
 SIEMENS,Siemens Limited,EQ,INE003A01024,Industrials,Specialty Industrial Machinery
 SIGACHI,Sigachi Industries Limited,EQ,INE0D0K01022,Healthcare,Drug Manufacturers - Specialty & Generic
-SIGIND,Signet Industries Limited,EQ,INE529F01035,Unknown,Unknown
+SIGIND,Signet Industries Limited,EQ,INE529F01035,Industrials,Conglomerates
 SIGMA,Sigma Solve Limited,EQ,INE0A0S01028,Technology,Information Technology Services
-SIGMAADV,SIGMA ADVANCED SYSTEMS LIMITED,EQ,INE933B01012,Unknown,Unknown
+SIGMAADV,SIGMA ADVANCED SYSTEMS LIMITED,EQ,INE933B01012,Industrials,Aerospace & Defense
 SIGNATURE,Signatureglobal (India) Limited,EQ,INE903U01023,Real Estate,Real Estate - Development
 SIGNPOST,Signpost India Limited,EQ,INE0KGZ01021,Communication Services,Advertising Agencies
 SIKA,Sika Interplant Systems Limited,EQ,INE438E01032,Industrials,Aerospace & Defense
@@ -1979,11 +1979,11 @@ SIYSIL,Siyaram Silk Mills Limited,EQ,INE076B01028,Consumer Cyclical,Textile Manu
 SJS,S.J.S. Enterprises Limited,EQ,INE284S01014,Consumer Cyclical,Auto Parts
 SJVN,SJVN Limited,EQ,INE002L01015,Utilities,Utilities - Renewable
 SKFINDIA,SKF India Limited,EQ,INE640A01023,Industrials,Tools & Accessories
-SKFINDUS,SKF India (Industrial) Limited,EQ,INE2J8701016,Unknown,Unknown
+SKFINDUS,SKF India (Industrial) Limited,EQ,INE2J8701016,Industrials,Tools & Accessories
 SKIPPER,Skipper Limited,EQ,INE439E01022,Industrials,Engineering & Construction
 SKMEGGPROD,SKM Egg Products Export (India) Limited,EQ,INE411D01023,Consumer Defensive,Packaged Foods
 SKYGOLD,SKY GOLD AND DIAMONDS LIMITED,EQ,INE01IU01018,Consumer Cyclical,Luxury Goods
-SKYWAYS,Skyways Air Services Limited,EQ,INE0PX301025,Unknown,Unknown
+SKYWAYS,Skyways Air Services Limited,EQ,INE0PX301025,Industrials,Integrated Freight & Logistics
 SMARTLINK,Smartlink Holdings Limited,EQ,INE178C01020,Technology,Communication Equipment
 SMARTWORKS,Smartworks Coworking Spaces Limited,EQ,INE0NAZ01010,Real Estate,Real Estate Services
 SMCGLOBAL,SMC Global Securities Limited,EQ,INE103C01036,Financial Services,Capital Markets
@@ -1991,7 +1991,7 @@ SMLMAH,SML Mahindra Limited,EQ,INE294B01019,Consumer Cyclical,Auto Manufacturers
 SMSPHARMA,SMS Pharmaceuticals Limited,EQ,INE812G01025,Healthcare,Drug Manufacturers - General
 SMT,Sahajanand Medical Technologies Limited,EQ,INE356Y01018,Unknown,Unknown
 SNOWMAN,Snowman Logistics Limited,EQ,INE734N01019,Industrials,Integrated Freight & Logistics
-SOBHA,Sobha Limited,EQ,INE671H01015,Unknown,Unknown
+SOBHA,Sobha Limited,EQ,INE671H01015,Real Estate,Real Estate - Development
 SOFTTECH,Softtech Engineers Limited,EQ,INE728Z01015,Technology,Software - Application
 SOLARA,Solara Active Pharma Sciences Limited,EQ,INE624Z01016,Healthcare,Drug Manufacturers - Specialty & Generic
 SOLARINDS,Solar Industries India Limited,EQ,INE343H01029,Basic Materials,Specialty Chemicals
@@ -2003,18 +2003,18 @@ SOMICONVEY,Somi Conveyor Beltings Limited,EQ,INE323J01019,Industrials,Specialty 
 SONA,Sonaselection India Limited,EQ,INE0LLZ01011,Unknown,Unknown
 SONACOMS,Sona BLW Precision Forgings Limited,EQ,INE073K01018,Consumer Cyclical,Auto Parts
 SONAL,Sonal Mercantile Limited,EQ,INE321M01017,Financial Services,Credit Services
-SONAMLTD,SONAM LIMITED,EQ,INE00LM01029,Unknown,Unknown
-SONATSOFTW,Sonata Software Limited,EQ,INE269A01021,Technology,Information Technology Services
+SONAMLTD,SONAM LIMITED,EQ,INE00LM01029,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+SONATSOFTW,Sonata Software Limited,EQ,INE269A01021,Unknown,Unknown
 SOTL,Savita Oil Technologies Limited,EQ,INE035D01020,Basic Materials,Specialty Chemicals
 SOUTHBANK,The South Indian Bank Limited,EQ,INE683A01023,Financial Services,Banks - Regional
-SOUTHWEST,South West Pinnacle Exploration Limited,EQ,INE980Y01015,Unknown,Unknown
+SOUTHWEST,South West Pinnacle Exploration Limited,EQ,INE980Y01015,Energy,Oil & Gas Equipment & Services
 SPAL,S. P. Apparels Limited,EQ,INE212I01016,Consumer Cyclical,Apparel Manufacturing
 SPANDANA,Spandana Sphoorty Financial Limited,EQ,INE572J01011,Financial Services,Credit Services
 SPARC,Sun Pharma Advanced Research Company Limited,EQ,INE232I01014,Healthcare,Drug Manufacturers - Specialty & Generic
 SPCENET,Spacenet Enterprises India Limited,EQ,INE970N01027,Financial Services,Capital Markets
 SPECIALITY,Speciality Restaurants Limited,EQ,INE247M01014,Consumer Cyclical,Restaurants
 SPECTRUM,Spectrum Electrical Industries Limited,EQ,INE01EO01010,Industrials,Electrical Equipment & Parts
-SPECTSTM,Spectrum Talent Management Limited,EQ,INE0OL001018,Unknown,Unknown
+SPECTSTM,Spectrum Talent Management Limited,EQ,INE0OL001018,Industrials,Staffing & Employment Services
 SPELS,SPEL Semiconductor Limited,EQ,INE252A01019,Technology,Semiconductors
 SPENCERS,Spencer's Retail Limited,EQ,INE020801028,Consumer Cyclical,Department Stores
 SPIC,Southern Petrochemicals Industries Corporation  Limited,EQ,INE147A01011,Basic Materials,Agricultural Inputs
@@ -2047,16 +2047,16 @@ STEELXIND,STEEL EXCHANGE INDIA LIMITED,EQ,INE503B01021,Basic Materials,Steel
 STEL,Stel Holdings Limited,EQ,INE577L01016,Financial Services,Asset Management
 STERTOOLS,Sterling Tools Limited,EQ,INE334A01023,Industrials,Tools & Accessories
 STLNETWORK,STL Networks Limited,EQ,INE1VXE01018,Communication Services,Telecom Services
-STOVEKRAFT,Stove Kraft Limited,EQ,INE00IN01015,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+STOVEKRAFT,Stove Kraft Limited,EQ,INE00IN01015,Unknown,Unknown
 STUDDS,Studds Accessories Limited,EQ,INE00Q601028,Consumer Cyclical,Auto Parts
 STYL,Seshaasai Technologies Limited,EQ,INE04VU01023,Technology,Software - Infrastructure
 STYLAMIND,Stylam Industries Limited,EQ,INE239C01020,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 STYLEBAAZA,Baazar Style Retail Limited,EQ,INE01FR01028,Consumer Cyclical,Apparel Retail
-STYRENIX,Styrenix Performance Materials Limited,EQ,INE189B01011,Unknown,Unknown
+STYRENIX,Styrenix Performance Materials Limited,EQ,INE189B01011,Basic Materials,Chemicals
 SUBEXLTD,Subex Limited,EQ,INE754A01055,Technology,Software - Application
 SUBROS,Subros Limited,EQ,INE287B01021,Consumer Cyclical,Auto Parts
 SUDARCOLOR,Sudarshan Colorants India Limited,EQ,INE492A01029,Basic Materials,Specialty Chemicals
-SUDARSCHEM,Sudarshan Chemical Industries Limited,EQ,INE659A01023,Unknown,Unknown
+SUDARSCHEM,Sudarshan Chemical Industries Limited,EQ,INE659A01023,Basic Materials,Specialty Chemicals
 SUDARSHAN,Sudarshan Pharma Industries Limited,EQ,INE00TV01023,Unknown,Unknown
 SUDEEPPHRM,Sudeep Pharma Limited,EQ,INE0QPI01025,Healthcare,Drug Manufacturers - Specialty & Generic
 SUKHJITS,Sukhjit Starch & Chemicals Limited,EQ,INE450E01029,Basic Materials,Specialty Chemicals
@@ -2087,7 +2087,7 @@ SUPREME,Supreme Holdings & Hospitality (India) Limited,EQ,INE822E01011,Real Esta
 SUPREMEIND,Supreme Industries Limited,EQ,INE195A01028,Industrials,Building Products & Equipment
 SUPREMEINF,Supreme Infrastructure India Limited,EQ,INE550H01011,Industrials,Engineering & Construction
 SUPRIYA,Supriya Lifescience Limited,EQ,INE07RO01027,Healthcare,Biotechnology
-SUPTANERY,Super Tannery Limited,EQ,INE460D01038,Unknown,Unknown
+SUPTANERY,Super Tannery Limited,EQ,INE460D01038,Consumer Cyclical,Footwear & Accessories
 SURAJEST,Suraj Estate Developers Limited,EQ,INE843S01025,Real Estate,Real Estate - Development
 SURAJLTD,Suraj Limited,EQ,INE713C01016,Basic Materials,Steel
 SURAKSHA,Suraksha Diagnostic Limited,EQ,INE877V01027,Healthcare,Diagnostics & Research
@@ -2105,18 +2105,18 @@ SUZLON,Suzlon Energy Limited,EQ,INE040H01021,Industrials,Specialty Industrial Ma
 SVGLOBAL,S V Global Mill Limited,EQ,INE159L01013,Real Estate,Real Estate Services
 SVLL,Shree Vasu Logistics Limited,EQ,INE00CE01017,Industrials,Trucking
 SVPGLOB,SVP GLOBAL TEXTILES LIMITED,EQ,INE308E01029,Consumer Cyclical,Textile Manufacturing
-SWANCORP,SWAN CORP LIMITED,EQ,INE665A01038,Unknown,Unknown
-SWARAJ,Swaraj Suiting Limited,EQ,INE0GMR01016,Unknown,Unknown
+SWANCORP,SWAN CORP LIMITED,EQ,INE665A01038,Industrials,Conglomerates
+SWARAJ,Swaraj Suiting Limited,EQ,INE0GMR01016,Consumer Cyclical,Textile Manufacturing
 SWARAJENG,Swaraj Engines Limited,EQ,INE277A01016,Industrials,Farm & Heavy Construction Machinery
 SWASTIKAIN,Swastika Infra Limited,EQ,INE1QJA01015,Unknown,Unknown
 SWELECTES,Swelect Energy Systems Limited,EQ,INE409B01013,Technology,Solar
 SWIGGY,Swiggy Limited,EQ,INE00H001014,Consumer Cyclical,Internet Retail
 SWISSMLTRY,Swiss Military Consumer Goods Limited,EQ,INE010C01025,Consumer Cyclical,Apparel Manufacturing
 SWSOLAR,Sterling and Wilson Renewable Energy Limited,EQ,INE00M201021,Technology,Solar
-SYMBIOTEC,Symbiotec Pharmalab Limited,EQ,INE899I01028,Unknown,Unknown
+SYMBIOTEC,Symbiotec Pharmalab Limited,EQ,INE899I01028,Healthcare,Drug Manufacturers - General
 SYMPHONY,Symphony Limited,EQ,INE225D01027,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 SYNCOMF,Syncom Formulations (India) Limited,EQ,INE312C01025,Healthcare,Drug Manufacturers - Specialty & Generic
-SYNGENE,Syngene International Limited,EQ,INE398R01022,Healthcare,Diagnostics & Research
+SYNGENE,Syngene International Limited,EQ,INE398R01022,Unknown,Unknown
 SYRMA,Syrma SGS Technology Limited,EQ,INE0DYJ01015,Technology,Electronic Components
 SYSTMTXC,Systematix Corporate Services Limited,EQ,INE356B01024,Financial Services,Capital Markets
 TAALTECH,Taal Tech Limited,EQ,INE524T01029,Industrials,Airports & Air Services
@@ -2135,7 +2135,7 @@ TARSONS,Tarsons Products Limited,EQ,INE144Z01023,Healthcare,Medical Instruments 
 TASTYBITE,Tasty Bite Eatables Limited,EQ,INE488B01017,Consumer Defensive,Packaged Foods
 TATACAP,Tata Capital Limited,EQ,INE976I01016,Financial Services,Credit Services
 TATACHEM,Tata Chemicals Limited,EQ,INE092A01019,Basic Materials,Chemicals
-TATACOMM,Tata Communications Limited,EQ,INE151A01013,Unknown,Unknown
+TATACOMM,Tata Communications Limited,EQ,INE151A01013,Communication Services,Telecom Services
 TATACONSUM,TATA CONSUMER PRODUCTS LIMITED,EQ,INE192A01025,Consumer Defensive,Packaged Foods
 TATAELXSI,Tata Elxsi Limited,EQ,INE670A01012,Technology,Software - Application
 TATAINVEST,Tata Investment Corporation Limited,EQ,INE672A01026,Financial Services,Asset Management
@@ -2145,7 +2145,7 @@ TATATECH,Tata Technologies Limited,EQ,INE142M01025,Technology,Information Techno
 TATVA,Tatva Chintan Pharma Chem Limited,EQ,INE0GK401011,Basic Materials,Specialty Chemicals
 TBOTEK,TBO Tek Limited,EQ,INE673O01025,Consumer Cyclical,Travel Services
 TCC,TCC Concept Limited,EQ,INE887D01024,Unknown,Unknown
-TCI,Transport Corporation of India Limited,EQ,INE688A01022,Industrials,Integrated Freight & Logistics
+TCI,Transport Corporation of India Limited,EQ,INE688A01022,Unknown,Unknown
 TCIEXP,TCI Express Limited,EQ,INE586V01016,Industrials,Integrated Freight & Logistics
 TCIFINANCE,TCI Finance Limited,EQ,INE911B01018,Financial Services,Credit Services
 TCPLPACK,TCPL Packaging Limited,EQ,INE822C01015,Consumer Cyclical,Packaging & Containers
@@ -2161,7 +2161,7 @@ TECILCHEM,TECIL Chemicals and Hydro Power Limited,EQ,INE014B01011,Financial Serv
 TEGA,Tega Industries Limited,EQ,INE011K01018,Industrials,Specialty Industrial Machinery
 TEJASNET,Tejas Networks Limited,EQ,INE010J01012,Technology,Communication Equipment
 TEMBO,Tembo Global Industries Limited,EQ,INE869Y01028,Industrials,Metal Fabrication
-TEMPSENS,Tempsens Instruments (India) Limited,EQ,INE1KZI01025,Technology,Scientific & Technical Instruments
+TEMPSENS,Tempsens Instruments (India) Limited,EQ,INE1KZI01025,Unknown,Unknown
 TENNIND,Tenneco Clean Air India Limited,EQ,INE19RI01016,Consumer Cyclical,Auto Parts
 TEXINFRA,Texmaco Infrastructure & Holdings Limited,EQ,INE435C01024,Real Estate,Real Estate Services
 TEXMOPIPES,Texmo Pipes and Products Limited,EQ,INE141K01013,Industrials,Building Products & Equipment
@@ -2185,13 +2185,13 @@ TI,Tilaknagar Industries Limited,EQ,INE133E01013,Consumer Defensive,Beverages - 
 TICL,Twamev Construction and Infrastructure Limited,EQ,INE388G01026,Industrials,Engineering & Construction
 TIGERLOGS,Tiger Logistics (India) Limited,EQ,INE906O01029,Industrials,Integrated Freight & Logistics
 TIIL,Technocraft Industries (India) Limited,EQ,INE545H01011,Industrials,Tools & Accessories
-TIINDIA,Tube Investments of India Limited,EQ,INE974X01010,Unknown,Unknown
+TIINDIA,Tube Investments of India Limited,EQ,INE974X01010,Industrials,Conglomerates
 TIL,TIL Limited,EQ,INE806C01018,Industrials,Farm & Heavy Construction Machinery
 TIMETECHNO,Time Technoplast Limited,EQ,INE508G01029,Consumer Cyclical,Packaging & Containers
 TIMEX,Timex Group India Limited,EQ,INE064A01026,Consumer Cyclical,Luxury Goods
 TIMKEN,Timken India Limited,EQ,INE325A01013,Industrials,Tools & Accessories
 TINNARUBR,Tinna Rubber and Infrastructure Limited,EQ,INE015C01016,Basic Materials,Specialty Chemicals
-TIPSFILMS,Tips Films Limited,EQ,INE0LQS01015,Unknown,Unknown
+TIPSFILMS,Tips Films Limited,EQ,INE0LQS01015,Communication Services,Entertainment
 TIPSMUSIC,Tips Music Limited,EQ,INE716B01029,Communication Services,Entertainment
 TIRUMALCHM,Thirumalai Chemicals Limited,EQ,INE338A01024,Basic Materials,Specialty Chemicals
 TIRUPATIFL,Tirupati Forge Limited,EQ,INE319Y01024,Industrials,Metal Fabrication
@@ -2199,7 +2199,7 @@ TITAGARH,TITAGARH RAIL SYSTEMS LIMITED,EQ,INE615H01020,Industrials,Railroads
 TITAN,Titan Company Limited,EQ,INE280A01028,Consumer Cyclical,Luxury Goods
 TMB,Tamilnad Mercantile Bank Limited,EQ,INE668A01016,Financial Services,Banks - Regional
 TMCV,Tata Motors Limited,EQ,INE1TAE01010,Consumer Cyclical,Auto Manufacturers
-TMPV,Tata Motors Passenger Vehicles Limited,EQ,INE155A01022,Unknown,Unknown
+TMPV,Tata Motors Passenger Vehicles Limited,EQ,INE155A01022,Consumer Cyclical,Auto Manufacturers
 TNPETRO,Tamilnadu PetroProducts Limited,EQ,INE148A01019,Basic Materials,Specialty Chemicals
 TNPL,Tamil Nadu Newsprint & Papers Limited,EQ,INE107A01015,Basic Materials,Paper & Paper Products
 TOKYOPLAST,Tokyo Plast International Limited,EQ,INE932C01012,Consumer Cyclical,Packaging & Containers
@@ -2277,7 +2277,7 @@ USHAMART,Usha Martin Limited,EQ,INE228A01035,Basic Materials,Steel
 USK,Udayshivakumar Infra Limited,EQ,INE0N0Y01013,Industrials,Engineering & Construction
 UTIAMC,UTI Asset Management Company Limited,EQ,INE094J01016,Financial Services,Asset Management
 UTKARSHBNK,Utkarsh Small Finance Bank Limited,EQ,INE735W01017,Financial Services,Banks - Regional
-UTLSOLAR,Fujiyama Power Systems Limited,EQ,INE12UR01024,Unknown,Unknown
+UTLSOLAR,Fujiyama Power Systems Limited,EQ,INE12UR01024,Technology,Solar
 UTTAMSUGAR,Uttam Sugar Mills Limited,EQ,INE786F01031,Consumer Defensive,Confectioners
 V2RETAIL,V2 Retail Limited,EQ,INE945H01021,Consumer Cyclical,Apparel Retail
 VADILALIND,Vadilal Industries Limited,EQ,INE694D01016,Consumer Defensive,Packaged Foods
@@ -2293,7 +2293,7 @@ VARMORA,Varmora Granito Limited,EQ,INE0M5301040,Unknown,Unknown
 VARROC,Varroc Engineering Limited,EQ,INE665L01035,Consumer Cyclical,Auto Parts
 VASCONEQ,Vascon Engineers Limited,EQ,INE893I01013,Industrials,Engineering & Construction
 VASUPRADA,Shri Vasuprada Plantations Limited,EQ,INE574G01013,Consumer Defensive,Farm Products
-VASWANI,Vaswani Industries Limited,EQ,INE590L01019,Unknown,Unknown
+VASWANI,Vaswani Industries Limited,EQ,INE590L01019,Basic Materials,Steel
 VBL,Varun Beverages Limited,EQ,INE200M01039,Consumer Defensive,Beverages - Non-Alcoholic
 VCL,Vaxtex Cotfab Limited,EQ,INE098201036,Consumer Cyclical,Textile Manufacturing
 VEDAVAAG,VEDAVAAG Systems Limited,EQ,INE359B01010,Technology,Information Technology Services
@@ -2302,8 +2302,8 @@ VEDPOWER,Vedanta Power Limited,EQ,INE694L01019,Utilities,Utilities - Independent
 VEEDOL,Veedol Corporation Limited,EQ,INE484C01030,Basic Materials,Specialty Chemicals
 VEEFIN,Veefin Solutions Limited,EQ,INE0Q0M01015,Unknown,Unknown
 VEEGALAND,Veegaland Developers Limited,EQ,INE1JTV01015,Unknown,Unknown
-VELJAN,Veljan Denison Limited,EQ,INE232E01013,Unknown,Unknown
-VENKEYS,Venky's (India) Limited,EQ,INE398A01010,Consumer Defensive,Farm Products
+VELJAN,Veljan Denison Limited,EQ,INE232E01013,Industrials,Specialty Industrial Machinery
+VENKEYS,Venky's (India) Limited,EQ,INE398A01010,Consumer Defensive,Packaged Foods
 VENTIVE,Ventive Hospitality Limited,EQ,INE781S01027,Consumer Cyclical,Lodging
 VENUSPIPES,Venus Pipes & Tubes Limited,EQ,INE0JA001018,Basic Materials,Steel
 VENUSREM,Venus Remedies Limited,EQ,INE411B01019,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -2320,10 +2320,10 @@ VIJAYA,Vijaya Diagnostic Centre Limited,EQ,INE043W01024,Healthcare,Diagnostics &
 VIJSOLX,Vijay Solvex Limited,EQ,INE362D01010,Consumer Defensive,Packaged Foods
 VIKASECO,Vikas EcoTech Limited,EQ,INE806A01020,Basic Materials,Specialty Chemicals
 VIKASLIFE,Vikas Lifecare Limited,EQ,INE161L01027,Consumer Defensive,Farm Products
-VIKRAMSOLR,Vikram Solar Limited,EQ,INE078V01014,Technology,Solar
-VIKRAN,Vikran Engineering Limited,EQ,INE01R501028,Industrials,Engineering & Construction
+VIKRAMSOLR,Vikram Solar Limited,EQ,INE078V01014,Unknown,Unknown
+VIKRAN,Vikran Engineering Limited,EQ,INE01R501028,Unknown,Unknown
 VIMTALABS,Vimta Labs Limited,EQ,INE579C01029,Healthcare,Diagnostics & Research
-VINATIORGA,Vinati Organics Limited,EQ,INE410B01037,Basic Materials,Specialty Chemicals
+VINATIORGA,Vinati Organics Limited,EQ,INE410B01037,Unknown,Unknown
 VINCOFE,Vintage Coffee And Beverages Limited,EQ,INE498Q01014,Consumer Defensive,Beverages - Non-Alcoholic
 VINDHYATEL,Vindhya Telelinks Limited,EQ,INE707A01012,Industrials,Engineering & Construction
 VINEETLAB,Vineet Laboratories Limited,EQ,INE505Y01010,Basic Materials,Chemicals
@@ -2337,7 +2337,7 @@ VIRTUALG,Virtual Global Education Limited,EQ,INE247C01023,Consumer Defensive,Edu
 VISACHROME,VISA Chrome Limited,EQ,INE286H01012,Basic Materials,Steel
 VISHAL,Vishal Fabrics Limited,EQ,INE755Q01025,Consumer Cyclical,Textile Manufacturing
 VISHNU,Vishnu Chemicals Limited,EQ,INE270I01022,Basic Materials,Specialty Chemicals
-VISHWARAJ,Vishwaraj Sugar Industries Limited,EQ,INE430N01022,Consumer Defensive,Confectioners
+VISHWARAJ,Vishwaraj Sugar Industries Limited,EQ,INE430N01022,Unknown,Unknown
 VISL,Vedanta Iron and Steel Limited,EQ,INE1CLE01013,Basic Materials,Steel
 VITAL,Vital Chemtech Limited,EQ,INE0L4K01016,Basic Materials,Specialty Chemicals
 VIVIANA,Viviana Power Tech Limited,EQ,INE0MEG01014,Industrials,Engineering & Construction
@@ -2345,7 +2345,7 @@ VIVIDHA,Visagar Polytex Limited,EQ,INE370E01029,Consumer Cyclical,Textile Manufa
 VIVOBIOT,Vivo Bio Tech Limited,EQ,INE380K01017,Healthcare,Biotechnology
 VIYASH,Viyash Scientific Limited,EQ,INE807F01027,Healthcare,Drug Manufacturers - Specialty & Generic
 VLEGOV,VL E-Governance & IT Solutions Limited,EQ,INE03HW01020,Technology,Information Technology Services
-VLSFINANCE,VLS Finance Limited,EQ,INE709A01018,Financial Services,Capital Markets
+VLSFINANCE,VLS Finance Limited,EQ,INE709A01018,Unknown,Unknown
 VMART,V-Mart Retail Limited,EQ,INE665J01013,Consumer Cyclical,Department Stores
 VMM,Vishal Mega Mart Limited,EQ,INE01EA01019,Consumer Cyclical,Department Stores
 VMSTMT,VMS TMT Limited,EQ,INE0SJA01013,Basic Materials,Steel
@@ -2361,7 +2361,7 @@ VRLLOG,VRL Logistics Limited,EQ,INE366I01010,Industrials,Trucking
 VSSL,Vardhman Special Steels Limited,EQ,INE050M01012,Basic Materials,Steel
 VSTIND,VST Industries Limited,EQ,INE710A01016,Consumer Defensive,Tobacco
 VSTL,Vibhor Steel Tubes Limited,EQ,INE0QTF01015,Basic Materials,Steel
-VSTTILLERS,V.S.T Tillers Tractors Limited,EQ,INE764D01017,Unknown,Unknown
+VSTTILLERS,V.S.T Tillers Tractors Limited,EQ,INE764D01017,Industrials,Farm & Heavy Construction Machinery
 VTL,Vardhman Textiles Limited,EQ,INE825A01020,Consumer Cyclical,Textile Manufacturing
 WAAREEENER,Waaree Energies Limited,EQ,INE377N01017,Technology,Solar
 WAAREEINDO,Indosolar Limited,EQ,INE866K01023,Technology,Solar
@@ -2405,7 +2405,7 @@ XTGLOBAL,Xtglobal Infotech Limited,EQ,INE547B01028,Technology,Software - Applica
 XTRANET,Xtranet Technologies Limited,EQ,INE0NG701011,Technology,Information Technology Services
 YASHO,Yasho Industries Limited,EQ,INE616Z01012,Basic Materials,Specialty Chemicals
 YATHARTH,Yatharth Hospital & Trauma Care Services Limited,EQ,INE0JO301016,Healthcare,Medical Care Facilities
-YATRA,Yatra Online Limited,EQ,INE0JR601024,Unknown,Unknown
+YATRA,Yatra Online Limited,EQ,INE0JR601024,Consumer Cyclical,Travel Services
 YESBANK,Yes Bank Limited,EQ,INE528G01035,Financial Services,Banks - Regional
 YOGI,Yogi Limited,EQ,INE290E01011,Industrials,Industrial Distribution
 YUKEN,Yuken India Limited,EQ,INE384C01016,Industrials,Specialty Industrial Machinery
@@ -2425,6 +2425,6 @@ ZODIACLOTH,Zodiac Clothing Company Limited,EQ,INE206B01013,Consumer Cyclical,App
 ZOTA,Zota Health Care LImited,EQ,INE358U01012,Healthcare,Biotechnology
 ZSARACOM,Saraswati Commercial India Limited,EQ,INE967G01019,Financial Services,Asset Management
 ZUARI,Zuari Agro Chemicals Limited,EQ,INE840M01016,Basic Materials,Agricultural Inputs
-ZUARIIND,ZUARI INDUSTRIES LIMITED,EQ,INE217A01012,Industrials,Conglomerates
+ZUARIIND,ZUARI INDUSTRIES LIMITED,EQ,INE217A01012,Unknown,Unknown
 ZYDUSLIFE,Zydus Lifesciences Limited,EQ,INE010B01027,Healthcare,Drug Manufacturers - Specialty & Generic
 ZYDUSWELL,Zydus Wellness Limited,EQ,INE768C01028,Consumer Defensive,Packaged Foods
