@@ -1,139 +1,132 @@
 symbol,sector,industry
-63MOONS,Technology,Software - Application
-ADFFOODS,Consumer Defensive,Packaged Foods
-ABCIND,Consumer Cyclical,Textile Manufacturing
-ATGL,Utilities,Utilities - Regulated Gas
-AGL,Industrials,Integrated Freight & Logistics
-AVL,Consumer Cyclical,Specialty Retail
-BAJAJHIND,Consumer Defensive,Confectioners
-BCLIND,Consumer Defensive,Beverages - Wineries & Distilleries
-ELECTCAST,Industrials,Building Products & Equipment
-CHOLAHLDNG,Financial Services,Credit Services
-BHARATRAS,Basic Materials,Agricultural Inputs
-EMMVEE,Technology,Solar
-FORTIS,Healthcare,Medical Care Facilities
-GAYAHWS,Industrials,Infrastructure Operations
-GICHSGFIN,Financial Services,Mortgage Finance
-GRAVITA,Industrials,Metal Fabrication
-HINDWAREAP,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-GUJAPOLLO,Industrials,Specialty Industrial Machinery
-IMAGICAA,Communication Services,Entertainment
-INA,Technology,Solar
-INDIANHUME,Industrials,Engineering & Construction
-INDOAMIN,Basic Materials,Chemicals
-JBMA,Consumer Cyclical,Auto Parts
-JKIL,Industrials,Engineering & Construction
-JNPR,Utilities,Utilities - Renewable
-JUBLFOOD,Consumer Cyclical,Restaurants
-KALPATARU,Real Estate,Real Estate - Development
-KAMANWALA,Real Estate,Real Estate - Development
-KOTYARK,Basic Materials,Specialty Chemicals
-KPITTECH,Technology,Software - Application
-KRIDHANINF,Basic Materials,Steel
-KRITINUT,Consumer Defensive,Packaged Foods
-LANDMARK,Consumer Cyclical,Auto & Truck Dealerships
-LATENTVIEW,Industrials,Consulting Services
-LTFOODS,Consumer Defensive,Packaged Foods
-MAITHANALL,Basic Materials,Steel
-MARATHON,Real Estate,Real Estate - Development
-MCLOUD,Technology,Information Technology Services
-MODTHREAD,Consumer Cyclical,Textile Manufacturing
-MSL,Basic Materials,Agricultural Inputs
-MUNJALAU,Consumer Cyclical,Auto Parts
-ONESOURCE,Healthcare,Biotechnology
-NETWORK18,Communication Services,Entertainment
-PANSARI,Real Estate,Real Estate - Development
-PASHUPATI,Consumer Cyclical,Textile Manufacturing
-RITES,Industrials,Engineering & Construction
-RALLIS,Basic Materials,Agricultural Inputs
-RUCHINFRA,Industrials,Specialty Business Services
-ROSSARI,Basic Materials,Specialty Chemicals
-SANDUMA,Basic Materials,Steel
-SAPPHIRE,Consumer Cyclical,Restaurants
-SARDAEN,Basic Materials,Steel
-SHALBY,Healthcare,Medical Care Facilities
-SHBAJRG,Basic Materials,Steel
-SONATSOFTW,Technology,Information Technology Services
-STOVEKRAFT,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-SYNGENE,Healthcare,Diagnostics & Research
-TCI,Industrials,Integrated Freight & Logistics
-VIKRAMSOLR,Technology,Solar
-TEMPSENS,Technology,Scientific & Technical Instruments
-VIKRAN,Industrials,Engineering & Construction
-VINATIORGA,Basic Materials,Specialty Chemicals
-VISHWARAJ,Consumer Defensive,Confectioners
-VLSFINANCE,Financial Services,Capital Markets
-ZUARIIND,Industrials,Conglomerates
+AFSL,Financial Services,Capital Markets
+AGI,Consumer Cyclical,Packaging & Containers
+ANDREWYU,Consumer Defensive,Farm Products
+ANUP,Industrials,Specialty Industrial Machinery
+AUTOIND,Consumer Cyclical,Auto Parts
+APOLLOPIPE,Industrials,Building Products & Equipment
+BBTCL,Consumer Cyclical,Packaging & Containers
+BMWVENTLTD,Basic Materials,Steel
+BSL,Consumer Cyclical,Textile Manufacturing
+BTTL,Consumer Cyclical,Textile Manufacturing
+CAPILLARY,Technology,Software - Application
+CHEMFAB,Basic Materials,Specialty Chemicals
+COFFEEDAY,Consumer Cyclical,Restaurants
+CRAMC,Financial Services,Asset Management
+DOLATALGO,Financial Services,Capital Markets
+EIHAHOTELS,Consumer Cyclical,Lodging
+ENERGYDEV,Utilities,Utilities - Regulated Electric
+FEDFINA,Financial Services,Credit Services
+GANGESSECU,Consumer Defensive,Packaged Foods
+GODREJPROP,Real Estate,Real Estate - Development
+GOLDTECH,Technology,Information Technology Services
+GUJTHEM,Healthcare,Drug Manufacturers - Specialty & Generic
+GULPOLY,Basic Materials,Chemicals
+HPAL,Basic Materials,Specialty Chemicals
+HTEL,Industrials,Specialty Industrial Machinery
+INDOUS,Basic Materials,Agricultural Inputs
+JINDALSTEL,Basic Materials,Steel
+KOTHARIPET,Basic Materials,Specialty Chemicals
+KSCL,Basic Materials,Agricultural Inputs
+MASTEK,Technology,Information Technology Services
+MGL,Utilities,Utilities - Regulated Gas
+MVELECTRO,Industrials,Electrical Equipment & Parts
+NSLNISP,Basic Materials,Steel
+OLAELEC,Consumer Cyclical,Auto Manufacturers
+NTPCGREEN,Utilities,Utilities - Renewable
+ORKLAINDIA,Consumer Defensive,Packaged Foods
+OSWALSEEDS,Basic Materials,Agricultural Inputs
+PARKHOSPS,Healthcare,Medical Care Facilities
+PGHH,Consumer Defensive,Household & Personal Products
+POCL,Basic Materials,Specialty Chemicals
+POLICYBZR,Financial Services,Insurance Brokers
+QUADFUTURE,Industrials,Railroads
+SAMPANN,Basic Materials,Specialty Chemicals
+RKEC,Industrials,Engineering & Construction
+SCI,Industrials,Marine Shipping
+SIGMA,Technology,Information Technology Services
+SIS,Industrials,Security & Protection Services
+SOLEX,Technology,Solar
+SRTL,Consumer Cyclical,Textile Manufacturing
+SUNDRMBRAK,Consumer Cyclical,Auto Parts
+SUNLOC,Healthcare,Drug Manufacturers - Specialty & Generic
+TFL,Financial Services,Mortgage Finance
+TRAVELFOOD,Consumer Cyclical,Restaurants
+VINNY,Consumer Cyclical,Textile Manufacturing
+WENDT,Industrials,Tools & Accessories
+XTGLOBAL,Technology,Software - Application
+ZAGGLE,Technology,Software - Infrastructure
+ZEELEARN,Consumer Defensive,Education & Training Services
 NINSYS,Technology,Information Technology Services
-SHARDAMOTR,Consumer Cyclical,Auto Parts
 KRISHNADEF,Industrials,Specialty Industrial Machinery
-MACPOWER,Industrials,Specialty Industrial Machinery
+SHARDAMOTR,Consumer Cyclical,Auto Parts
 MCX,Financial Services,Financial Data & Stock Exchanges
-ACE,Industrials,Farm & Heavy Construction Machinery
+MACPOWER,Industrials,Specialty Industrial Machinery
 ROTO,Industrials,Specialty Industrial Machinery
-MARSONS,Industrials,Electrical Equipment & Parts
+ACE,Industrials,Farm & Heavy Construction Machinery
 ORBTEXP,Consumer Cyclical,Textile Manufacturing
 THELEELA,Consumer Cyclical,Lodging
 FINEORG,Basic Materials,Specialty Chemicals
+MARSONS,Industrials,Electrical Equipment & Parts
 ITCHOTELS,Consumer Cyclical,Resorts & Casinos
 SYNCOMF,Healthcare,Drug Manufacturers - Specialty & Generic
 NAVINFLUOR,Basic Materials,Chemicals
 TECHM,Technology,Information Technology Services
 BEL,Industrials,Aerospace & Defense
 GHCL,Basic Materials,Chemicals
-VIJAYA,Healthcare,Diagnostics & Research
 PARAS,Industrials,Aerospace & Defense
-RADICO,Consumer Defensive,Beverages - Wineries & Distilleries
+VIJAYA,Healthcare,Diagnostics & Research
 HCLTECH,Technology,Information Technology Services
+RADICO,Consumer Defensive,Beverages - Wineries & Distilleries
 RPEL,Basic Materials,Chemicals
 ACUTAAS,Basic Materials,Specialty Chemicals
 CORONA,Healthcare,Drug Manufacturers - General
 INDHOTEL,Consumer Cyclical,Lodging
 ANTHEM,Healthcare,Biotechnology
 JASH,Industrials,Specialty Industrial Machinery
-QPOWER,Industrials,Electrical Equipment & Parts
 EIMCOELECO,Industrials,Farm & Heavy Construction Machinery
 SPORTKING,Consumer Cyclical,Textile Manufacturing
+QPOWER,Industrials,Electrical Equipment & Parts
 KPRMILL,Consumer Cyclical,Textile Manufacturing
-SONACOMS,Consumer Cyclical,Auto Parts
 AKUMS,Healthcare,Drug Manufacturers - Specialty & Generic
+SONACOMS,Consumer Cyclical,Auto Parts
 GLAND,Healthcare,Drug Manufacturers - Specialty & Generic
-LTTS,Technology,Information Technology Services
 PIDILITIND,Basic Materials,Specialty Chemicals
+LTTS,Technology,Information Technology Services
 EIHOTEL,Consumer Cyclical,Lodging
 AVTNPL,Basic Materials,Specialty Chemicals
 EICHERMOT,Consumer Cyclical,Auto Manufacturers
 AUTOAXLES,Consumer Cyclical,Auto Parts
 PETRONET,Energy,Oil & Gas Refining & Marketing
-SHADOWFAX,Industrials,Integrated Freight & Logistics
 VINYLINDIA,Basic Materials,Specialty Chemicals
+SHADOWFAX,Industrials,Integrated Freight & Logistics
 ENGINERSIN,Industrials,Engineering & Construction
 GLAXO,Healthcare,Drug Manufacturers - General
 HONASA,Consumer Defensive,Household & Personal Products
 ABBOTINDIA,Healthcare,Drug Manufacturers - Specialty & Generic
 INDGN,Healthcare,Health Information Services
-ARIS,Industrials,Engineering & Construction
-DIVISLAB,Healthcare,Drug Manufacturers - Specialty & Generic
 RUBICON,Healthcare,Drug Manufacturers - General
+DIVISLAB,Healthcare,Drug Manufacturers - Specialty & Generic
+ARIS,Industrials,Engineering & Construction
 TCS,Technology,Information Technology Services
-GESHIP,Industrials,Marine Shipping
 MARICO,Consumer Defensive,Household & Personal Products
+GESHIP,Industrials,Marine Shipping
 BANCOINDIA,Consumer Cyclical,Auto Parts
 INOXINDIA,Industrials,Specialty Industrial Machinery
-AJAXENGG,Industrials,Farm & Heavy Construction Machinery
 HAL,Industrials,Aerospace & Defense
-KFINTECH,Technology,Software - Application
+AJAXENGG,Industrials,Farm & Heavy Construction Machinery
 CARERATING,Financial Services,Financial Data & Stock Exchanges
+KFINTECH,Technology,Software - Application
 CAMS,Technology,Information Technology Services
 TRIGYN,Technology,Information Technology Services
 BSE,Financial Services,Financial Data & Stock Exchanges
-ALIVUS,Healthcare,Drug Manufacturers - Specialty & Generic
 PDSL,Industrials,Specialty Business Services
+ALIVUS,Healthcare,Drug Manufacturers - Specialty & Generic
 KMEW,Industrials,Marine Shipping
 SWARAJ,Consumer Cyclical,Textile Manufacturing
 VSSL,Basic Materials,Steel
-CDSL,Financial Services,Capital Markets
 HEROMOTOCO,Consumer Cyclical,Auto Manufacturers
+CDSL,Financial Services,Capital Markets
 ZENSARTECH,Technology,Information Technology Services
 HINDUNILVR,Consumer Defensive,Household & Personal Products
 BOSCHLTD,Consumer Cyclical,Auto Parts
@@ -145,41 +138,41 @@ LUMAXTECH,Consumer Cyclical,Auto Parts
 UNIMECH,Industrials,Aerospace & Defense
 DALMIASUG,Consumer Defensive,Confectioners
 PCJEWELLER,Consumer Cyclical,Luxury Goods
-OMAXAUTO,Consumer Cyclical,Auto Parts
 ALLDIGI,Industrials,Specialty Business Services
+OMAXAUTO,Consumer Cyclical,Auto Parts
 CUPID,Consumer Defensive,Household & Personal Products
 UDS,Industrials,Specialty Business Services
-SUBEXLTD,Technology,Software - Application
 GALAPREC,Industrials,Specialty Industrial Machinery
+SUBEXLTD,Technology,Software - Application
 SBCL,Industrials,Metal Fabrication
-AARTIDRUGS,Healthcare,Drug Manufacturers - Specialty & Generic
-METROPOLIS,Healthcare,Diagnostics & Research
 ASAHIINDIA,Consumer Cyclical,Auto Parts
+METROPOLIS,Healthcare,Diagnostics & Research
 SANATHAN,Consumer Cyclical,Textile Manufacturing
 LAURUSLABS,Healthcare,Drug Manufacturers - Specialty & Generic
 TFCILTD,Financial Services,Credit Services
-LALPATHLAB,Healthcare,Diagnostics & Research
+AARTIDRUGS,Healthcare,Drug Manufacturers - Specialty & Generic
 ROLEXRINGS,Industrials,Metal Fabrication
+LALPATHLAB,Healthcare,Diagnostics & Research
 AEGISLOG,Energy,Oil & Gas Refining & Marketing
 SUDEEPPHRM,Healthcare,Drug Manufacturers - Specialty & Generic
 COFORGE,Technology,Information Technology Services
-SAMBHV,Basic Materials,Steel
 KOVAI,Healthcare,Medical Care Facilities
 FIEMIND,Consumer Cyclical,Auto Parts
-MANKIND,Healthcare,Drug Manufacturers - Specialty & Generic
 KMCSHIL,Healthcare,Medical Care Facilities
+SAMBHV,Basic Materials,Steel
+MANKIND,Healthcare,Drug Manufacturers - Specialty & Generic
 MBEL,Industrials,Engineering & Construction
 KAMDHENU,Basic Materials,Steel
-BEARDSELL,Industrials,Building Products & Equipment
-INFY,Technology,Information Technology Services
 SHAILY,Basic Materials,Specialty Chemicals
+INFY,Technology,Information Technology Services
+BEARDSELL,Industrials,Building Products & Equipment
 ASHIANA,Real Estate,Real Estate - Development
-LTM,Technology,Information Technology Services
 ITC,Consumer Defensive,Tobacco
 YATHARTH,Healthcare,Medical Care Facilities
-GPPL,Industrials,Marine Shipping
+LTM,Technology,Information Technology Services
 AUROPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 PGHL,Healthcare,Drug Manufacturers - Specialty & Generic
+GPPL,Industrials,Marine Shipping
 ONEPOINT,Industrials,Specialty Business Services
 TATAELXSI,Technology,Software - Application
 ASTRAMICRO,Technology,Communication Equipment
@@ -187,76 +180,76 @@ FORCEMOT,Consumer Cyclical,Auto Manufacturers
 PGIL,Consumer Cyclical,Apparel Manufacturing
 SJS,Consumer Cyclical,Auto Parts
 WELSPUNLIV,Consumer Cyclical,Textile Manufacturing
-ALICON,Industrials,Metal Fabrication
 SAILIFE,Healthcare,Diagnostics & Research
+ALICON,Industrials,Metal Fabrication
 SAKAR,Healthcare,Drug Manufacturers - Specialty & Generic
-ARYAMAN,Financial Services,Capital Markets
 SHREEJISPG,Industrials,Marine Shipping
-SHIVAMILLS,Consumer Cyclical,Textile Manufacturing
+ARYAMAN,Financial Services,Capital Markets
 TRIDENT,Consumer Cyclical,Textile Manufacturing
+SHIVAMILLS,Consumer Cyclical,Textile Manufacturing
 PVRINOX,Communication Services,Entertainment
 JUSTDIAL,Communication Services,Internet Content & Information
 MEDANTA,Healthcare,Medical Care Facilities
 STARHEALTH,Financial Services,Insurance - Life
 NGLFINE,Healthcare,Drug Manufacturers - General
 TIPSMUSIC,Communication Services,Entertainment
-MSUMI,Consumer Cyclical,Auto Parts
 JAYNECOIND,Basic Materials,Steel
 SETL,Industrials,Specialty Industrial Machinery
+MSUMI,Consumer Cyclical,Auto Parts
 RAYMOND,Industrials,Specialty Industrial Machinery
 APLLTD,Healthcare,Drug Manufacturers - Specialty & Generic
 IGIL,Basic Materials,Other Precious Metals & Mining
 TIMETECHNO,Consumer Cyclical,Packaging & Containers
-CYIENT,Industrials,Conglomerates
 TANLA,Technology,Software - Application
-BBOX,Technology,Information Technology Services
+CYIENT,Industrials,Conglomerates
 EMUDHRA,Technology,Software - Application
-TCPLPACK,Consumer Cyclical,Packaging & Containers
 ANGELONE,Financial Services,Capital Markets
+BBOX,Technology,Information Technology Services
+TCPLPACK,Consumer Cyclical,Packaging & Containers
 NH,Healthcare,Medical Care Facilities
 KOLTEPATIL,Real Estate,Real Estate - Development
 SHYAMMETL,Basic Materials,Steel
 ZENTEC,Industrials,Aerospace & Defense
 AETHER,Basic Materials,Specialty Chemicals
+MMFL,Industrials,Metal Fabrication
 JMA,Consumer Cyclical,Auto Parts
 SIGMAADV,Industrials,Aerospace & Defense
-MMFL,Industrials,Metal Fabrication
 NITINSPIN,Consumer Cyclical,Textile Manufacturing
 RACLGEAR,Consumer Cyclical,Auto Parts
 LEMONTREE,Consumer Cyclical,Lodging
+NELCAST,Industrials,Metal Fabrication
 DBOL,Consumer Defensive,Farm Products
 EMCURE,Healthcare,Drug Manufacturers - Specialty & Generic
-NELCAST,Industrials,Metal Fabrication
 ETERNAL,Consumer Cyclical,Internet Retail
 UTTAMSUGAR,Consumer Defensive,Confectioners
-GHCLTEXTIL,Consumer Cyclical,Textile Manufacturing
 ANANDRATHI,Financial Services,Asset Management
 TPLPLASTEH,Consumer Cyclical,Packaging & Containers
+GHCLTEXTIL,Consumer Cyclical,Textile Manufacturing
 GAIL,Utilities,Utilities - Regulated Gas
 TRENT,Consumer Cyclical,Apparel Retail
 PRIVISCL,Basic Materials,Specialty Chemicals
 PRECOT,Consumer Cyclical,Textile Manufacturing
-BLSE,Industrials,Specialty Business Services
 ZYDUSLIFE,Healthcare,Drug Manufacturers - Specialty & Generic
 DIFFNKG,Industrials,Specialty Industrial Machinery
+BLSE,Industrials,Specialty Business Services
 AARTIPHARM,Healthcare,Drug Manufacturers - Specialty & Generic
 LOTUSDEV,Industrials,Engineering & Construction
 GALAXYSURF,Basic Materials,Specialty Chemicals
 VRLLOG,Industrials,Trucking
 ARFIN,Basic Materials,Aluminum
-KALYANKJIL,Consumer Cyclical,Luxury Goods
 ICIL,Consumer Cyclical,Textile Manufacturing
+KALYANKJIL,Consumer Cyclical,Luxury Goods
 MOTILALOFS,Financial Services,Capital Markets
 CYBERTECH,Technology,Information Technology Services
 SMSPHARMA,Healthcare,Drug Manufacturers - General
 GRWRHITECH,Basic Materials,Specialty Chemicals
 PERSISTENT,Technology,Information Technology Services
 WIPRO,Technology,Information Technology Services
-VADILALIND,Consumer Defensive,Packaged Foods
 GVT&D,Industrials,Specialty Industrial Machinery
+VADILALIND,Consumer Defensive,Packaged Foods
+NRBBEARING,Consumer Cyclical,Auto Parts
 BLUESTARCO,Industrials,Building Products & Equipment
 SUNPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
-NRBBEARING,Consumer Cyclical,Auto Parts
 SAGILITY,Healthcare,Health Information Services
 EMAMILTD,Consumer Defensive,Household & Personal Products
 CRAFTSMAN,Consumer Cyclical,Auto Parts
@@ -268,32 +261,32 @@ AARON,Industrials,Specialty Industrial Machinery
 LENSKART,Healthcare,Medical Instruments & Supplies
 DLF,Real Estate,Real Estate - Development
 ORIENTHOT,Consumer Cyclical,Lodging
-FILATEX,Consumer Cyclical,Textile Manufacturing
 MATRIMONY,Communication Services,Internet Content & Information
-FRACTAL,Technology,Software - Infrastructure
+FILATEX,Consumer Cyclical,Textile Manufacturing
 NRL,Industrials,Waste Management
-MPHASIS,Technology,Information Technology Services
+FRACTAL,Technology,Software - Infrastructure
 MANAKCOAT,Industrials,Metal Fabrication
-BHEL,Industrials,Specialty Industrial Machinery
 TALBROAUTO,Consumer Cyclical,Auto Parts
+MPHASIS,Technology,Information Technology Services
+BHEL,Industrials,Specialty Industrial Machinery
+FLUOROCHEM,Basic Materials,Specialty Chemicals
 MARINE,Industrials,Electrical Equipment & Parts
 KRONOX,Basic Materials,Specialty Chemicals
-FLUOROCHEM,Basic Materials,Specialty Chemicals
 HESTERBIO,Healthcare,Drug Manufacturers - Specialty & Generic
-PANAMAPET,Energy,Oil & Gas Refining & Marketing
 TATVA,Basic Materials,Specialty Chemicals
+PANAMAPET,Energy,Oil & Gas Refining & Marketing
 GULFOILLUB,Basic Materials,Specialty Chemicals
-SPAL,Consumer Cyclical,Apparel Manufacturing
 SANGAMIND,Consumer Cyclical,Textile Manufacturing
-HDFCAMC,Financial Services,Asset Management
-AEGISVOPAK,Energy,Oil & Gas Equipment & Services
+SPAL,Consumer Cyclical,Apparel Manufacturing
 HAWKINCOOK,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+AEGISVOPAK,Energy,Oil & Gas Equipment & Services
+HDFCAMC,Financial Services,Asset Management
+UNOMINDA,Consumer Cyclical,Auto Parts
 PHOENIXLTD,Real Estate,Real Estate - Diversified
 QUESS,Industrials,Staffing & Employment Services
-UNOMINDA,Consumer Cyclical,Auto Parts
 AJANTPHARM,Healthcare,Drug Manufacturers - Specialty & Generic
-UNIONBANK,Financial Services,Banks - Regional
 JYOTICNC,Industrials,Specialty Industrial Machinery
+UNIONBANK,Financial Services,Banks - Regional
 ASIANPAINT,Basic Materials,Specialty Chemicals
 BOROLTD,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 RKFORGE,Industrials,Metal Fabrication
@@ -302,49 +295,49 @@ SANSERA,Consumer Cyclical,Auto Parts
 AJMERA,Real Estate,Real Estate - Development
 MAHABANK,Financial Services,Banks - Regional
 ULTRACEMCO,Basic Materials,Building Materials
-SRD,Basic Materials,Specialty Chemicals
 GRANULES,Healthcare,Drug Manufacturers - Specialty & Generic
+SRD,Basic Materials,Specialty Chemicals
 GRAPHITE,Industrials,Electrical Equipment & Parts
 HAPPYFORGE,Industrials,Metal Fabrication
 DSSL,Technology,Information Technology Services
 SAKSOFT,Technology,Information Technology Services
 TDPOWERSYS,Industrials,Specialty Industrial Machinery
-SHRINGARMS,Consumer Cyclical,Luxury Goods
 UPHOT,Consumer Cyclical,Lodging
+SHRINGARMS,Consumer Cyclical,Luxury Goods
 NESCO,Industrials,Conglomerates
 MIDHANI,Basic Materials,Steel
 NYKAA,Consumer Cyclical,Internet Retail
 M&M,Consumer Cyclical,Auto Manufacturers
 MARUTI,Consumer Cyclical,Auto Manufacturers
 MOTHERSON,Consumer Cyclical,Auto Parts
-NAUKRI,Communication Services,Internet Content & Information
 SOLARINDS,Basic Materials,Specialty Chemicals
-KRISHANA,Basic Materials,Agricultural Inputs
+NAUKRI,Communication Services,Internet Content & Information
 ENDURANCE,Consumer Cyclical,Auto Parts
 RAINBOW,Healthcare,Medical Care Facilities
+KRISHANA,Basic Materials,Agricultural Inputs
 SAHYADRI,Industrials,Building Products & Equipment
-INDNIPPON,Consumer Cyclical,Auto Parts
 SICAGEN,Basic Materials,Steel
+INDNIPPON,Consumer Cyclical,Auto Parts
 CHALET,Consumer Cyclical,Lodging
 KOTAKBANK,Financial Services,Banks - Regional
 PONNIERODE,Consumer Defensive,Confectioners
 APOLLOTYRE,Consumer Cyclical,Auto Parts
 APOLLOHOSP,Healthcare,Medical Care Facilities
 SUKHJITS,Basic Materials,Specialty Chemicals
-PENIND,Industrials,Specialty Industrial Machinery
 ABINFRA,Industrials,Engineering & Construction
+PENIND,Industrials,Specialty Industrial Machinery
 EXIDEIND,Consumer Cyclical,Auto Parts
 OBEROIRLTY,Real Estate,Real Estate - Development
 MASTERTR,Financial Services,Capital Markets
-TAALTECH,Industrials,Airports & Air Services
 BELRISE,Consumer Cyclical,Auto Parts
+TAALTECH,Industrials,Airports & Air Services
 TIIL,Industrials,Tools & Accessories
 IBULLSLTD,Real Estate,Real Estate - Development
 KAPSTON,Industrials,Specialty Business Services
 LODHA,Real Estate,Real Estate - Development
 CARRARO,Consumer Cyclical,Auto Parts
-STYLAMIND,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 KSHINTL,Industrials,Electrical Equipment & Parts
+STYLAMIND,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 TTKHLTCARE,Healthcare,Drug Manufacturers - General
 CNL,Technology,Electronics & Computer Distribution
 KAMAHOLD,Industrials,Conglomerates
@@ -355,33 +348,33 @@ BLACKROSE,Basic Materials,Specialty Chemicals
 AMRUTANJAN,Healthcare,Drug Manufacturers - Specialty & Generic
 BAJAJHLDNG,Financial Services,Asset Management
 ARROWGREEN,Consumer Cyclical,Packaging & Containers
-PIXTRANS,Industrials,Specialty Industrial Machinery
 UNIPARTS,Industrials,Farm & Heavy Construction Machinery
 DHAMPURSUG,Consumer Defensive,Confectioners
 KRBL,Consumer Defensive,Packaged Foods
+PIXTRANS,Industrials,Specialty Industrial Machinery
 SHRIPISTON,Consumer Cyclical,Auto Parts
-CANTABIL,Consumer Cyclical,Apparel Manufacturing
 JSWSTEEL,Basic Materials,Steel
-STEL,Financial Services,Asset Management
+CANTABIL,Consumer Cyclical,Apparel Manufacturing
 AFFLE,Communication Services,Advertising Agencies
 JYOTIRES,Basic Materials,Specialty Chemicals
-PBMPOLY,Consumer Cyclical,Textile Manufacturing
+STEL,Financial Services,Asset Management
 NTCIND,Consumer Defensive,Tobacco
+PBMPOLY,Consumer Cyclical,Textile Manufacturing
 TREL,Real Estate,Real Estate Services
 PNB,Financial Services,Banks - Regional
 GANDHAR,Energy,Oil & Gas Refining & Marketing
 BHARTIARTL,Communication Services,Telecom Services
 AXISBANK,Financial Services,Banks - Regional
-BIL,Consumer Cyclical,Footwear & Accessories
 KPL,Healthcare,Drug Manufacturers - Specialty & Generic
+BIL,Consumer Cyclical,Footwear & Accessories
 JLHL,Healthcare,Medical Care Facilities
-GOKEX,Consumer Cyclical,Apparel Manufacturing
 ELGIEQUIP,Industrials,Specialty Industrial Machinery
+GOKEX,Consumer Cyclical,Apparel Manufacturing
 MARKSANS,Healthcare,Drug Manufacturers - General
 SINCLAIR,Consumer Cyclical,Lodging
 IOC,Energy,Oil & Gas Refining & Marketing
-MSTCLTD,Industrials,Conglomerates
 CARTRADE,Consumer Cyclical,Auto & Truck Dealerships
+MSTCLTD,Industrials,Conglomerates
 UNITEDPOLY,Consumer Cyclical,Textile Manufacturing
 TATACONSUM,Consumer Defensive,Packaged Foods
 GATEWAY,Industrials,Integrated Freight & Logistics
@@ -391,10 +384,10 @@ GLENMARK,Healthcare,Drug Manufacturers - Specialty & Generic
 EXPLEOSOL,Technology,Information Technology Services
 LAXMIDENTL,Healthcare,Medical Instruments & Supplies
 POONAWALLA,Financial Services,Credit Services
-AVADHSUGAR,Consumer Defensive,Confectioners
 IVALUE,Technology,Information Technology Services
-INDOMIM,Industrials,Metal Fabrication
+AVADHSUGAR,Consumer Defensive,Confectioners
 BALUFORGE,Industrials,Metal Fabrication
+INDOMIM,Industrials,Metal Fabrication
 WABAG,Industrials,Engineering & Construction
 BALKRISIND,Consumer Cyclical,Auto Parts
 TORNTPHARM,Healthcare,Drug Manufacturers - Specialty & Generic
@@ -406,25 +399,25 @@ SKMEGGPROD,Consumer Defensive,Packaged Foods
 LGEINDIA,Technology,Consumer Electronics
 VCL,Consumer Cyclical,Textile Manufacturing
 SKFINDUS,Industrials,Tools & Accessories
+RSYSTEMS,Technology,Information Technology Services
 KAJARIACER,Industrials,Building Products & Equipment
 SANGHVIMOV,Industrials,Rental & Leasing Services
-RSYSTEMS,Technology,Information Technology Services
 VENUSREM,Healthcare,Drug Manufacturers - Specialty & Generic
 MANCREDIT,Financial Services,Credit Services
 MAZDA,Industrials,Specialty Industrial Machinery
-MOLDTECH,Industrials,Engineering & Construction
 VRAJ,Basic Materials,Steel
+MOLDTECH,Industrials,Engineering & Construction
 SEJALLTD,Industrials,Building Products & Equipment
-DHANBANK,Financial Services,Banks - Regional
 WELENT,Industrials,Engineering & Construction
+DHANBANK,Financial Services,Banks - Regional
 RAMCOIND,Industrials,Building Products & Equipment
 GMMPFAUDLR,Industrials,Specialty Industrial Machinery
 JAGRAN,Communication Services,Publishing
 UNITDSPR,Consumer Defensive,Beverages - Wineries & Distilleries
-AVALON,Technology,Electronic Components
 TEXRAIL,Industrials,Railroads
-RAJOOENG,Industrials,Specialty Industrial Machinery
+AVALON,Technology,Electronic Components
 LMW,Industrials,Specialty Industrial Machinery
+RAJOOENG,Industrials,Specialty Industrial Machinery
 DIACABS,Industrials,Specialty Industrial Machinery
 KHADIM,Consumer Cyclical,Footwear & Accessories
 STEELCITY,Financial Services,Capital Markets
@@ -435,98 +428,98 @@ NPST,Technology,Software - Application
 WEWORK,Real Estate,Real Estate Services
 KNAGRI,Consumer Defensive,Farm Products
 SKYGOLD,Consumer Cyclical,Luxury Goods
-PWL,Consumer Defensive,Education & Training Services
 POWERMECH,Industrials,Engineering & Construction
+PWL,Consumer Defensive,Education & Training Services
 AMBALALSA,Healthcare,Drug Manufacturers - Specialty & Generic
 SENORES,Healthcare,Drug Manufacturers - General
 STUDDS,Consumer Cyclical,Auto Parts
 WOCKPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 DWARKESH,Consumer Defensive,Confectioners
 AMANTA,Healthcare,Drug Manufacturers - Specialty & Generic
-THYROCARE,Healthcare,Diagnostics & Research
 MBAPL,Basic Materials,Agricultural Inputs
+THYROCARE,Healthcare,Diagnostics & Research
 BLUSPRING,Industrials,Specialty Business Services
 FSL,Technology,Information Technology Services
 AMAGI,Technology,Software - Application
 ROSSTECH,Industrials,Aerospace & Defense
-MTARTECH,Industrials,Specialty Industrial Machinery
 ABDL,Consumer Defensive,Beverages - Wineries & Distilleries
-MINDACORP,Consumer Cyclical,Auto Parts
+MTARTECH,Industrials,Specialty Industrial Machinery
 HMAAGRO,Consumer Defensive,Packaged Foods
+MINDACORP,Consumer Cyclical,Auto Parts
 AARTISURF,Basic Materials,Specialty Chemicals
 SYRMA,Technology,Electronic Components
 ULTRAMAR,Basic Materials,Specialty Chemicals
 TECHNOCRAF,Industrials,Infrastructure Operations
 TANAA,Industrials,Aerospace & Defense
-ARVSMART,Real Estate,Real Estate - Development
 KOPRAN,Healthcare,Drug Manufacturers - General
+ARVSMART,Real Estate,Real Estate - Development
 DEEPINDS,Energy,Oil & Gas E&P
+MHLXMIRU,Consumer Cyclical,Textile Manufacturing
 HMVL,Communication Services,Publishing
 ISGEC,Industrials,Specialty Industrial Machinery
-MHLXMIRU,Consumer Cyclical,Textile Manufacturing
-MANYAVAR,Consumer Cyclical,Apparel Manufacturing
 CHEMPLASTS,Basic Materials,Chemicals
-CHEMBOND,Basic Materials,Specialty Chemicals
-SAREGAMA,Communication Services,Entertainment
 DOMS,Industrials,Business Equipment & Supplies
+MANYAVAR,Consumer Cyclical,Apparel Manufacturing
+CHEMBOND,Basic Materials,Specialty Chemicals
 SYMBIOTEC,Healthcare,Drug Manufacturers - General
+SAREGAMA,Communication Services,Entertainment
 VINCOFE,Consumer Defensive,Beverages - Non-Alcoholic
 DYNAMATECH,Consumer Cyclical,Auto Parts
 GABRIEL,Consumer Cyclical,Auto Parts
-KCPSUGIND,Consumer Defensive,Confectioners
 HUBTOWN,Real Estate,Real Estate - Development
 TINNARUBR,Basic Materials,Specialty Chemicals
+KCPSUGIND,Consumer Defensive,Confectioners
 RATNAVEER,Basic Materials,Steel
-CONSOFINVT,Financial Services,Capital Markets
 ICICIBANK,Financial Services,Banks - Regional
+CONSOFINVT,Financial Services,Capital Markets
+NUVOCO,Basic Materials,Building Materials
 HDFCBANK,Financial Services,Banks - Regional
 BEML,Industrials,Conglomerates
-NUVOCO,Basic Materials,Building Materials
 BANKINDIA,Financial Services,Banks - Regional
 ADANIPORTS,Industrials,Marine Shipping
 SPECTRUM,Industrials,Electrical Equipment & Parts
-DOLPHIN,Energy,Oil & Gas Equipment & Services
 COSMOFIRST,Consumer Cyclical,Packaging & Containers
+DOLPHIN,Energy,Oil & Gas Equipment & Services
+DELHIVERY,Industrials,Integrated Freight & Logistics
 IPCALAB,Healthcare,Drug Manufacturers - Specialty & Generic
 SUNTECK,Real Estate,Real Estate - Development
-DELHIVERY,Industrials,Integrated Freight & Logistics
 HINDOILEXP,Energy,Oil & Gas E&P
 DODLA,Consumer Defensive,Food Distribution
-BANKBARODA,Financial Services,Banks - Regional
 BHARATSE,Consumer Cyclical,Auto Parts
-BFINVEST,Financial Services,Asset Management
+BANKBARODA,Financial Services,Banks - Regional
 FREDUN,Healthcare,Drug Manufacturers - Specialty & Generic
+BFINVEST,Financial Services,Asset Management
 AHCL,Healthcare,Drug Manufacturers - Specialty & Generic
 AEROENTER,Industrials,Specialty Industrial Machinery
 ACI,Basic Materials,Chemicals
-ABCAPITAL,Financial Services,Financial Conglomerates
 ASKAUTOLTD,Consumer Cyclical,Auto Parts
+ABCAPITAL,Financial Services,Financial Conglomerates
 AEROFLEX,Industrials,Metal Fabrication
-DCW,Basic Materials,Chemicals
 SCPL,Consumer Defensive,Packaged Foods
+DCW,Basic Materials,Chemicals
 GEOJITFSL,Financial Services,Capital Markets
-PREMIERPOL,Basic Materials,Specialty Chemicals
 SAKHTISUG,Consumer Defensive,Confectioners
 SSWL,Consumer Cyclical,Auto Parts
+PREMIERPOL,Basic Materials,Specialty Chemicals
 ZIMLAB,Healthcare,Drug Manufacturers - Specialty & Generic
 ANURAS,Basic Materials,Specialty Chemicals
-MANALIPETC,Basic Materials,Specialty Chemicals
 INDIGOPNTS,Basic Materials,Specialty Chemicals
+MANALIPETC,Basic Materials,Specialty Chemicals
 WELCORP,Basic Materials,Steel
 BLUEJET,Healthcare,Biotechnology
 SICALLOG,Industrials,Integrated Freight & Logistics
 DATAPATTNS,Industrials,Aerospace & Defense
-SATIN,Financial Services,Credit Services
-CENTUM,Technology,Electronic Components
 CGVAK,Technology,Information Technology Services
+CENTUM,Technology,Electronic Components
 ADOR,Industrials,Specialty Industrial Machinery
-ORCHPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 LAGNAM,Consumer Cyclical,Textile Manufacturing
 DHOOTTRANS,Consumer Cyclical,Auto Parts
+SATIN,Financial Services,Credit Services
+ORCHPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 HDFCLIFE,Financial Services,Insurance - Life
+TIRUPATIFL,Industrials,Metal Fabrication
 CENTRALBK,Financial Services,Banks - Regional
 ATHERENERG,Consumer Cyclical,Auto Manufacturers
-TIRUPATIFL,Industrials,Metal Fabrication
 NITTAGELA,Basic Materials,Specialty Chemicals
 ALBERTDAVD,Healthcare,Drug Manufacturers - Specialty & Generic
 PAUSHAKLTD,Basic Materials,Specialty Chemicals
@@ -538,73 +531,73 @@ SANOFI,Healthcare,Drug Manufacturers - General
 ASTERDM,Healthcare,Medical Care Facilities
 AAREYDRUGS,Healthcare,Drug Manufacturers - Specialty & Generic
 NEOGEN,Basic Materials,Specialty Chemicals
-OMPOWER,Industrials,Engineering & Construction
 MYSORPETRO,Basic Materials,Chemicals
 AGIIL,Real Estate,Real Estate - Development
+OMPOWER,Industrials,Engineering & Construction
 NEPHROPLUS,Healthcare,Medical Care Facilities
-PERMAGN,Industrials,Electrical Equipment & Parts
 CASTROLIND,Energy,Oil & Gas Refining & Marketing
+PERMAGN,Industrials,Electrical Equipment & Parts
 ARVIND,Consumer Cyclical,Textile Manufacturing
 INDIANB,Financial Services,Banks - Regional
 CIPLA,Healthcare,Drug Manufacturers - Specialty & Generic
 GCSL,Financial Services,Capital Markets
 ABB,Industrials,Electrical Equipment & Parts
-LICI,Financial Services,Insurance - Life
 BAJFINANCE,Financial Services,Credit Services
+LICI,Financial Services,Insurance - Life
 BLIL,Industrials,Conglomerates
 CGCL,Financial Services,Credit Services
 MLKFOOD,Consumer Defensive,Packaged Foods
+PATELRMART,Consumer Cyclical,Department Stores
 ALEMBICLTD,Real Estate,Real Estate - Development
 GNA,Consumer Cyclical,Auto Parts
-PATELRMART,Consumer Cyclical,Department Stores
-MUKESHB,Financial Services,Capital Markets
 NEULANDLAB,Healthcare,Drug Manufacturers - Specialty & Generic
-SBIN,Financial Services,Banks - Regional
+MUKESHB,Financial Services,Capital Markets
 CHOICEIN,Financial Services,Capital Markets
+SBIN,Financial Services,Banks - Regional
 STLNETWORK,Communication Services,Telecom Services
-3BBLACKBIO,Healthcare,Biotechnology
 NIRLON,Real Estate,Real Estate Services
+3BBLACKBIO,Healthcare,Biotechnology
 APCOTEXIND,Basic Materials,Specialty Chemicals
 POLYPLEX,Basic Materials,Specialty Chemicals
 SRHHYPOLTD,Basic Materials,Chemicals
-CEATLTD,Consumer Cyclical,Auto Parts
 VGCL,Financial Services,Capital Markets
+CEATLTD,Consumer Cyclical,Auto Parts
 TATATECH,Technology,Information Technology Services
 SHANTIGEAR,Industrials,Specialty Industrial Machinery
-INDORAMA,Consumer Cyclical,Textile Manufacturing
 PARAGMILK,Consumer Defensive,Packaged Foods
 HARSHA,Industrials,Tools & Accessories
+INDORAMA,Consumer Cyclical,Textile Manufacturing
 AERONEU,Consumer Cyclical,Packaging & Containers
 ECORECO,Industrials,Waste Management
 SAMHI,Consumer Cyclical,Lodging
 CHOLAFIN,Financial Services,Credit Services
 CTE,Technology,Information Technology Services
 PTCIL,Industrials,Metal Fabrication
-ASHIKAG,Financial Services,Credit Services
 JAYKAY,Industrials,Specialty Business Services
+ASHIKAG,Financial Services,Credit Services
 MKEXIM,Consumer Defensive,Household & Personal Products
 SOMANYCERA,Industrials,Building Products & Equipment
 DRREDDY,Healthcare,Drug Manufacturers - Specialty & Generic
 360ONE,Financial Services,Asset Management
 JUBLPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 TBOTEK,Consumer Cyclical,Travel Services
-BAJAJHCARE,Healthcare,Drug Manufacturers - Specialty & Generic
 TEMBO,Industrials,Metal Fabrication
+BAJAJHCARE,Healthcare,Drug Manufacturers - Specialty & Generic
 DPWIRES,Industrials,Metal Fabrication
 NAHARSPING,Consumer Cyclical,Textile Manufacturing
 BALAMINES,Basic Materials,Specialty Chemicals
+NETWEB,Technology,Computer Hardware
 ENTERO,Healthcare,Medical Distribution
 BROOKS,Healthcare,Drug Manufacturers - Specialty & Generic
-NETWEB,Technology,Computer Hardware
 HALDYNGL,Consumer Cyclical,Packaging & Containers
 FAZE3Q,Consumer Cyclical,Textile Manufacturing
 TNPETRO,Basic Materials,Specialty Chemicals
-CEIGALL,Industrials,Engineering & Construction
 BALRAMCHIN,Consumer Defensive,Confectioners
+CEIGALL,Industrials,Engineering & Construction
 TENNIND,Consumer Cyclical,Auto Parts
 CANBK,Financial Services,Banks - Regional
-MGEL,Consumer Defensive,Farm Products
 TAMBOLIIN,Industrials,Metal Fabrication
+MGEL,Consumer Defensive,Farm Products
 VMART,Consumer Cyclical,Department Stores
 AGARWALEYE,Healthcare,Medical Instruments & Supplies
 KALAMANDIR,Consumer Cyclical,Apparel Retail
@@ -614,10 +607,10 @@ BIRLACABLE,Technology,Communication Equipment
 HBLENGINE,Industrials,Electrical Equipment & Parts
 RPPL,Consumer Cyclical,Packaging & Containers
 PROTEAN,Technology,Information Technology Services
-AURUM,Real Estate,Real Estate Services
 TVSSRICHAK,Consumer Cyclical,Auto Parts
-ORIENTBELL,Industrials,Building Products & Equipment
+AURUM,Real Estate,Real Estate Services
 SEDEMAC,Consumer Cyclical,Auto Parts
+ORIENTBELL,Industrials,Building Products & Equipment
 THEJO,Industrials,Specialty Industrial Machinery
 KJMCFIN,Financial Services,Capital Markets
 SEKURITIND,Consumer Cyclical,Auto Parts
@@ -627,49 +620,49 @@ IOLCP,Healthcare,Drug Manufacturers - Specialty & Generic
 DEVX,Real Estate,Real Estate Services
 IVC,Financial Services,Financial Conglomerates
 SUNFLAG,Basic Materials,Steel
-RSWM,Consumer Cyclical,Textile Manufacturing
 PHOENXINTL,Real Estate,Real Estate Services
+RSWM,Consumer Cyclical,Textile Manufacturing
 UNIENTER,Basic Materials,Chemicals
-KPIL,Industrials,Engineering & Construction
 BAJAJFINSV,Financial Services,Financial Conglomerates
+KPIL,Industrials,Engineering & Construction
 SHILPAMED,Healthcare,Drug Manufacturers - Specialty & Generic
 LEENEE,Technology,Information Technology Services
+NEAGI,Consumer Defensive,Farm Products
 EMAMIPAP,Basic Materials,Paper & Paper Products
 RGL,Consumer Cyclical,Luxury Goods
-NEAGI,Consumer Defensive,Farm Products
 NILKAMAL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 NGIL,Consumer Defensive,Packaged Foods
+JENBURPH,Healthcare,Drug Manufacturers - Specialty & Generic
 PLAZACABLE,Industrials,Electrical Equipment & Parts
 INDPRUD,Financial Services,Asset Management
-JENBURPH,Healthcare,Drug Manufacturers - Specialty & Generic
 AEROPLANE,Consumer Defensive,Farm Products
-THOMASCOOK,Consumer Cyclical,Travel Services
 BENARAS,Consumer Cyclical,Lodging
+THOMASCOOK,Consumer Cyclical,Travel Services
 BRIGADE,Real Estate,Real Estate - Development
 GKWLIMITED,Industrials,Specialty Business Services
 PNGJL,Consumer Cyclical,Luxury Goods
-GOODLUCK,Basic Materials,Steel
 AKSHAR,Consumer Cyclical,Textile Manufacturing
+GOODLUCK,Basic Materials,Steel
 WHBRADY,Industrials,Industrial Distribution
-LUXIND,Consumer Cyclical,Apparel Manufacturing
 SIGNATURE,Real Estate,Real Estate - Development
+LUXIND,Consumer Cyclical,Apparel Manufacturing
 PRESTIGE,Real Estate,Real Estate - Diversified
 WSTCSTPAPR,Basic Materials,Paper & Paper Products
-RAMCOSYS,Technology,Software - Application
 SHREEPUSHK,Basic Materials,Specialty Chemicals
 RANEHOLDIN,Consumer Cyclical,Auto Parts
 GROBTEA,Consumer Defensive,Farm Products
-TASTYBITE,Consumer Defensive,Packaged Foods
+RAMCOSYS,Technology,Software - Application
 KAMATHOTEL,Consumer Cyclical,Lodging
 MITCON,Industrials,Engineering & Construction
+TASTYBITE,Consumer Defensive,Packaged Foods
 SPECIALITY,Consumer Cyclical,Restaurants
 PTL,Real Estate,Real Estate Services
-SADBHIN,Industrials,Engineering & Construction
 PRINCEPIPE,Industrials,Building Products & Equipment
-INNOVACAP,Healthcare,Drug Manufacturers - Specialty & Generic
+SADBHIN,Industrials,Engineering & Construction
 IGPL,Basic Materials,Chemicals
-SASKEN,Technology,Information Technology Services
+INNOVACAP,Healthcare,Drug Manufacturers - Specialty & Generic
 COHANCE,Healthcare,Drug Manufacturers - Specialty & Generic
+SASKEN,Technology,Information Technology Services
 MAHESHWARI,Industrials,Integrated Freight & Logistics
 MWL,Basic Materials,Steel
 PRECWIRE,Industrials,Electrical Equipment & Parts
@@ -679,35 +672,35 @@ LCL,Industrials,Specialty Industrial Machinery
 PPLPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 LICHSGFIN,Financial Services,Mortgage Finance
 MODIS,Real Estate,Real Estate - Development
-E2E,Technology,Software - Infrastructure
 SIEMENS,Industrials,Specialty Industrial Machinery
+E2E,Technology,Software - Infrastructure
 LIBERTSHOE,Consumer Cyclical,Footwear & Accessories
-SUNDRMFAST,Consumer Cyclical,Auto Parts
 CHENNPETRO,Energy,Oil & Gas Refining & Marketing
+SUNDRMFAST,Consumer Cyclical,Auto Parts
 IREDA,Financial Services,Credit Services
 SHAREINDIA,Financial Services,Capital Markets
 CMPDI,Basic Materials,Other Industrial Metals & Mining
 RANASUG,Consumer Defensive,Confectioners
 THACKER,Financial Services,Asset Management
-BHAGERIA,Basic Materials,Specialty Chemicals
 HATSUN,Consumer Defensive,Packaged Foods
+BHAGERIA,Basic Materials,Specialty Chemicals
 GREAVESCOT,Industrials,Specialty Industrial Machinery
 FINCABLES,Industrials,Electrical Equipment & Parts
 VELJAN,Industrials,Specialty Industrial Machinery
 MUFIN,Financial Services,Credit Services
 FMGOETZE,Consumer Cyclical,Auto Parts
-ITL,Industrials,Specialty Industrial Machinery
 SIMPLEXINF,Industrials,Engineering & Construction
+ITL,Industrials,Specialty Industrial Machinery
 INDSWFTLAB,Healthcare,Drug Manufacturers - Specialty & Generic
 LUMINO,Industrials,Electrical Equipment & Parts
 SOLARA,Healthcare,Drug Manufacturers - Specialty & Generic
-YASHO,Basic Materials,Specialty Chemicals
 WINDLAS,Healthcare,Drug Manufacturers - Specialty & Generic
+YASHO,Basic Materials,Specialty Chemicals
 SGRL,Healthcare,Drug Manufacturers - Specialty & Generic
 HINDPETRO,Energy,Oil & Gas Refining & Marketing
 SUNTV,Communication Services,Broadcasting
-SAKUMA,Consumer Defensive,Farm Products
 VETO,Industrials,Electrical Equipment & Parts
+SAKUMA,Consumer Defensive,Farm Products
 MAGADSUGAR,Consumer Defensive,Confectioners
 MEESHO,Consumer Cyclical,Internet Retail
 ARTEMISMED,Unknown,Unknown
@@ -716,20 +709,20 @@ TATACAP,Financial Services,Credit Services
 CYIENTDLM,Industrials,Aerospace & Defense
 FEDERALBNK,Financial Services,Banks - Regional
 BLS,Industrials,Specialty Business Services
-NAHARINDUS,Consumer Cyclical,Textile Manufacturing
-SUDARCOLOR,Basic Materials,Specialty Chemicals
 SAGARDEEP,Basic Materials,Copper
+SUDARCOLOR,Basic Materials,Specialty Chemicals
+NAHARINDUS,Consumer Cyclical,Textile Manufacturing
 SHRJAGP,Consumer Cyclical,Textile Manufacturing
 SCANSTL,Basic Materials,Steel
 WHEELS,Consumer Cyclical,Auto Parts
 BALMLAWRIE,Industrials,Conglomerates
 VARROC,Consumer Cyclical,Auto Parts
 ALGOQUANT,Financial Services,Capital Markets
-HBESD,Consumer Cyclical,Lodging
 ORCHASP,Technology,Software - Application
+HBESD,Consumer Cyclical,Lodging
 SHALPAINTS,Basic Materials,Specialty Chemicals
-URBANCO,Technology,Software - Application
 TVSMOTOR,Consumer Cyclical,Auto Manufacturers
+URBANCO,Technology,Software - Application
 VENUSPIPES,Basic Materials,Steel
 ARHAM,Technology,Consumer Electronics
 ITDC,Consumer Cyclical,Lodging
@@ -740,61 +733,61 @@ KIRIINDUS,Basic Materials,Specialty Chemicals
 AIROLAM,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 HUHTAMAKI,Consumer Cyclical,Packaging & Containers
 MANORAMA,Consumer Defensive,Packaged Foods
-FCL,Basic Materials,Specialty Chemicals
 DVL,Consumer Cyclical,Packaging & Containers
-BPLPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
+FCL,Basic Materials,Specialty Chemicals
 HNDFDS,Industrials,Conglomerates
+BPLPHARMA,Healthcare,Drug Manufacturers - Specialty & Generic
 MAXESTATES,Real Estate,Real Estate - Development
 SMCGLOBAL,Financial Services,Capital Markets
 VOITHPAPR,Basic Materials,Paper & Paper Products
 REGAAL,Consumer Defensive,Packaged Foods
 SURYALA,Consumer Cyclical,Textile Manufacturing
 ARKADE,Real Estate,Real Estate - Development
-LAMBODHARA,Consumer Cyclical,Textile Manufacturing
 HAZOOR,Real Estate,Real Estate - Development
-ETHOSLTD,Consumer Cyclical,Luxury Goods
+LAMBODHARA,Consumer Cyclical,Textile Manufacturing
 NDL,Consumer Cyclical,Textile Manufacturing
+ETHOSLTD,Consumer Cyclical,Luxury Goods
 SGMART,Industrials,Industrial Distribution
-RUBYMILLS,Consumer Cyclical,Textile Manufacturing
 AZAD,Industrials,Specialty Industrial Machinery
+RUBYMILLS,Consumer Cyclical,Textile Manufacturing
 SAHLIBHFI,Financial Services,Credit Services
 SOUTHBANK,Financial Services,Banks - Regional
 MALUPAPER,Basic Materials,Paper & Paper Products
-RPGLIFE,Healthcare,Drug Manufacturers - Specialty & Generic
 COMSYN,Consumer Cyclical,Packaging & Containers
+RPGLIFE,Healthcare,Drug Manufacturers - Specialty & Generic
 SHOPERSTOP,Consumer Cyclical,Department Stores
 SKIPPER,Industrials,Engineering & Construction
 KINGFA,Basic Materials,Specialty Chemicals
 PASUPTAC,Consumer Cyclical,Textile Manufacturing
-CAPITALSFB,Financial Services,Banks - Regional
 MILKYMIST,Consumer Defensive,Packaged Foods
+CAPITALSFB,Financial Services,Banks - Regional
 RELCHEMQ,Consumer Cyclical,Textile Manufacturing
 EMPIND,Industrials,Conglomerates
 COROMANDEL,Basic Materials,Agricultural Inputs
 APARINDS,Industrials,Electrical Equipment & Parts
 KITEX,Consumer Cyclical,Apparel Manufacturing
 DEEDEV,Industrials,Metal Fabrication
+VAML,Basic Materials,Aluminum
 GOODYEAR,Consumer Cyclical,Auto Parts
 CINELINE,Communication Services,Entertainment
-VAML,Basic Materials,Aluminum
 SKYWAYS,Industrials,Integrated Freight & Logistics
 DONEAR,Consumer Cyclical,Textile Manufacturing
 ADVENZYMES,Basic Materials,Specialty Chemicals
 CSLFINANCE,Financial Services,Credit Services
 TRANSPEK,Basic Materials,Chemicals
 IDEAFORGE,Industrials,Aerospace & Defense
+MANIPALHOS,Healthcare,Medical Care Facilities
 BIMETAL,Consumer Cyclical,Auto Parts
 KUSUMGAR,Consumer Cyclical,Textile Manufacturing
 GRAUWEIL,Basic Materials,Specialty Chemicals
-MANIPALHOS,Healthcare,Medical Care Facilities
-XCHANGING,Technology,Information Technology Services
 SHINDL,Consumer Defensive,Farm Products
+XCHANGING,Technology,Information Technology Services
 BECTORFOOD,Consumer Defensive,Packaged Foods
 MADHAVIPL,Industrials,Engineering & Construction
 SIGACHI,Healthcare,Drug Manufacturers - Specialty & Generic
 EPACKPEB,Industrials,Engineering & Construction
-TI,Consumer Defensive,Beverages - Wineries & Distilleries
 SHIVAUM,Basic Materials,Steel
+TI,Consumer Defensive,Beverages - Wineries & Distilleries
 PNBGILTS,Financial Services,Capital Markets
 CHEMCRUX,Basic Materials,Specialty Chemicals
 RAMRAT,Industrials,Electrical Equipment & Parts
@@ -803,72 +796,72 @@ RAYMONDREL,Real Estate,Real Estate - Development
 MRF,Consumer Cyclical,Auto Parts
 TIGERLOGS,Industrials,Integrated Freight & Logistics
 PFIZER,Healthcare,Drug Manufacturers - General
-KNACK,Consumer Cyclical,Packaging & Containers
 IDFCFIRSTB,Financial Services,Banks - Regional
+KNACK,Consumer Cyclical,Packaging & Containers
 SIKA,Industrials,Aerospace & Defense
 RRIL,Consumer Cyclical,Textile Manufacturing
 DIAMINESQ,Basic Materials,Chemicals
 RBA,Consumer Cyclical,Restaurants
 MIIL,Real Estate,Real Estate - Development
 SALSTEEL,Basic Materials,Steel
-RSL,Basic Materials,Steel
 SUDARSCHEM,Basic Materials,Specialty Chemicals
-OBCL,Industrials,Trucking
+RSL,Basic Materials,Steel
 RAMANEWS,Consumer Defensive,Beverages - Non-Alcoholic
+OBCL,Industrials,Trucking
 POKARNA,Industrials,Building Products & Equipment
 TEXINFRA,Real Estate,Real Estate Services
 ARIHANTCAP,Financial Services,Capital Markets
 PGEL,Technology,Electronic Components
 GULFPETRO,Energy,Oil & Gas Refining & Marketing
-SUPERHOUSE,Consumer Cyclical,Footwear & Accessories
 KANPRPLA,Consumer Cyclical,Packaging & Containers
-BI,Consumer Cyclical,Packaging & Containers
 INDRAMEDCO,Healthcare,Medical Care Facilities
-AIIL,Financial Services,Capital Markets
-CEMPRO,Industrials,Engineering & Construction
+BI,Consumer Cyclical,Packaging & Containers
+SUPERHOUSE,Consumer Cyclical,Footwear & Accessories
 BENGALASM,Consumer Cyclical,Auto Parts
+CEMPRO,Industrials,Engineering & Construction
+AIIL,Financial Services,Capital Markets
 ZOTA,Healthcare,Biotechnology
 WIPL,Basic Materials,Lumber & Wood Production
 BLEL,Basic Materials,Steel
 STYLEBAAZA,Consumer Cyclical,Apparel Retail
 TVSSCS,Industrials,Integrated Freight & Logistics
 SYSTMTXC,Financial Services,Capital Markets
-SUNSHINE,Communication Services,Entertainment
-SUNRAKSHAK,Consumer Cyclical,Textile Manufacturing
 J&KBANK,Financial Services,Banks - Regional
+SUNRAKSHAK,Consumer Cyclical,Textile Manufacturing
+SUNSHINE,Communication Services,Entertainment
 PAYTM,Technology,Software - Infrastructure
+ABANSENT,Financial Services,Capital Markets
 IMPAL,Consumer Cyclical,Auto Parts
 FOSECOIND,Basic Materials,Chemicals
-AYMSYNTEX,Consumer Cyclical,Textile Manufacturing
 HEGAM,Industrials,Electrical Equipment & Parts
-ABANSENT,Financial Services,Capital Markets
+AYMSYNTEX,Consumer Cyclical,Textile Manufacturing
 DAMCAPITAL,Financial Services,Capital Markets
 SAPPL,Basic Materials,Paper & Paper Products
 DELTACORP,Consumer Cyclical,Resorts & Casinos
-HINDZINC,Basic Materials,Other Industrial Metals & Mining
 MPDL,Real Estate,Real Estate - Development
+HINDZINC,Basic Materials,Other Industrial Metals & Mining
 RML,Consumer Cyclical,Auto Parts
 LEAPIND,Industrials,Integrated Freight & Logistics
+INDIGO,Industrials,Airlines
 IEX,Financial Services,Capital Markets
 MMP,Basic Materials,Aluminum
-GNRL,Energy,Oil & Gas E&P
 DHUNINV,Financial Services,Capital Markets
-INDIGO,Industrials,Airlines
+GNRL,Energy,Oil & Gas E&P
 CHEMBONDCH,Basic Materials,Specialty Chemicals
 PREMCO,Consumer Cyclical,Textile Manufacturing
-TAINWALCHM,Financial Services,Asset Management
 KILITCH,Healthcare,Drug Manufacturers - Specialty & Generic
+TAINWALCHM,Financial Services,Asset Management
 ECLERX,Technology,Information Technology Services
 YUKEN,Industrials,Specialty Industrial Machinery
 MANINDS,Basic Materials,Steel
 RBLBANK,Financial Services,Banks - Regional
 VALIANTORG,Basic Materials,Chemicals
+KARURVYSYA,Financial Services,Banks - Regional
 UMAEXPORTS,Consumer Defensive,Farm Products
 NUVAMA,Financial Services,Asset Management
-KARURVYSYA,Financial Services,Banks - Regional
+JAYBARMARU,Consumer Cyclical,Auto Parts
 WELINV,Financial Services,Capital Markets
 BBTC,Consumer Defensive,Packaged Foods
-JAYBARMARU,Consumer Cyclical,Auto Parts
 IRISDOREME,Consumer Cyclical,Apparel Manufacturing
 APOLSINHOT,Industrials,Specialty Business Services
 DCBBANK,Financial Services,Banks - Regional
@@ -878,51 +871,41 @@ HTMEDIA,Communication Services,Publishing
 QUICKHEAL,Technology,Software - Application
 VEDAVAAG,Technology,Information Technology Services
 LLOYDSENGG,Industrials,Specialty Industrial Machinery
-LAKSHMIMIL,Consumer Cyclical,Textile Manufacturing
 STALLION,Basic Materials,Specialty Chemicals
+LAKSHMIMIL,Consumer Cyclical,Textile Manufacturing
 MOBIKWIK,Technology,Software - Infrastructure
-RPSGVENT,Technology,Information Technology Services
-JSWINFRA,Industrials,Marine Shipping
-JGCHEM,Basic Materials,Other Industrial Metals & Mining
-MEGASTAR,Consumer Defensive,Packaged Foods
-RSDFIN,Financial Services,Asset Management
-TITAN,Consumer Cyclical,Luxury Goods
-GRASIM,Basic Materials,Building Materials
-PAISALO,Financial Services,Credit Services
-FDC,Healthcare,Drug Manufacturers - Specialty & Generic
-NAVKARCORP,Industrials,Integrated Freight & Logistics
-CUB,Financial Services,Banks - Regional
 DABUR,Consumer Defensive,Household & Personal Products
-DTIL,Consumer Defensive,Packaged Foods
 PERNIASPOP,Consumer Cyclical,Apparel Retail
+DTIL,Consumer Defensive,Packaged Foods
 NAZARA,Communication Services,Electronic Gaming & Multimedia
 VHL,Financial Services,Asset Management
 SBIFUNDS,Financial Services,Asset Management
 SWARAJENG,Industrials,Farm & Heavy Construction Machinery
 BALAJITELE,Communication Services,Entertainment
 ACMESOLAR,Utilities,Utilities - Renewable
-UNIECOM,Technology,Software - Application
 IKIO,Technology,Electronic Components
+UNIECOM,Technology,Software - Application
 TGVSL,Basic Materials,Chemicals
 SILINV,Financial Services,Asset Management
 SGLRES,Technology,Software - Application
 NAVA,Industrials,Conglomerates
-SVLL,Industrials,Trucking
 OFSS,Technology,Software - Infrastructure
-GANDHITUBE,Industrials,Metal Fabrication
+SVLL,Industrials,Trucking
 ISTLTD,Consumer Cyclical,Auto Parts
+GANDHITUBE,Industrials,Metal Fabrication
 KENNAMET,Industrials,Tools & Accessories
 HSCL,Basic Materials,Specialty Chemicals
-KISSHT,Financial Services,Credit Services
 GILLETTE,Consumer Defensive,Household & Personal Products
-AHLADA,Unknown,Unknown
-PANORAMA,Unknown,Unknown
+KISSHT,Financial Services,Credit Services
+PANORAMA,Communication Services,Entertainment
+AHLADA,Industrials,Building Products & Equipment
+KTKBANK,Financial Services,Banks - Regional
 JINDWORLD,Consumer Cyclical,Textile Manufacturing
 CPL,Industrials,Farm & Heavy Construction Machinery
 GEECEE,Real Estate,Real Estate - Development
-KTKBANK,Financial Services,Banks - Regional
-VIVIANA,Industrials,Engineering & Construction
+63MOONS,Technology,Software - Application
 GARUDA,Industrials,Engineering & Construction
+VIVIANA,Industrials,Engineering & Construction
 TATACOMM,Communication Services,Telecom Services
 AKSHARCHEM,Basic Materials,Specialty Chemicals
 CONCORDBIO,Healthcare,Biotechnology
@@ -932,116 +915,117 @@ SUPREMEIND,Industrials,Building Products & Equipment
 SSDL,Consumer Cyclical,Apparel Retail
 TIMKEN,Industrials,Tools & Accessories
 OPTIEMUS,Technology,Electronics & Computer Distribution
-SMARTWORKS,Real Estate,Real Estate Services
 VEDPOWER,Utilities,Utilities - Independent Power Producers
-CRIZAC,Consumer Defensive,Education & Training Services
+SMARTWORKS,Real Estate,Real Estate Services
 AUSOMENT,Financial Services,Capital Markets
+CRIZAC,Consumer Defensive,Education & Training Services
 COALINDIA,Energy,Thermal Coal
 GARFIBRES,Consumer Cyclical,Textile Manufacturing
 MANGLMCEM,Basic Materials,Building Materials
-VIJSOLX,Consumer Defensive,Packaged Foods
 EFCIL,Real Estate,Real Estate Services
+VIJSOLX,Consumer Defensive,Packaged Foods
 KWIL,Consumer Defensive,Packaged Foods
 BRITANNIA,Consumer Defensive,Packaged Foods
-ZFSTEERING,Consumer Cyclical,Auto Parts
 RAJPALAYAM,Consumer Cyclical,Textile Manufacturing
+ZFSTEERING,Consumer Cyclical,Auto Parts
 SHRIKRISH,Real Estate,Real Estate - Development
 INDUSINDBK,Financial Services,Banks - Regional
-ICRA,Financial Services,Financial Data & Stock Exchanges
 COCKERILL,Industrials,Metal Fabrication
+ICRA,Financial Services,Financial Data & Stock Exchanges
 ESAFSFB,Financial Services,Banks - Regional
 TATACHEM,Basic Materials,Chemicals
 SUVEN,Healthcare,Drug Manufacturers - Specialty & Generic
-UFLEX,Consumer Cyclical,Packaging & Containers
 AMAL,Basic Materials,Chemicals
-KESORAMIND,Basic Materials,Building Materials
+UFLEX,Consumer Cyclical,Packaging & Containers
 NESTLEIND,Consumer Defensive,Packaged Foods
+KESORAMIND,Basic Materials,Building Materials
 AMARJOTHI,Consumer Cyclical,Textile Manufacturing
 RHL,Consumer Cyclical,Lodging
-MOLBIO,Healthcare,Medical Devices
 NIITMTS,Consumer Defensive,Education & Training Services
+MOLBIO,Healthcare,Medical Devices
 NILE,Basic Materials,Other Industrial Metals & Mining
 SIGIND,Industrials,Conglomerates
-KIRLPNU,Industrials,Specialty Industrial Machinery
 ADVANIHOTR,Consumer Cyclical,Lodging
-KIMS,Healthcare,Medical Care Facilities
-INDOCO,Healthcare,Drug Manufacturers - Specialty & Generic
+KIRLPNU,Industrials,Specialty Industrial Machinery
 MANBA,Financial Services,Credit Services
-ABMKNO,Technology,Software - Application
+INDOCO,Healthcare,Drug Manufacturers - Specialty & Generic
+KIMS,Healthcare,Medical Care Facilities
 BAJAJ-AUTO,Consumer Cyclical,Auto Manufacturers
+ABMKNO,Technology,Software - Application
 NATIONALUM,Basic Materials,Aluminum
 VOGL,Basic Materials,Other Industrial Metals & Mining
 EUROPRATIK,Basic Materials,Building Materials
-WPIL,Industrials,Specialty Industrial Machinery
 COMPEAU,Consumer Cyclical,Auto & Truck Dealerships
+WPIL,Industrials,Specialty Industrial Machinery
 VGUARD,Industrials,Electrical Equipment & Parts
 PACIFICI,Basic Materials,Building Materials
 GODREJCP,Consumer Defensive,Household & Personal Products
 MINALIND,Consumer Cyclical,Luxury Goods
 EMAMIREAL,Real Estate,Real Estate - Development
 STEELXIND,Basic Materials,Steel
-PANCHMAHQ,Basic Materials,Steel
 SILVERTUC,Technology,Information Technology Services
+PANCHMAHQ,Basic Materials,Steel
 HINDCOPPER,Basic Materials,Copper
 SWANCORP,Industrials,Conglomerates
 PNGSREVA,Consumer Cyclical,Luxury Goods
-MAFATIND,Consumer Cyclical,Textile Manufacturing
 GAUDIUMIVF,Healthcare,Medical Care Facilities
+MAFATIND,Consumer Cyclical,Textile Manufacturing
 TRIVENI,Consumer Defensive,Confectioners
 BLACKBUCK,Technology,Software - Application
-UBL,Consumer Defensive,Beverages - Brewers
 DIXON,Technology,Consumer Electronics
+UBL,Consumer Defensive,Beverages - Brewers
 CRAVATEX,Consumer Cyclical,Leisure
-CEINSYS,Industrials,Engineering & Construction
 KIRLFER,Industrials,Metal Fabrication
+CEINSYS,Industrials,Engineering & Construction
 SGFIN,Financial Services,Capital Markets
-ERIS,Healthcare,Drug Manufacturers - Specialty & Generic
-SONAMLTD,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 REDINGTON,Technology,Information Technology Services
+SONAMLTD,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+ERIS,Healthcare,Drug Manufacturers - Specialty & Generic
 SMARTLINK,Technology,Communication Equipment
-SPARC,Healthcare,Drug Manufacturers - Specialty & Generic
 SIYSIL,Consumer Cyclical,Textile Manufacturing
+SPARC,Healthcare,Drug Manufacturers - Specialty & Generic
 MAYURUNIQ,Consumer Cyclical,Textile Manufacturing
-NDGL,Financial Services,Capital Markets
 JINDALPHOT,Financial Services,Asset Management
+NDGL,Financial Services,Capital Markets
 MOIL,Basic Materials,Other Industrial Metals & Mining
 KALYANIFRG,Consumer Cyclical,Auto Parts
 ELANTAS,Basic Materials,Specialty Chemicals
 GUFICBIO,Healthcare,Drug Manufacturers - Specialty & Generic
 HINDALUMI,Basic Materials,Aluminum
-NRAIL,Basic Materials,Paper & Paper Products
 MUFTI,Consumer Cyclical,Apparel Retail
+NRAIL,Basic Materials,Paper & Paper Products
 ORIRAIL,Industrials,Railroads
 BORORENEW,Technology,Solar
 GYFTR,Industrials,Specialty Business Services
 GANESHCP,Consumer Defensive,Packaged Foods
 METROGLOBL,Industrials,Conglomerates
-SAATVIKGL,Technology,Solar
 SPLPETRO,Basic Materials,Specialty Chemicals
+SAATVIKGL,Technology,Solar
 MAPMYINDIA,Technology,Software - Infrastructure
 CONTROLPR,Industrials,Business Equipment & Supplies
 TIPSFILMS,Communication Services,Entertainment
 GUJENERGY,Utilities,Utilities - Regulated Gas
 CCL,Consumer Defensive,Packaged Foods
-AUSTENG,Industrials,Tools & Accessories
 SOFTTECH,Technology,Software - Application
+AUSTENG,Industrials,Tools & Accessories
 ZFCVINDIA,Consumer Cyclical,Auto Parts
 VINDHYATEL,Industrials,Engineering & Construction
 HLEGLAS,Industrials,Specialty Industrial Machinery
-VIDHIING,Basic Materials,Specialty Chemicals
 WSI,Industrials,Engineering & Construction
+VIDHIING,Basic Materials,Specialty Chemicals
 DLINKINDIA,Technology,Communication Equipment
 INDOBORAX,Basic Materials,Chemicals
 KECL,Industrials,Specialty Industrial Machinery
-NMDC,Basic Materials,Steel
 ADVANCE,Basic Materials,Agricultural Inputs
+NMDC,Basic Materials,Steel
 DHANUKA,Basic Materials,Agricultural Inputs
-PVP,Industrials,Conglomerates
 ZSARACOM,Financial Services,Asset Management
 GSPCROP,Basic Materials,Agricultural Inputs
-JPOLYINVST,Financial Services,Asset Management
+PVP,Industrials,Conglomerates
 BORANA,Consumer Cyclical,Textile Manufacturing
+JPOLYINVST,Financial Services,Asset Management
 UTIAMC,Financial Services,Asset Management
+SYNGENE,Healthcare,Diagnostics & Research
 ELECON,Industrials,Specialty Industrial Machinery
 REDTAPE,Consumer Cyclical,Footwear & Accessories
 WORTHPERI,Consumer Cyclical,Packaging & Containers
@@ -1050,8 +1034,8 @@ CAPACITE,Industrials,Engineering & Construction
 KIRANVYPAR,Financial Services,Capital Markets
 SEAMECLTD,Industrials,Marine Shipping
 BCPL,Industrials,Infrastructure Operations
-ODYCORP,Financial Services,Capital Markets
 UNICHEMLAB,Healthcare,Drug Manufacturers - Specialty & Generic
+ODYCORP,Financial Services,Capital Markets
 POWERGRID,Utilities,Utilities - Regulated Electric
 POLYCAB,Industrials,Electrical Equipment & Parts
 GAJA,Financial Services,Asset Management
@@ -1059,15 +1043,15 @@ WONDERLA,Consumer Cyclical,Leisure
 JARO,Consumer Defensive,Education & Training Services
 SHANKESH,Consumer Cyclical,Luxury Goods
 EXICOM,Industrials,Electrical Equipment & Parts
-SUPERSPIN,Consumer Cyclical,Textile Manufacturing
 ASTRAZEN,Healthcare,Drug Manufacturers - Specialty & Generic
-BSOFT,Technology,Information Technology Services
+SUPERSPIN,Consumer Cyclical,Textile Manufacturing
 TEXMOPIPES,Industrials,Building Products & Equipment
+BSOFT,Technology,Information Technology Services
 CARBORUNIV,Industrials,Tools & Accessories
-ONGC,Energy,Oil & Gas Integrated
 MPSLTD,Communication Services,Publishing
-FINPIPE,Industrials,Building Products & Equipment
 HYBRIDFIN,Financial Services,Capital Markets
+ONGC,Energy,Oil & Gas Integrated
+FINPIPE,Industrials,Building Products & Equipment
 GPTHEALTH,Healthcare,Medical Care Facilities
 HERITGFOOD,Consumer Defensive,Packaged Foods
 BIOCON,Healthcare,Biotechnology
@@ -1076,40 +1060,41 @@ VEEDOL,Basic Materials,Specialty Chemicals
 GOPAL,Consumer Defensive,Packaged Foods
 RPTECH,Technology,Electronics & Computer Distribution
 INFOBEAN,Technology,Software - Application
-GKB,Healthcare,Medical Instruments & Supplies
 SRM,Industrials,Engineering & Construction
+GKB,Healthcare,Medical Instruments & Supplies
 FEDDERSHOL,Financial Services,Credit Services
-PARACABLES,Technology,Communication Equipment
 COLPAL,Consumer Defensive,Household & Personal Products
+PARACABLES,Technology,Communication Equipment
 TARSONS,Healthcare,Medical Instruments & Supplies
+KSOLVES,Technology,Software - Application
 ARIHANT,Real Estate,Real Estate - Development
 SIL,Consumer Cyclical,Textile Manufacturing
-KSOLVES,Technology,Software - Application
 CGPOWER,Industrials,Electrical Equipment & Parts
 LUPIN,Healthcare,Drug Manufacturers - Specialty & Generic
 WESTLIFE,Consumer Cyclical,Restaurants
 ARDEE,Industrials,Metal Fabrication
 SUNSHIEL,Basic Materials,Specialty Chemicals
+ESDS,Technology,Information Technology Services
 JAGSNPHARM,Healthcare,Drug Manufacturers - Specialty & Generic
 SURAKSHA,Healthcare,Diagnostics & Research
-ESDS,Technology,Information Technology Services
 EPIGRAL,Basic Materials,Chemicals
 TCC,Unknown,Unknown
-STARPAPER,Basic Materials,Paper & Paper Products
 AWFIS,Industrials,Rental & Leasing Services
+STARPAPER,Basic Materials,Paper & Paper Products
+ESCORTS,Industrials,Farm & Heavy Construction Machinery
 CAMPUS,Consumer Cyclical,Footwear & Accessories
 OAL,Basic Materials,Specialty Chemicals
-ICICIGI,Financial Services,Insurance - Diversified
-ESCORTS,Industrials,Farm & Heavy Construction Machinery
-SADHNANIQ,Basic Materials,Chemicals
 LAOPALA,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+ICICIGI,Financial Services,Insurance - Diversified
+SADHNANIQ,Basic Materials,Chemicals
 INGERRAND,Industrials,Specialty Industrial Machinery
 PNBHOUSING,Financial Services,Mortgage Finance
 PRUDENT,Financial Services,Asset Management
-MEDPLUS,Healthcare,Pharmaceutical Retailers
 USHAMART,Basic Materials,Steel
 HRYNSHP,Industrials,Waste Management
+MEDPLUS,Healthcare,Pharmaceutical Retailers
 SHUKRAMED,Healthcare,Drug Manufacturers - Specialty & Generic
+KOTYARK,Basic Materials,Specialty Chemicals
 JUBLINGREA,Basic Materials,Specialty Chemicals
 DEEPAKNTR,Basic Materials,Chemicals
 GRINDWELL,Industrials,Building Products & Equipment
@@ -1117,45 +1102,34 @@ SIRCA,Basic Materials,Specialty Chemicals
 BRIGHTBR,Basic Materials,Specialty Chemicals
 CERA,Industrials,Building Products & Equipment
 ROUTE,Communication Services,Telecom Services
-GAYAPROJ,Industrials,Engineering & Construction
 MERCURYEV,Consumer Cyclical,Auto Manufacturers
+GAYAPROJ,Industrials,Engineering & Construction
 SHILGRAVQ,Industrials,Specialty Industrial Machinery
 IOB,Financial Services,Banks - Regional
-SINGERIND,Unknown,Unknown
-GICRE,Financial Services,Insurance - Reinsurance
-IRCTC,Consumer Cyclical,Travel Services
-STARTECK,Financial Services,Credit Services
-EUREKAFORB,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-VADILENT,Consumer Defensive,Food Distribution
-HEXT,Technology,Information Technology Services
-ANUHPHR,Healthcare,Drug Manufacturers - Specialty & Generic
-JUNIPER,Consumer Cyclical,Lodging
-AKCAPIT,Financial Services,Capital Markets
 DYNPRO,Basic Materials,Specialty Chemicals
-BASML,Consumer Cyclical,Textile Manufacturing
-ORIENTELEC,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 ASTAR,Consumer Cyclical,Luxury Goods
-BDL,Industrials,Aerospace & Defense
+ORIENTELEC,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 CAPLIPOINT,Healthcare,Drug Manufacturers - Specialty & Generic
+BDL,Industrials,Aerospace & Defense
 SANOFICONR,Healthcare,Drug Manufacturers - General
-LANCER,Industrials,Integrated Freight & Logistics
 CLSEL,Consumer Defensive,Packaged Foods
+LANCER,Industrials,Integrated Freight & Logistics
 SHARDUL,Financial Services,Capital Markets
 VOLTAMP,Industrials,Electrical Equipment & Parts
 ANNU,Industrials,Infrastructure Operations
 IRB,Industrials,Infrastructure Operations
 TAJGVK,Consumer Cyclical,Lodging
 GKSL,Healthcare,Medical Care Facilities
+AIAENG,Industrials,Specialty Industrial Machinery
 DATAMATICS,Technology,Information Technology Services
 NDRAUTO,Consumer Cyclical,Auto Parts
-AIAENG,Industrials,Specialty Industrial Machinery
 JAMNAAUTO,Consumer Cyclical,Auto Parts
 MERCANTILE,Real Estate,Real Estate Services
 OIL,Energy,Oil & Gas Integrated
 SUPRIYA,Healthcare,Biotechnology
 ASIANHOTNR,Consumer Cyclical,Lodging
-DISAQ,Unknown,Unknown
 NAVNETEDUL,Communication Services,Publishing
+DISAQ,Unknown,Unknown
 AMNPLST,Basic Materials,Chemicals
 KCP,Basic Materials,Building Materials
 BUILDPRO,Consumer Cyclical,Home Improvement Retail
@@ -1167,9 +1141,9 @@ BVCL,Basic Materials,Building Materials
 IMFA,Basic Materials,Other Industrial Metals & Mining
 CELLO,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 DRCSYSTEMS,Technology,Information Technology Services
-BAJAJNIV,Financial Services,Asset Management
 VIYASH,Healthcare,Drug Manufacturers - Specialty & Generic
 IFGLEXPOR,Basic Materials,Building Materials
+BAJAJNIV,Financial Services,Asset Management
 IPRINGLTD,Consumer Cyclical,Auto Parts
 INDOTECH,Industrials,Electrical Equipment & Parts
 PRIMESECU,Financial Services,Capital Markets
@@ -1182,25 +1156,25 @@ PREMIERENE,Technology,Solar
 RKSWAMY,Communication Services,Advertising Agencies
 BHARTIHEXA,Communication Services,Telecom Services
 BLUEDART,Industrials,Integrated Freight & Logistics
-BLUESTONE,Consumer Cyclical,Luxury Goods
 LOKESHMACH,Industrials,Specialty Industrial Machinery
+BLUESTONE,Consumer Cyclical,Luxury Goods
 PML,Financial Services,Capital Markets
 POLYSPIN,Consumer Cyclical,Packaging & Containers
-ASIANTNE,Consumer Defensive,Food Distribution
 OILCOUNTUB,Energy,Oil & Gas Equipment & Services
+ASIANTNE,Consumer Defensive,Food Distribution
 SAYAJIIND,Consumer Defensive,Farm Products
 FOCUS,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 BATLIBOI,Industrials,Specialty Industrial Machinery
 NATCOPHARM,Healthcare,Drug Manufacturers - Specialty & Generic
 REFEX,Energy,Thermal Coal
 ONIXSOLAR,Technology,Solar
-CIEINDIA,Consumer Cyclical,Auto Parts
 IGL,Utilities,Utilities - Regulated Gas
+CIEINDIA,Consumer Cyclical,Auto Parts
 HAVELLS,Industrials,Electrical Equipment & Parts
 TRANSRAILL,Industrials,Engineering & Construction
 POEL,Basic Materials,Chemicals
-NAM-INDIA,Financial Services,Asset Management
 GOLDIAM,Consumer Cyclical,Luxury Goods
+NAM-INDIA,Financial Services,Asset Management
 LGBBROSLTD,Consumer Cyclical,Auto Parts
 SHRADDHA,Real Estate,Real Estate - Development
 TUTIALKA,Basic Materials,Agricultural Inputs
@@ -1211,39 +1185,40 @@ ROHLTD,Consumer Cyclical,Lodging
 SCHAEFFLER,Consumer Cyclical,Auto Parts
 FIBERWEB,Consumer Cyclical,Textile Manufacturing
 PRICOLLTD,Consumer Cyclical,Auto Parts
+MARATHON,Real Estate,Real Estate - Development
 MANORG,Basic Materials,Specialty Chemicals
-EXCELSOFT,Technology,Software - Application
 AZADIND,Basic Materials,Steel
+EXCELSOFT,Technology,Software - Application
 INDUSTOWER,Communication Services,Telecom Services
-SAIPARENT,Healthcare,Drug Manufacturers - General
 MEDIASSIST,Healthcare,Healthcare Plans
+SAIPARENT,Healthcare,Drug Manufacturers - General
 HORIZONIND,Real Estate,Real Estate - Development
 BAHETI,Basic Materials,Aluminum
 BAYERCROP,Basic Materials,Agricultural Inputs
 PDMJEPAPER,Basic Materials,Paper & Paper Products
 KSL,Basic Materials,Steel
-DHATRE,Basic Materials,Steel
 LOTUSCHO,Consumer Defensive,Confectioners
+DHATRE,Basic Materials,Steel
 DOLLAR,Consumer Cyclical,Apparel Manufacturing
-GINNIFILA,Consumer Cyclical,Textile Manufacturing
 PAGEIND,Consumer Cyclical,Apparel Manufacturing
+GINNIFILA,Consumer Cyclical,Textile Manufacturing
 ONEGLOBAL,Healthcare,Pharmaceutical Retailers
-MRPL,Energy,Oil & Gas Refining & Marketing
 IFBIND,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+MRPL,Energy,Oil & Gas Refining & Marketing
 USK,Industrials,Engineering & Construction
 ARMANFIN,Financial Services,Credit Services
 AVONMORE,Financial Services,Capital Markets
 XTRANET,Technology,Information Technology Services
-NIRAJISPAT,Consumer Cyclical,Apparel Manufacturing
 AGARIND,Basic Materials,Specialty Chemicals
+NIRAJISPAT,Consumer Cyclical,Apparel Manufacturing
 DEVYANI,Consumer Cyclical,Restaurants
 CMSINFO,Industrials,Specialty Business Services
 PILANIINVS,Financial Services,Asset Management
 RATEGAIN,Technology,Software - Application
-GENUSPOWER,Industrials,Electrical Equipment & Parts
 INDIQUBE,Real Estate,Real Estate Services
-RIR,Technology,Semiconductors
+GENUSPOWER,Industrials,Electrical Equipment & Parts
 TRITURBINE,Industrials,Specialty Industrial Machinery
+RIR,Technology,Semiconductors
 MOLDTKPAC,Consumer Cyclical,Packaging & Containers
 SBICARD,Financial Services,Credit Services
 GODFRYPHLP,Consumer Defensive,Tobacco
@@ -1256,9 +1231,9 @@ ORIENTLTD,Consumer Cyclical,Packaging & Containers
 ALFREDHE,Industrials,Specialty Industrial Machinery
 VIMTALABS,Healthcare,Diagnostics & Research
 FAIRCHEMOR,Basic Materials,Specialty Chemicals
-KOHINOOR,Consumer Defensive,Packaged Foods
 ADANIPOWER,Utilities,Utilities - Independent Power Producers
 HPL,Industrials,Electrical Equipment & Parts
+KOHINOOR,Consumer Defensive,Packaged Foods
 ALPINETEX,Consumer Cyclical,Textile Manufacturing
 LINCOLN,Healthcare,Drug Manufacturers - Specialty & Generic
 ABSLAMC,Financial Services,Asset Management
@@ -1276,43 +1251,44 @@ INTLCONV,Industrials,Specialty Industrial Machinery
 EDELWEISS,Financial Services,Financial Conglomerates
 PSB,Financial Services,Banks - Regional
 HITECH,Basic Materials,Steel
-ELLEN,Basic Materials,Chemicals
 KLBRENG-B,Industrials,Specialty Industrial Machinery
+ELLEN,Basic Materials,Chemicals
 AEQUS,Industrials,Aerospace & Defense
 CLEANMAX,Utilities,Utilities - Renewable
 HINDCOMPOS,Consumer Cyclical,Auto Parts
 ATLANTAELE,Industrials,Electrical Equipment & Parts
 SWISSMLTRY,Consumer Cyclical,Apparel Manufacturing
-MOHITE,Consumer Cyclical,Textile Manufacturing
 SALZERELEC,Industrials,Electrical Equipment & Parts
+MOHITE,Consumer Cyclical,Textile Manufacturing
 AEPL,Industrials,Electrical Equipment & Parts
 KANSAINER,Basic Materials,Specialty Chemicals
-EPL,Consumer Cyclical,Packaging & Containers
 KANCOTEA,Consumer Defensive,Farm Products
+EPL,Consumer Cyclical,Packaging & Containers
 INDBANK,Financial Services,Capital Markets
 NCLIND,Basic Materials,Building Materials
 INTELLECT,Technology,Software - Application
 SIEL,Consumer Cyclical,Packaging & Containers
 PSPPROJECT,Industrials,Engineering & Construction
 SHARDACROP,Basic Materials,Agricultural Inputs
-EBIX,Technology,Software - Application
 SBILIFE,Financial Services,Insurance - Life
+EBIX,Technology,Software - Application
 SUMMITSEC,Financial Services,Capital Markets
 SHREECEM,Basic Materials,Building Materials
-AMBIKCO,Consumer Cyclical,Textile Manufacturing
-ATUL,Basic Materials,Specialty Chemicals
 DIVGIITTS,Consumer Cyclical,Auto Parts
+ATUL,Basic Materials,Specialty Chemicals
+AMBIKCO,Consumer Cyclical,Textile Manufacturing
 KHAITANLTD,Industrials,Industrial Distribution
 GNFC,Basic Materials,Chemicals
 DMART,Consumer Defensive,Discount Stores
 NDLVENTURE,Communication Services,Entertainment
 HONDAPOWER,Industrials,Specialty Industrial Machinery
 JKIPL,Industrials,Industrial Distribution
-VINEETLAB,Basic Materials,Chemicals
 FERMENTA,Healthcare,Drug Manufacturers - Specialty & Generic
+VINEETLAB,Basic Materials,Chemicals
 TOYAMSL,Industrials,Conglomerates
 SAICAPI,Financial Services,Capital Markets
 UCOBANK,Financial Services,Banks - Regional
+LTFOODS,Consumer Defensive,Packaged Foods
 CLEAN,Basic Materials,Specialty Chemicals
 TOUCHWOOD,Communication Services,Advertising Agencies
 HYUNDAI,Consumer Cyclical,Auto Manufacturers
@@ -1320,47 +1296,48 @@ AXISCADES,Industrials,Engineering & Construction
 RAILTEL,Communication Services,Telecom Services
 CORALFINAC,Real Estate,Real Estate Services
 ANTELOPUS,Energy,Oil & Gas E&P
-HEXAGON,Consumer Defensive,Packaged Foods
 WHIRLPOOL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+HEXAGON,Consumer Defensive,Packaged Foods
 PPL,Industrials,Building Products & Equipment
 ELGIRUBCO,Consumer Cyclical,Auto Parts
-METROBRAND,Consumer Cyclical,Apparel Retail
 DDEVPLSTIK,Basic Materials,Specialty Chemicals
+METROBRAND,Consumer Cyclical,Apparel Retail
 BOSCH-HCIL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+ABREL,Real Estate,Real Estate Services
 SHIVAAGRO,Basic Materials,Agricultural Inputs
-ADDIND,Consumer Cyclical,Textile Manufacturing
 CONCOR,Industrials,Railroads
+ADDIND,Consumer Cyclical,Textile Manufacturing
 ENKEIWHEL,Consumer Cyclical,Auto Parts
 JKTYRE,Consumer Cyclical,Auto Parts
 CUMMINSIND,Industrials,Specialty Industrial Machinery
 IXIGO,Consumer Cyclical,Travel Services
-ABREL,Real Estate,Real Estate Services
 IFBAGRO,Consumer Defensive,Beverages - Wineries & Distilleries
 VIVOBIOT,Healthcare,Biotechnology
-VISL,Basic Materials,Steel
 BLUECLOUDS,Technology,Information Technology Services
+VISL,Basic Materials,Steel
 UFO,Communication Services,Entertainment
 SAYAJIHOTL,Consumer Cyclical,Lodging
 GANESHBE,Basic Materials,Specialty Chemicals
-JINDRILL,Energy,Oil & Gas Equipment & Services
 KKCL,Consumer Cyclical,Apparel Manufacturing
+SHBAJRG,Basic Materials,Steel
+JINDRILL,Energy,Oil & Gas Equipment & Services
 TARMAT,Industrials,Engineering & Construction
-ALKEM,Healthcare,Drug Manufacturers - Specialty & Generic
-PATINTLOG,Industrials,Integrated Freight & Logistics
 MMTC,Industrials,Conglomerates
-VOLTAS,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+PATINTLOG,Industrials,Integrated Freight & Logistics
+ALKEM,Healthcare,Drug Manufacturers - Specialty & Generic
 APOORVA,Financial Services,Capital Markets
 UNIVASTU,Industrials,Engineering & Construction
-AMJLAND,Real Estate,Real Estate - Development
-VAIBHAVGBL,Consumer Cyclical,Luxury Goods
+VOLTAS,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 VISHAL,Consumer Cyclical,Textile Manufacturing
-PINELABS,Technology,Software - Infrastructure
-ICEMAKE,Industrials,Specialty Industrial Machinery
+VAIBHAVGBL,Consumer Cyclical,Luxury Goods
 VMM,Consumer Cyclical,Department Stores
+AMJLAND,Real Estate,Real Estate - Development
+PINELABS,Technology,Software - Infrastructure
 AFIL,Financial Services,Credit Services
+ICEMAKE,Industrials,Specialty Industrial Machinery
 SANDESH,Communication Services,Publishing
-OMAXE,Real Estate,Real Estate - Development
 VARDHACRLC,Consumer Cyclical,Textile Manufacturing
+OMAXE,Real Estate,Real Estate - Development
 RAMAPHO,Basic Materials,Agricultural Inputs
 MOMSBELIEF,Healthcare,Medical Care Facilities
 NILAINFRA,Real Estate,Real Estate - Development
@@ -1373,45 +1350,36 @@ DBCORP,Communication Services,Publishing
 PLASTIBLEN,Basic Materials,Specialty Chemicals
 SAIL,Basic Materials,Steel
 SHERVANI,Real Estate,Real Estate - Development
-MINDTECK,Technology,Information Technology Services
-SURANASOL,Technology,Solar
-MONARCH,Financial Services,Capital Markets
-EVEREADY,Industrials,Electrical Equipment & Parts
-CREDITACC,Financial Services,Credit Services
-MAJESAUT,Real Estate,Real Estate Services
-CREST,Financial Services,Financial Conglomerates
-SUNDARMFIN,Financial Services,Credit Services
-PIONRINV,Financial Services,Capital Markets
+GOKULAGRO,Unknown,Unknown
 TIINDIA,Industrials,Conglomerates
-GOKULAGRO,Consumer Defensive,Packaged Foods
 GRSE,Industrials,Aerospace & Defense
 JSLL,Healthcare,Medical Care Facilities
-SURYAROSNI,Basic Materials,Steel
 SHK,Basic Materials,Specialty Chemicals
+SURYAROSNI,Basic Materials,Steel
 INNOVISION,Industrials,Staffing & Employment Services
 JKPAPER,Basic Materials,Paper & Paper Products
 ESABINDIA,Industrials,Tools & Accessories
-HBPOR,Financial Services,Capital Markets
 SUPRAJIT,Consumer Cyclical,Auto Parts
+HBPOR,Financial Services,Capital Markets
 JTEKTINDIA,Consumer Cyclical,Auto Parts
-TPHQ,Industrials,Engineering & Construction
 NOIDATOLL,Industrials,Infrastructure Operations
 AAVAS,Financial Services,Mortgage Finance
+TPHQ,Industrials,Engineering & Construction
 GODREJAGRO,Consumer Defensive,Packaged Foods
 COUNCODOS,Real Estate,Real Estate - Development
-MEDICAPQ,Real Estate,Real Estate - Diversified
 BERGEPAINT,Basic Materials,Specialty Chemicals
+MEDICAPQ,Real Estate,Real Estate - Diversified
 WELSPLSOL,Basic Materials,Steel
 RUDRA,Basic Materials,Steel
 BANARBEADS,Consumer Cyclical,Footwear & Accessories
-MUNJALSHOW,Consumer Cyclical,Auto Parts
 ATL,Industrials,Integrated Freight & Logistics
-IWP,Basic Materials,Lumber & Wood Production
+MUNJALSHOW,Consumer Cyclical,Auto Parts
 BNAGROCHEM,Consumer Defensive,Packaged Foods
 JSWCEMENT,Basic Materials,Building Materials
-CHEVIOT,Consumer Cyclical,Textile Manufacturing
-NOCIL,Basic Materials,Specialty Chemicals
+IWP,Basic Materials,Lumber & Wood Production
 VIKASLIFE,Consumer Defensive,Farm Products
+NOCIL,Basic Materials,Specialty Chemicals
+CHEVIOT,Consumer Cyclical,Textile Manufacturing
 RAMKY,Industrials,Engineering & Construction
 KRSNAA,Healthcare,Diagnostics & Research
 HINDADH,Basic Materials,Specialty Chemicals
@@ -1429,30 +1397,30 @@ BTML,Communication Services,Entertainment
 3MINDIA,Industrials,Conglomerates
 MUTHOOTFIN,Financial Services,Credit Services
 ASSAMENT,Financial Services,Capital Markets
-ACCURACY,Industrials,Integrated Freight & Logistics
 AIRAN,Technology,Information Technology Services
+ACCURACY,Industrials,Integrated Freight & Logistics
 AGROPHOS,Basic Materials,Agricultural Inputs
 KAUSHALYA,Industrials,Engineering & Construction
-SETCO,Consumer Cyclical,Auto Parts
 ADVAIT,Industrials,Specialty Industrial Machinery
+SETCO,Consumer Cyclical,Auto Parts
 KDGREEN,Consumer Cyclical,Footwear & Accessories
 NCC,Industrials,Engineering & Construction
 WAAREEENER,Technology,Solar
 MROTEK,Technology,Communication Equipment
 UJJIVANSFB,Financial Services,Banks - Regional
-SESHAPAPER,Basic Materials,Paper & Paper Products
 BCG,Communication Services,Advertising Agencies
+SESHAPAPER,Basic Materials,Paper & Paper Products
 SHRIRAMFIN,Financial Services,Credit Services
 JTLIND,Basic Materials,Steel
-ALLTIME,Consumer Defensive,Household & Personal Products
 STYRENIX,Basic Materials,Chemicals
+ALLTIME,Consumer Defensive,Household & Personal Products
 BONLON,Basic Materials,Other Industrial Metals & Mining
 WAKEFIT,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 KEI,Industrials,Electrical Equipment & Parts
 LOYALTEX,Consumer Cyclical,Textile Manufacturing
 TATAINVEST,Financial Services,Asset Management
-JSWDULUX,Basic Materials,Specialty Chemicals
 JAICORPLTD,Basic Materials,Specialty Chemicals
+JSWDULUX,Basic Materials,Specialty Chemicals
 OLECTRA,Industrials,Farm & Heavy Construction Machinery
 VENTIVE,Consumer Cyclical,Lodging
 ELDEHSG,Real Estate,Real Estate Services
@@ -1465,78 +1433,81 @@ KOTARISUG,Consumer Defensive,Confectioners
 APTUS,Financial Services,Mortgage Finance
 INNOVANA,Technology,Software - Application
 SHIPROCKET,Technology,Software - Application
-MOL,Basic Materials,Agricultural Inputs
 AXITA,Consumer Cyclical,Textile Manufacturing
 UNIINFO,Communication Services,Telecom Services
+MOL,Basic Materials,Agricultural Inputs
 EKC,Industrials,Specialty Industrial Machinery
 JSL,Basic Materials,Steel
 PRAKASH,Basic Materials,Steel
 IGARASHI,Consumer Cyclical,Auto Parts
-MAHSEAMLES,Basic Materials,Steel
 NBIFIN,Financial Services,Capital Markets
+MAHSEAMLES,Basic Materials,Steel
 TITAGARH,Industrials,Railroads
 NAHARCAP,Financial Services,Capital Markets
-ABLBL,Consumer Cyclical,Apparel Retail
 LXCHEM,Basic Materials,Specialty Chemicals
+KAMANWALA,Real Estate,Real Estate - Development
+ABLBL,Consumer Cyclical,Apparel Retail
 SFL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 MASKINVEST,Financial Services,Capital Markets
 TRANSCOR,Financial Services,Capital Markets
 EKI,Industrials,Consulting Services
 LPDC,Real Estate,Real Estate Services
-XPROINDIA,Basic Materials,Specialty Chemicals
 M&MFIN,Financial Services,Credit Services
+XPROINDIA,Basic Materials,Specialty Chemicals
 TREJHARA,Technology,Software - Application
 NIMBSPROJ,Real Estate,Real Estate - Development
 GOCLCORP,Basic Materials,Specialty Chemicals
 SHIVACEM,Basic Materials,Building Materials
 IZMO,Technology,Software - Application
-TARACHAND,Industrials,Farm & Heavy Construction Machinery
 MALLCOM,Industrials,Security & Protection Services
 SNOWMAN,Industrials,Integrated Freight & Logistics
+TARACHAND,Industrials,Farm & Heavy Construction Machinery
 AARTECH,Industrials,Electrical Equipment & Parts
-MASFIN,Financial Services,Credit Services
 VSTIND,Consumer Defensive,Tobacco
+MASFIN,Financial Services,Credit Services
 JKLAKSHMI,Basic Materials,Building Materials
 NTPC,Utilities,Utilities - Regulated Electric
+INA,Technology,Solar
 PROSTARM,Industrials,Electrical Equipment & Parts
 REMSONSIND,Consumer Cyclical,Auto Parts
-GOKUL,Consumer Defensive,Packaged Foods
 GEEKAYWIRE,Industrials,Electrical Equipment & Parts
+GOKUL,Consumer Defensive,Packaged Foods
 HINDALCO,Basic Materials,Aluminum
 NARMADA,Basic Materials,Agricultural Inputs
-3PLAND,Real Estate,Real Estate Services
 APEX,Consumer Defensive,Farm Products
+3PLAND,Real Estate,Real Estate Services
 MODINATUR,Consumer Defensive,Packaged Foods
 DJML,Industrials,Specialty Business Services
 GODREJIND,Industrials,Conglomerates
 IRMENERGY,Utilities,Utilities - Regulated Gas
 PAR,Healthcare,Drug Manufacturers - Specialty & Generic
-GAEL,Consumer Defensive,Packaged Foods
 BYKE,Consumer Cyclical,Lodging
+GAEL,Consumer Defensive,Packaged Foods
 RUBFILA,Basic Materials,Specialty Chemicals
 SPMLINFRA,Industrials,Engineering & Construction
 KEYFINSERV,Financial Services,Capital Markets
-SCHNEIDER,Industrials,Electrical Equipment & Parts
 SHANTI,Consumer Defensive,Farm Products
+SCHNEIDER,Industrials,Electrical Equipment & Parts
 INOXGREEN,Utilities,Utilities - Renewable
 CANHLIFE,Financial Services,Insurance - Life
 LKPSEC,Financial Services,Capital Markets
 ASTRAL,Industrials,Building Products & Equipment
 MANINFRA,Industrials,Engineering & Construction
 NAHARPOLY,Consumer Cyclical,Packaging & Containers
+ARCL,Basic Materials,Specialty Chemicals
 SHILCTECH,Industrials,Electrical Equipment & Parts
 LINDEINDIA,Basic Materials,Specialty Chemicals
-ARCL,Basic Materials,Specialty Chemicals
 SIGNPOST,Communication Services,Advertising Agencies
 AARNAV,Unknown,Unknown
+MODTHREAD,Consumer Cyclical,Textile Manufacturing
 SULA,Consumer Defensive,Beverages - Wineries & Distilleries
 HAPPSTMNDS,Technology,Information Technology Services
 LTF,Financial Services,Credit Services
 LUMAXIND,Consumer Cyclical,Auto Parts
-FABTECH,Healthcare,Health Information Services
 GIPCL,Utilities,Utilities - Regulated Electric
-VOEPL,Technology,Consumer Electronics
+FABTECH,Healthcare,Health Information Services
 TCIEXP,Industrials,Integrated Freight & Logistics
+VOEPL,Technology,Consumer Electronics
 TATASTEEL,Basic Materials,Steel
 BUTTERFLY,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 UNIDT,Energy,Oil & Gas Equipment & Services
@@ -1548,71 +1519,61 @@ AASTHA,Consumer Cyclical,Textile Manufacturing
 CARYSIL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 RAJRATAN,Basic Materials,Steel
 EIEL,Industrials,Engineering & Construction
-QMSMEDI,Healthcare,Medical Instruments & Supplies
-MAHEPC,Industrials,Farm & Heavy Construction Machinery
 GMDCLTD,Energy,Thermal Coal
+QMSMEDI,Healthcare,Medical Instruments & Supplies
+STOVEKRAFT,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+MAHEPC,Industrials,Farm & Heavy Construction Machinery
 HGINFRA,Industrials,Engineering & Construction
 CENTENKA,Consumer Cyclical,Textile Manufacturing
 RUPA,Consumer Cyclical,Apparel Manufacturing
 INDIASHLTR,Financial Services,Mortgage Finance
 ARVINDFASN,Consumer Cyclical,Apparel Retail
 WEL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-MOTOGENFIN,Real Estate,Real Estate Services
 DECNGOLD,Basic Materials,Gold
+MOTOGENFIN,Real Estate,Real Estate Services
 LASERPOWER,Industrials,Electrical Equipment & Parts
-IIFLCAPS,Financial Services,Capital Markets
 AHLUCONT,Industrials,Engineering & Construction
+IIFLCAPS,Financial Services,Capital Markets
 INSECTICID,Basic Materials,Agricultural Inputs
 SAMBANDAM,Consumer Cyclical,Textile Manufacturing
 HUDCO,Financial Services,Credit Services
-SYMPHONY,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 AURIONPRO,Technology,Software - Application
+SYMPHONY,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 RADIOCITY,Communication Services,Broadcasting
 KNRCON,Industrials,Engineering & Construction
-AUBANK,Financial Services,Banks - Regional
 PARNAXLAB,Healthcare,Drug Manufacturers - Specialty & Generic
+AUBANK,Financial Services,Banks - Regional
 DHARMAJ,Basic Materials,Agricultural Inputs
 BLAL,Financial Services,Shell Companies
 KANCHI,Basic Materials,Specialty Chemicals
-LAHOTIOV,Consumer Cyclical,Textile Manufacturing
 WAAREERTL,Industrials,Engineering & Construction
+LAHOTIOV,Consumer Cyclical,Textile Manufacturing
 KIRLOSBROS,Industrials,Specialty Industrial Machinery
 IIFL,Financial Services,Credit Services
 CANFINHOME,Financial Services,Mortgage Finance
-PATANJALI,Consumer Defensive,Packaged Foods
 GREENLAM,Basic Materials,Lumber & Wood Production
+PATANJALI,Consumer Defensive,Packaged Foods
 TOLINS,Consumer Cyclical,Auto Parts
 TARIL,Industrials,Electrical Equipment & Parts
 CINEVISTA,Communication Services,Entertainment
 NIVABUPA,Financial Services,Insurance - Life
-SILGO,Consumer Cyclical,Luxury Goods
 ATULAUTO,Consumer Cyclical,Auto Manufacturers
+SILGO,Consumer Cyclical,Luxury Goods
 GPTINFRA,Industrials,Engineering & Construction
-BAJAJST,Industrials,Specialty Industrial Machinery
-PRECAM,Consumer Cyclical,Auto Parts
-SUMEDHA,Financial Services,Capital Markets
-TECHNOE,Industrials,Engineering & Construction
-SMLMAH,Consumer Cyclical,Auto Manufacturers
-NEWGEN,Technology,Software - Infrastructure
-AVANTIFEED,Consumer Defensive,Packaged Foods
-BASF,Basic Materials,Specialty Chemicals
-EASTWEST,Industrials,Integrated Freight & Logistics
-ANANTRAJ,Real Estate,Real Estate - Development
-HDBFS,Financial Services,Credit Services
-LALITHAA,Consumer Cyclical,Luxury Goods
+HDBFS,Unknown,Unknown
 PFC,Financial Services,Credit Services
 INDOKEM,Basic Materials,Specialty Chemicals
 ADANIENSOL,Utilities,Utilities - Independent Power Producers
-GRPLTD,Consumer Cyclical,Auto Parts
 GLOBECIVIL,Industrials,Engineering & Construction
+GRPLTD,Consumer Cyclical,Auto Parts
 AXTEL,Industrials,Specialty Industrial Machinery
 PRAKASHSTL,Basic Materials,Steel
-RRECL,Real Estate,Real Estate Services
 RADIANTCMS,Industrials,Specialty Business Services
+RRECL,Real Estate,Real Estate Services
 SBGLP,Real Estate,Real Estate - Development
 PAKKA,Basic Materials,Paper & Paper Products
-CROWN,Industrials,Rental & Leasing Services
 VASCONEQ,Industrials,Engineering & Construction
+CROWN,Industrials,Rental & Leasing Services
 AARVI,Industrials,Staffing & Employment Services
 PURVA,Real Estate,Real Estate - Development
 KRN,Technology,Electronic Components
@@ -1627,9 +1588,10 @@ TMCV,Consumer Cyclical,Auto Manufacturers
 URAVIDEF,Consumer Cyclical,Auto Parts
 PNCINFRA,Industrials,Engineering & Construction
 VSTTILLERS,Industrials,Farm & Heavy Construction Machinery
-PATELENG,Industrials,Engineering & Construction
-BHARATFORG,Industrials,Metal Fabrication
 VSTL,Basic Materials,Steel
+BHARATFORG,Industrials,Metal Fabrication
+SAPPHIRE,Consumer Cyclical,Restaurants
+PATELENG,Industrials,Engineering & Construction
 YOGI,Industrials,Industrial Distribution
 EMPOWER,Technology,Electronics & Computer Distribution
 TORNTPOWER,Utilities,Utilities - Independent Power Producers
@@ -1674,13 +1636,13 @@ BANSWRAS,Consumer Cyclical,Textile Manufacturing
 SVGLOBAL,Real Estate,Real Estate Services
 ICICILIFE,Financial Services,Insurance - Life
 KSE,Consumer Defensive,Packaged Foods
-GVPIL,Industrials,Engineering & Construction
 CROMPTON,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-PANACEABIO,Healthcare,Biotechnology
-APTECHT,Consumer Defensive,Education & Training Services
+GVPIL,Industrials,Engineering & Construction
 AYE,Financial Services,Credit Services
-LYKALABS,Healthcare,Biotechnology
+APTECHT,Consumer Defensive,Education & Training Services
+PANACEABIO,Healthcare,Biotechnology
 SPELS,Technology,Semiconductors
+LYKALABS,Healthcare,Biotechnology
 MCCHRLS-B,Industrials,Conglomerates
 PRITIKAUTO,Industrials,Specialty Industrial Machinery
 JAIBALAJI,Basic Materials,Steel
@@ -1691,18 +1653,18 @@ FINKURVE,Financial Services,Credit Services
 GODIGIT,Financial Services,Insurance - Property & Casualty
 TREEHOUSE,Consumer Defensive,Education & Training Services
 RMDRIP,Industrials,Farm & Heavy Construction Machinery
-ARCHIDPLY,Basic Materials,Lumber & Wood Production
 SOBHA,Real Estate,Real Estate - Development
+ARCHIDPLY,Basic Materials,Lumber & Wood Production
+KOTIC,Basic Materials,Agricultural Inputs
 GRINFRA,Industrials,Engineering & Construction
 SURYODAY,Financial Services,Banks - Regional
-KOTIC,Basic Materials,Agricultural Inputs
 LIKHITHA,Energy,Oil & Gas Equipment & Services
 BIKAJI,Consumer Defensive,Packaged Foods
 JSFB,Financial Services,Banks - Regional
 HECPROJECT,Industrials,Engineering & Construction
 NUCLEUS,Technology,Software - Application
-ANSALBU,Real Estate,Real Estate - Development
 JWL,Industrials,Railroads
+ANSALBU,Real Estate,Real Estate - Development
 SOUTHWEST,Energy,Oil & Gas Equipment & Services
 MADRASFERT,Basic Materials,Agricultural Inputs
 DIGIDRIVE,Consumer Cyclical,Internet Retail
@@ -1711,19 +1673,19 @@ BPCL,Energy,Oil & Gas Refining & Marketing
 MUTHOOTMF,Financial Services,Credit Services
 EBGNG,Technology,Computer Hardware
 EXXARO,Industrials,Building Products & Equipment
-GUJALKALI,Basic Materials,Chemicals
 ZEEL,Communication Services,Broadcasting
 HEXATRADEX,Financial Services,Credit Services
+GUJALKALI,Basic Materials,Chemicals
 PIGL,Industrials,Engineering & Construction
-BETA,Healthcare,Drug Manufacturers - Specialty & Generic
 ASHOKA,Industrials,Engineering & Construction
+BETA,Healthcare,Drug Manufacturers - Specialty & Generic
 AADHARHFC,Financial Services,Mortgage Finance
 PCBL,Basic Materials,Specialty Chemicals
 VIDYAWIRES,Industrials,Electrical Equipment & Parts
 SAMBHAAV,Communication Services,Publishing
+SEIL,Consumer Defensive,Education & Training Services
 PREMEXPLN,Basic Materials,Specialty Chemicals
 BOMDYEING,Consumer Cyclical,Textile Manufacturing
-SEIL,Consumer Defensive,Education & Training Services
 ASHOKLEY,Industrials,Farm & Heavy Construction Machinery
 JYOTISTRUC,Industrials,Specialty Industrial Machinery
 RUSTOMJEE,Real Estate,Real Estate - Development
@@ -1732,12 +1694,12 @@ FLAIR,Industrials,Business Equipment & Supplies
 YATRA,Consumer Cyclical,Travel Services
 CESC,Utilities,Utilities - Regulated Electric
 GOCOLORS,Consumer Cyclical,Apparel Retail
-VIRTUALG,Consumer Defensive,Education & Training Services
 PLATIND,Basic Materials,Specialty Chemicals
+VIRTUALG,Consumer Defensive,Education & Training Services
 VISACHROME,Basic Materials,Steel
 WAAREEINDO,Technology,Solar
-PARKHOTELS,Consumer Cyclical,Lodging
 20MICRONS,Basic Materials,Other Industrial Metals & Mining
+PARKHOTELS,Consumer Cyclical,Lodging
 RHIM,Industrials,Metal Fabrication
 MSPL,Basic Materials,Steel
 AVG,Industrials,Integrated Freight & Logistics
@@ -1747,26 +1709,26 @@ ATALREAL,Industrials,Engineering & Construction
 WEALTH,Financial Services,Capital Markets
 DBEIL,Industrials,Engineering & Construction
 PFS,Financial Services,Credit Services
-SANSTAR,Basic Materials,Chemicals
 HEIDELBERG,Basic Materials,Building Materials
+SANSTAR,Basic Materials,Chemicals
 BHARATWIRE,Basic Materials,Steel
 VBL,Consumer Defensive,Beverages - Non-Alcoholic
 ORICONENT,Consumer Cyclical,Packaging & Containers
 SKFINDIA,Industrials,Tools & Accessories
 DIGISPICE,Financial Services,Financial Conglomerates
 ADVIKCA,Financial Services,Credit Services
-AVANCE,Technology,Information Technology Services
-ROSSELLIND,Consumer Defensive,Farm Products
 DCXINDIA,Industrials,Aerospace & Defense
+ROSSELLIND,Consumer Defensive,Farm Products
+AVANCE,Technology,Information Technology Services
 DREAMFOLKS,Industrials,Airports & Air Services
 RISHABH,Technology,Scientific & Technical Instruments
-SEMAC,Industrials,Engineering & Construction
 BAGFILMS,Communication Services,Broadcasting
+SEMAC,Industrials,Engineering & Construction
 HATHWAY,Communication Services,Entertainment
 GKENERGY,Utilities,Utilities - Renewable
 JETFREIGHT,Industrials,Integrated Freight & Logistics
-RAYMONDLSL,Consumer Cyclical,Apparel Manufacturing
 SWSOLAR,Technology,Solar
+RAYMONDLSL,Consumer Cyclical,Apparel Manufacturing
 WATERBASE,Consumer Defensive,Packaged Foods
 RAJSREESUG,Consumer Defensive,Confectioners
 ASAL,Consumer Cyclical,Auto Parts
@@ -1774,13 +1736,14 @@ DBREALTY,Real Estate,Real Estate - Development
 MANAKALUCO,Basic Materials,Aluminum
 TECHNVISN,Technology,Software - Application
 SUMICHEM,Basic Materials,Agricultural Inputs
-KIRLOSIND,Industrials,Metal Fabrication
 RVTH,Industrials,Farm & Heavy Construction Machinery
+KIRLOSIND,Industrials,Metal Fabrication
 JSWENERGY,Utilities,Utilities - Independent Power Producers
+JNPR,Utilities,Utilities - Renewable
 ANDHRAPAP,Basic Materials,Paper & Paper Products
 MARKOLINES,Industrials,Infrastructure Operations
-SHRADHA,Real Estate,Real Estate - Development
 TRF,Industrials,Specialty Industrial Machinery
+SHRADHA,Real Estate,Real Estate - Development
 PRAJIND,Industrials,Engineering & Construction
 HLVLTD,Consumer Cyclical,Lodging
 SWIGGY,Consumer Cyclical,Internet Retail
@@ -1790,17 +1753,17 @@ AWL,Consumer Defensive,Packaged Foods
 UEL,Technology,Solar
 HPIL,Basic Materials,Specialty Chemicals
 DECCANCE,Basic Materials,Building Materials
-ZODIAC,Unknown,Unknown
 RELAXO,Consumer Cyclical,Footwear & Accessories
-SHIVALIK,Basic Materials,Agricultural Inputs
+ZODIAC,Unknown,Unknown
 WEIZMANIND,Consumer Cyclical,Textile Manufacturing
+SHIVALIK,Basic Materials,Agricultural Inputs
 UNITEDTEA,Consumer Defensive,Farm Products
 THEMISMED,Healthcare,Drug Manufacturers - Specialty & Generic
 KOKUYOCMLN,Industrials,Business Equipment & Supplies
-SJVN,Utilities,Utilities - Renewable
 INDOFARM,Industrials,Farm & Heavy Construction Machinery
-ACCELYA,Technology,Information Technology Services
+SJVN,Utilities,Utilities - Renewable
 HISARMETAL,Basic Materials,Steel
+ACCELYA,Technology,Information Technology Services
 NATHBIOGEN,Basic Materials,Agricultural Inputs
 MITTAL,Consumer Cyclical,Textile Manufacturing
 BHARATCOAL,Basic Materials,Coking Coal
@@ -1812,137 +1775,131 @@ SCILAL,Real Estate,Real Estate Services
 JOCIL,Basic Materials,Specialty Chemicals
 VENKEYS,Consumer Defensive,Packaged Foods
 RELTD,Technology,Solar
-DAMODARIND,Consumer Cyclical,Textile Manufacturing
 BAIDFIN,Financial Services,Credit Services
 DENTA,Industrials,Engineering & Construction
+DAMODARIND,Consumer Cyclical,Textile Manufacturing
 TEAMLEASE,Industrials,Staffing & Employment Services
-DAICHI,Basic Materials,Specialty Chemicals
 RVHL,Real Estate,Real Estate - Development
-BEDMUTHA,Basic Materials,Steel
+DAICHI,Basic Materials,Specialty Chemicals
 ARSSBL,Financial Services,Financial Conglomerates
+BEDMUTHA,Basic Materials,Steel
 MCL,Basic Materials,Copper
+SURAJEST,Real Estate,Real Estate - Development
 ESSARSHPNG,Industrials,Marine Shipping
 PICCADIL,Consumer Defensive,Beverages - Wineries & Distilleries
-SURAJEST,Real Estate,Real Estate - Development
 IRCON,Industrials,Engineering & Construction
-PTC,Utilities,Utilities - Independent Power Producers
-KPIGREEN,Utilities,Utilities - Renewable
 PRSMJOHNSN,Basic Materials,Building Materials
+KPIGREEN,Utilities,Utilities - Renewable
+PTC,Utilities,Utilities - Independent Power Producers
 RHETAN,Basic Materials,Steel
-GMRAIRPORT,Industrials,Airports & Air Services
-JAIPURKURT,Consumer Cyclical,Apparel Manufacturing
-SURYALAXMI,Consumer Cyclical,Textile Manufacturing
-AMBER,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-ALLCARGO,Industrials,Integrated Freight & Logistics
-MIRZAINT,Consumer Cyclical,Footwear & Accessories
-GRMOVER,Consumer Defensive,Packaged Foods
-SOMATEX,Industrials,Engineering & Construction
-PITTIENG,Industrials,Metal Fabrication
-SPCENET,Financial Services,Capital Markets
 MFML,Consumer Cyclical,Textile Manufacturing
 SENCO,Consumer Cyclical,Luxury Goods
 SPECTSTM,Industrials,Staffing & Employment Services
 ANTGRAPHIC,Consumer Cyclical,Packaging & Containers
-TURTLEMINT,Financial Services,Insurance Brokers
 RSSOFTWARE,Technology,Information Technology Services
+TURTLEMINT,Financial Services,Insurance Brokers
 BLKASHYAP,Industrials,Engineering & Construction
 RACE,Industrials,Waste Management
-GLOTTIS,Industrials,Integrated Freight & Logistics
 GILLANDERS,Consumer Defensive,Farm Products
+GLOTTIS,Industrials,Integrated Freight & Logistics
 DEN,Communication Services,Entertainment
 DSFCL,Basic Materials,Specialty Chemicals
 DEEPA,Consumer Cyclical,Luxury Goods
+INDIANHUME,Industrials,Engineering & Construction
+MSL,Basic Materials,Agricultural Inputs
 UMESLTD,Consumer Defensive,Education & Training Services
 ANNAPURNA,Consumer Defensive,Packaged Foods
 KPEL,Industrials,Engineering & Construction
-LCCINFOTEC,Consumer Defensive,Education & Training Services
 FUSION,Financial Services,Credit Services
+LCCINFOTEC,Consumer Defensive,Education & Training Services
 GREENPANEL,Basic Materials,Lumber & Wood Production
 ELIN,Industrials,Electrical Equipment & Parts
 MBLINFRA,Industrials,Engineering & Construction
 GTL,Communication Services,Telecom Services
 HARRMALAYA,Consumer Defensive,Farm Products
 IPL,Basic Materials,Agricultural Inputs
-SADBHAV,Industrials,Engineering & Construction
 CSBBANK,Financial Services,Banks - Regional
-ASPINWALL,Consumer Defensive,Farm Products
+SADBHAV,Industrials,Engineering & Construction
 LLOYDSENT,Basic Materials,Steel
+ASPINWALL,Consumer Defensive,Farm Products
 BIRLACORPN,Basic Materials,Building Materials
 MURUDCERA,Industrials,Building Products & Equipment
 BLBLIMITED,Financial Services,Capital Markets
 REPCOHOME,Financial Services,Mortgage Finance
-SERVOTECH,Industrials,Electrical Equipment & Parts
 LATTEYS,Industrials,Specialty Industrial Machinery
-KRITI,Industrials,Building Products & Equipment
+SERVOTECH,Industrials,Electrical Equipment & Parts
 PYRAMID,Consumer Cyclical,Packaging & Containers
+KRITI,Industrials,Building Products & Equipment
 MEDICO,Healthcare,Drug Manufacturers - Specialty & Generic
 NIITLTD,Consumer Defensive,Education & Training Services
-EMSLIMITED,Industrials,Engineering & Construction
 NITCO,Industrials,Building Products & Equipment
+EMSLIMITED,Industrials,Engineering & Construction
 PIIND,Basic Materials,Agricultural Inputs
 RAMCOCEM,Basic Materials,Building Materials
-EVERESTIND,Industrials,Building Products & Equipment
 VESUVIUS,Industrials,Specialty Industrial Machinery
+EVERESTIND,Industrials,Building Products & Equipment
 GANECOS,Consumer Cyclical,Textile Manufacturing
-NSIL,Unknown,Unknown
+NSIL,Financial Services,Asset Management
 SANDHAR,Consumer Cyclical,Auto Parts
+SHAKTIPUMP,Industrials,Specialty Industrial Machinery
 LOTUSEYE,Healthcare,Medical Care Facilities
 JINDALSAW,Basic Materials,Steel
-SHAKTIPUMP,Industrials,Specialty Industrial Machinery
 EXCELINDUS,Basic Materials,Specialty Chemicals
 OMINFRAL,Industrials,Engineering & Construction
-STCINDIA,Industrials,Conglomerates
 KEC,Industrials,Engineering & Construction
+STCINDIA,Industrials,Conglomerates
 KSB,Industrials,Specialty Industrial Machinery
 IGCL,Basic Materials,Agricultural Inputs
 ZYDUSWELL,Consumer Defensive,Packaged Foods
 MADHUCON,Industrials,Engineering & Construction
 PNC,Communication Services,Entertainment
 MAZDOCK,Industrials,Aerospace & Defense
-UNIVCABLES,Industrials,Electrical Equipment & Parts
 ALPA,Healthcare,Drug Manufacturers - Specialty & Generic
+UNIVCABLES,Industrials,Electrical Equipment & Parts
 FIVESTAR,Financial Services,Credit Services
 BAJAJELEC,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-RTNPOWER,Utilities,Utilities - Independent Power Producers
 MADHAV,Industrials,Building Products & Equipment
+RTNPOWER,Utilities,Utilities - Independent Power Producers
 IDBI,Financial Services,Banks - Regional
+AGL,Industrials,Integrated Freight & Logistics
 SAGCEM,Basic Materials,Building Materials
 LINC,Industrials,Business Equipment & Supplies
-RCF,Basic Materials,Agricultural Inputs
 3IINFOLTD,Technology,Information Technology Services
+RCF,Basic Materials,Agricultural Inputs
+GANESHHOU,Real Estate,Real Estate - Development
 BANDHANBNK,Financial Services,Banks - Regional
 PIONEEREMB,Consumer Cyclical,Textile Manufacturing
-GANESHHOU,Real Estate,Real Estate - Development
 IDEA,Communication Services,Telecom Services
 CRISIL,Financial Services,Financial Data & Stock Exchanges
-SUNDARAM,Basic Materials,Paper & Paper Products
 NKIND,Consumer Defensive,Household & Personal Products
+SUNDARAM,Basic Materials,Paper & Paper Products
+BIRLAMONEY,Financial Services,Capital Markets
 SGL,Consumer Cyclical,Textile Manufacturing
 PIRAMALFIN,Financial Services,Credit Services
-BIRLAMONEY,Financial Services,Capital Markets
-THEINVEST,Financial Services,Capital Markets
 KIRLOSENG,Industrials,Specialty Industrial Machinery
-AMBUJACEM,Basic Materials,Building Materials
+THEINVEST,Financial Services,Capital Markets
 CENTEXT,Basic Materials,Aluminum
 DALBHARAT,Basic Materials,Building Materials
-HCL-INSYS,Technology,Electronics & Computer Distribution
+AMBUJACEM,Basic Materials,Building Materials
 FOODSIN,Consumer Defensive,Packaged Foods
-ONMOBILE,Communication Services,Telecom Services
+HCL-INSYS,Technology,Electronics & Computer Distribution
 COMPUSOFT,Consumer Defensive,Education & Training Services
-HIRECT,Industrials,Electrical Equipment & Parts
+ONMOBILE,Communication Services,Telecom Services
 GLOBALE,Consumer Cyclical,Textile Manufacturing
+HIRECT,Industrials,Electrical Equipment & Parts
 FCSSOFT,Technology,Information Technology Services
 INDIACEM,Basic Materials,Building Materials
-TNPL,Basic Materials,Paper & Paper Products
 RAIN,Basic Materials,Specialty Chemicals
+TNPL,Basic Materials,Paper & Paper Products
 ADVENTHTL,Consumer Cyclical,Lodging
 NECLIFE,Healthcare,Drug Manufacturers - Specialty & Generic
-ALANKIT,Technology,Information Technology Services
-SHANKARA,Consumer Cyclical,Home Improvement Retail
 KRITIKA,Basic Materials,Steel
+ALANKIT,Technology,Information Technology Services
 MANGALAM,Healthcare,Drug Manufacturers - Specialty & Generic
-MONTECARLO,Consumer Cyclical,Apparel Manufacturing
+SHANKARA,Consumer Cyclical,Home Improvement Retail
 GTLINFRA,Technology,Communication Equipment
+MONTECARLO,Consumer Cyclical,Apparel Manufacturing
+KPITTECH,Technology,Software - Application
 THERMAX,Industrials,Conglomerates
 PALASHSECU,Financial Services,Asset Management
 JMFINANCIL,Financial Services,Capital Markets
@@ -1950,18 +1907,19 @@ SHAH,Basic Materials,Steel
 ZODIACLOTH,Consumer Cyclical,Apparel Manufacturing
 CCAVENUE,Technology,Software - Infrastructure
 TGBHOTELS,Consumer Cyclical,Lodging
+HINDWAREAP,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 JAINREC,Basic Materials,Other Industrial Metals & Mining
-WANBURY,Healthcare,Drug Manufacturers - Specialty & Generic
-MOTISONS,Consumer Cyclical,Luxury Goods
 JNKINDIA,Industrials,Specialty Industrial Machinery
+MOTISONS,Consumer Cyclical,Luxury Goods
+WANBURY,Healthcare,Drug Manufacturers - Specialty & Generic
 FMNL,Real Estate,Real Estate Services
 NILASPACES,Real Estate,Real Estate - Development
 HCC,Industrials,Engineering & Construction
 PFOCUS,Communication Services,Entertainment
 MANAKSIA,Industrials,Metal Fabrication
+VAKRANGEE,Technology,Information Technology Services
 VARDMNPOLY,Consumer Cyclical,Textile Manufacturing
 ASHAPURMIN,Basic Materials,Other Industrial Metals & Mining
-VAKRANGEE,Technology,Information Technology Services
 HILTON,Industrials,Metal Fabrication
 SUMIT,Real Estate,Real Estate - Development
 MVGJL,Consumer Cyclical,Luxury Goods
@@ -1973,16 +1931,16 @@ VASWANI,Basic Materials,Steel
 V2RETAIL,Consumer Cyclical,Apparel Retail
 HCG,Healthcare,Medical Care Facilities
 NFL,Basic Materials,Agricultural Inputs
-AAKASH,Energy,Oil & Gas Equipment & Services
 SHANTIGOLD,Consumer Cyclical,Luxury Goods
 OSWALGREEN,Financial Services,Asset Management
+AAKASH,Energy,Oil & Gas Equipment & Services
 NACLIND,Basic Materials,Agricultural Inputs
 UPL,Basic Materials,Agricultural Inputs
 INDIANCARD,Consumer Cyclical,Textile Manufacturing
 EASEMYTRIP,Consumer Cyclical,Travel Services
 S&SPOWER,Industrials,Electrical Equipment & Parts
-MOKSH,Consumer Cyclical,Luxury Goods
 NORBTEAEXP,Consumer Defensive,Farm Products
+MOKSH,Consumer Cyclical,Luxury Goods
 WEWIN,Technology,Information Technology Services
 RAJMET,Basic Materials,Copper
 KRISHIVAL,Consumer Defensive,Packaged Foods
@@ -1995,30 +1953,30 @@ RENUKA,Consumer Defensive,Confectioners
 GTPL,Communication Services,Entertainment
 BALAJEE,Consumer Cyclical,Packaging & Containers
 SINDHUTRAD,Industrials,Conglomerates
-MAHLIFE,Real Estate,Real Estate - Development
 ZENITHEXPO,Consumer Cyclical,Textile Manufacturing
+MAHLIFE,Real Estate,Real Estate - Development
 URJA,Technology,Solar
-ADSL,Technology,Information Technology Services
 INDTERRAIN,Consumer Cyclical,Apparel Retail
+ADSL,Technology,Information Technology Services
 SRGHFL,Financial Services,Mortgage Finance
 BANSALWIRE,Basic Materials,Steel
 SURAJLTD,Basic Materials,Steel
 MEIL,Industrials,Electrical Equipment & Parts
 IFCI,Financial Services,Credit Services
-GENUSPAPER,Basic Materials,Paper & Paper Products
 BESTAGRO,Basic Materials,Agricultural Inputs
+GENUSPAPER,Basic Materials,Paper & Paper Products
 TARC,Real Estate,Real Estate - Development
 CREATIVEYE,Communication Services,Entertainment
 SAURASHCEM,Basic Materials,Building Materials
 DICIND,Basic Materials,Specialty Chemicals
 GLOBUSSPR,Consumer Defensive,Beverages - Wineries & Distilleries
-PODDARMENT,Basic Materials,Specialty Chemicals
 TIRUMALCHM,Basic Materials,Specialty Chemicals
+PODDARMENT,Basic Materials,Specialty Chemicals
 SOMICONVEY,Industrials,Specialty Industrial Machinery
 ASIANTILES,Industrials,Building Products & Equipment
 KANANIIND,Consumer Cyclical,Luxury Goods
-CLEDUCATE,Consumer Defensive,Education & Training Services
 KHANDSE,Financial Services,Capital Markets
+CLEDUCATE,Consumer Defensive,Education & Training Services
 BIOFILCHEM,Healthcare,Drug Manufacturers - Specialty & Generic
 SUNDROP,Consumer Defensive,Packaged Foods
 THANGAMAYL,Consumer Cyclical,Luxury Goods
@@ -2026,67 +1984,59 @@ NAGREEKEXP,Consumer Cyclical,Textile Manufacturing
 BHARATGEAR,Consumer Cyclical,Auto Parts
 TIL,Industrials,Farm & Heavy Construction Machinery
 GLOBE,Consumer Cyclical,Textile Manufacturing
-KHAICHEM,Basic Materials,Agricultural Inputs
 ITI,Technology,Communication Equipment
-STERTOOLS,Industrials,Tools & Accessories
+KHAICHEM,Basic Materials,Agricultural Inputs
 ZUARI,Basic Materials,Agricultural Inputs
 DMCC,Basic Materials,Chemicals
 MAGNUM,Basic Materials,Paper & Paper Products
+STERTOOLS,Industrials,Tools & Accessories
 ESTER,Basic Materials,Specialty Chemicals
 JISLJALEQS,Industrials,Conglomerates
 KOTHARIPRO,Industrials,Conglomerates
 AVROIND,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
-INFOMEDIA,Financial Services,Shell Companies
 INCREDIBLE,Basic Materials,Steel
+INFOMEDIA,Financial Services,Shell Companies
 ORIENTCER,Basic Materials,Specialty Chemicals
 RUCHIRA,Basic Materials,Paper & Paper Products
 ORIENTCEM,Basic Materials,Building Materials
-ISHANCH,Basic Materials,Chemicals
 GODAVARIB,Basic Materials,Chemicals
 RELIABLE,Technology,Information Technology Services
+ISHANCH,Basic Materials,Chemicals
 AMBICAAGAR,Consumer Defensive,Household & Personal Products
 SUTLEJTEX,Consumer Cyclical,Textile Manufacturing
 MAXIND,Healthcare,Medical Care Facilities
 SUNCLAY,Industrials,Metal Fabrication
 COCHINSHIP,Industrials,Aerospace & Defense
 HOMEFIRST,Financial Services,Mortgage Finance
+FORTIS,Healthcare,Medical Care Facilities
 TMB,Financial Services,Banks - Regional
+RVNL,Industrials,Engineering & Construction
 5PAISA,Financial Services,Capital Markets
 ELECTHERM,Basic Materials,Steel
-RVNL,Industrials,Engineering & Construction
 BLUECOAST,Consumer Cyclical,Lodging
 AHLEAST,Consumer Cyclical,Lodging
-MUTHOOTCAP,Financial Services,Credit Services
-KUANTUM,Basic Materials,Paper & Paper Products
-JISLDVREQS,Industrials,Conglomerates
-ACC,Basic Materials,Building Materials
-CCCL,Industrials,Engineering & Construction
-BFUTILITIE,Industrials,Infrastructure Operations
-NAGREEKCAP,Financial Services,Asset Management
-FACT,Basic Materials,Agricultural Inputs
-GATECHDVR,Financial Services,Asset Management
 RECLTD,Financial Services,Credit Services
+SHALBY,Healthcare,Medical Care Facilities
 NIRAJ,Industrials,Engineering & Construction
-ATAM,Industrials,Specialty Industrial Machinery
 RELIGARE,Financial Services,Insurance - Life
 TTL,Consumer Cyclical,Textile Manufacturing
 DCMSIL,Industrials,Industrial Distribution
-SCODATUBES,Basic Materials,Steel
 BOHRAIND,Basic Materials,Agricultural Inputs
+SCODATUBES,Basic Materials,Steel
 EMMBI,Consumer Cyclical,Packaging & Containers
 JUBLCPL,Basic Materials,Specialty Chemicals
 PRAENG,Real Estate,Real Estate - Development
 ARCHIES,Consumer Cyclical,Specialty Retail
 EQUITASBNK,Financial Services,Banks - Regional
 UNITECH,Real Estate,Real Estate - Diversified
-GVPTECH,Technology,Information Technology Services
 RTNINDIA,Consumer Cyclical,Internet Retail
+GVPTECH,Technology,Information Technology Services
 BANARISUG,Consumer Defensive,Confectioners
 NIACL,Financial Services,Insurance - Diversified
-PRABHA,Energy,Oil & Gas E&P
 VIPCLOTHNG,Consumer Cyclical,Apparel Manufacturing
-SVPGLOB,Consumer Cyclical,Textile Manufacturing
+PRABHA,Energy,Oil & Gas E&P
 SINTERCOM,Consumer Cyclical,Auto Parts
+SVPGLOB,Consumer Cyclical,Textile Manufacturing
 PRAXIS,Consumer Cyclical,Specialty Retail
 SALONA,Consumer Cyclical,Textile Manufacturing
 RAJCC,Consumer Defensive,Packaged Foods
@@ -2094,49 +2044,61 @@ GLOSTERLTD,Consumer Cyclical,Textile Manufacturing
 EMBDL,Real Estate,Real Estate - Diversified
 GATECH,Financial Services,Asset Management
 HEMIPROP,Real Estate,Real Estate - Diversified
-CCHHL,Consumer Cyclical,Lodging
 BHANDARI,Consumer Cyclical,Apparel Manufacturing
-RESPONIND,Basic Materials,Specialty Chemicals
+AVL,Consumer Cyclical,Specialty Retail
+CCHHL,Consumer Cyclical,Lodging
 CPEDU,Consumer Defensive,Education & Training Services
+RESPONIND,Basic Materials,Specialty Chemicals
 BAJEL,Utilities,Utilities - Regulated Electric
 PRIMO,Basic Materials,Chemicals
+ROSSARI,Basic Materials,Specialty Chemicals
+RUCHINFRA,Industrials,Specialty Business Services
 BIRLANU,Industrials,Building Products & Equipment
 SHIVAMAUTO,Consumer Cyclical,Auto Parts
 SHEMAROO,Communication Services,Entertainment
-DEVIT,Technology,Information Technology Services
+SANDUMA,Basic Materials,Steel
 DGCONTENT,Communication Services,Internet Content & Information
+DEVIT,Technology,Information Technology Services
+VINATIORGA,Basic Materials,Specialty Chemicals
 SPLIL,Consumer Cyclical,Apparel Manufacturing
+ZUARIIND,Industrials,Conglomerates
 VIVIDHA,Consumer Cyclical,Textile Manufacturing
 DENORA,Industrials,Electrical Equipment & Parts
 ASMS,Technology,Information Technology Services
 TICL,Industrials,Engineering & Construction
-AFCONS,Industrials,Engineering & Construction
+KALPATARU,Real Estate,Real Estate - Development
 TEGA,Industrials,Specialty Industrial Machinery
-COASTCORP,Consumer Defensive,Packaged Foods
+AFCONS,Industrials,Engineering & Construction
 ASHOKAMET,Basic Materials,Steel
+SONATSOFTW,Technology,Information Technology Services
+COASTCORP,Consumer Defensive,Packaged Foods
 ASHIMASYN,Real Estate,Real Estate - Development
-ONIDA,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 TVSHLTD,Consumer Cyclical,Auto Manufacturers
+ONIDA,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 GSS,Technology,Information Technology Services
+ESFL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 DCM,Industrials,Metal Fabrication
 SUMEETINDS,Consumer Cyclical,Textile Manufacturing
 LEXUS,Industrials,Building Products & Equipment
-ESFL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 MONEYBOXX,Financial Services,Credit Services
 MUKANDLTD,Basic Materials,Steel
-SHIVATEX,Consumer Cyclical,Textile Manufacturing
 ADANIENT,Energy,Thermal Coal
+SHIVATEX,Consumer Cyclical,Textile Manufacturing
 ZENITHSTL,Basic Materials,Steel
+SDBL,Consumer Defensive,Beverages - Brewers
+PASHUPATI,Consumer Cyclical,Textile Manufacturing
 PRUDMOULI,Consumer Defensive,Confectioners
 ELITECON,Consumer Defensive,Tobacco
-SDBL,Consumer Defensive,Beverages - Brewers
 XELPMOC,Technology,Information Technology Services
 ODIGMA,Communication Services,Advertising Agencies
 DNAMEDIA,Communication Services,Publishing
-BHAGCHEM,Basic Materials,Agricultural Inputs
+BHARATRAS,Basic Materials,Agricultural Inputs
+NETWORK18,Communication Services,Entertainment
 DREDGECORP,Industrials,Engineering & Construction
 INDOWIND,Utilities,Utilities - Renewable
+BHAGCHEM,Basic Materials,Agricultural Inputs
 HEADSUP,Consumer Cyclical,Apparel Retail
+ABCIND,Consumer Cyclical,Textile Manufacturing
 GENESYS,Technology,Software - Application
 CAMLINFINE,Basic Materials,Specialty Chemicals
 GMRP&UI,Energy,Thermal Coal
@@ -2144,80 +2106,100 @@ GANGAFORGE,Industrials,Metal Fabrication
 MODIRUBBER,Real Estate,Real Estate Services
 DIGITIDE,Industrials,Specialty Business Services
 SHAHALLOYS,Basic Materials,Steel
-ADANIGREEN,Utilities,Utilities - Renewable
 MAHAPEXLTD,Financial Services,Credit Services
+MAITHANALL,Basic Materials,Steel
 ADL,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+ADANIGREEN,Utilities,Utilities - Renewable
+ADFFOODS,Consumer Defensive,Packaged Foods
 SPENCERS,Consumer Cyclical,Department Stores
 WINDMACHIN,Industrials,Specialty Industrial Machinery
-BIGBLOC,Industrials,Building Products & Equipment
 INDIAGLYCO,Basic Materials,Chemicals
 ENIL,Communication Services,Broadcasting
+BIGBLOC,Industrials,Building Products & Equipment
 SEPC,Industrials,Engineering & Construction
 JINDALPOLY,Consumer Cyclical,Packaging & Containers
-SHYAMTEL,Technology,Communication Equipment
 SECURKLOUD,Technology,Software - Application
-CALSOFT,Technology,Software - Application
-UTKARSHBNK,Financial Services,Banks - Regional
+SHYAMTEL,Technology,Communication Equipment
+MUNJALAU,Consumer Cyclical,Auto Parts
+KRIDHANINF,Basic Materials,Steel
 JAYSREETEA,Consumer Defensive,Farm Products
+EMMVEE,Technology,Solar
+INDOAMIN,Basic Materials,Chemicals
+UTKARSHBNK,Financial Services,Banks - Regional
+CALSOFT,Technology,Software - Application
 INDOTHAI,Financial Services,Capital Markets
 SARVESHWAR,Consumer Defensive,Packaged Foods
+GRAVITA,Industrials,Metal Fabrication
+CHOLAHLDNG,Financial Services,Credit Services
 RKDL,Consumer Defensive,Beverages - Wineries & Distilleries
 RPPINFRA,Industrials,Engineering & Construction
 CELEBRITY,Consumer Cyclical,Apparel Manufacturing
-ACL,Basic Materials,Building Materials
 WALCHANNAG,Industrials,Engineering & Construction
-GLFL,Financial Services,Shell Companies
+ACL,Basic Materials,Building Materials
 INDOSTAR,Financial Services,Credit Services
+KRITINUT,Consumer Defensive,Packaged Foods
+GLFL,Financial Services,Shell Companies
 KAKATCEM,Basic Materials,Building Materials
 DELTAMAGNT,Consumer Cyclical,Textile Manufacturing
+RALLIS,Basic Materials,Agricultural Inputs
 ARTNIRMAN,Real Estate,Real Estate - Development
-VIRINCHI,Technology,Software - Application
+VLSFINANCE,Financial Services,Capital Markets
 ABFRL,Consumer Cyclical,Apparel Manufacturing
+VIRINCHI,Technology,Software - Application
 VIPIND,Consumer Cyclical,Footwear & Accessories
 BRNL,Industrials,Infrastructure Operations
-RPOWER,Utilities,Utilities - Independent Power Producers
+LANDMARK,Consumer Cyclical,Auto & Truck Dealerships
 PARASPETRO,Consumer Cyclical,Textile Manufacturing
+RITES,Industrials,Engineering & Construction
+RPOWER,Utilities,Utilities - Independent Power Producers
+ATGL,Utilities,Utilities - Regulated Gas
 MOSCHIP,Technology,Semiconductor Equipment & Materials
 AGRITECH,Consumer Defensive,Farm Products
-SHREDIGCEM,Basic Materials,Building Materials
 ORIENTTECH,Technology,Information Technology Services
-SHREYANIND,Basic Materials,Paper & Paper Products
+SHREDIGCEM,Basic Materials,Building Materials
 MICEL,Technology,Electronic Components
+SHREYANIND,Basic Materials,Paper & Paper Products
+TCI,Industrials,Integrated Freight & Logistics
 PENINLAND,Real Estate,Real Estate - Development
-BANG,Consumer Cyclical,Apparel Manufacturing
+GAYAHWS,Industrials,Infrastructure Operations
 CENTRUM,Financial Services,Financial Conglomerates
+BANG,Consumer Cyclical,Apparel Manufacturing
 BELLACASA,Consumer Cyclical,Textile Manufacturing
-NIPPOBATRY,Industrials,Electrical Equipment & Parts
+BCLIND,Consumer Defensive,Beverages - Wineries & Distilleries
 VMSTMT,Basic Materials,Steel
+NIPPOBATRY,Industrials,Electrical Equipment & Parts
 SUPREMEINF,Industrials,Engineering & Construction
 FISCHER,Healthcare,Medical Devices
+MAANALU,Basic Materials,Aluminum
 ATLASCYCLE,Consumer Cyclical,Leisure
 NEXTMEDIA,Communication Services,Broadcasting
-MAANALU,Basic Materials,Aluminum
 SOLARWORLD,Technology,Solar
 DCAL,Healthcare,Biotechnology
 DCMFINSERV,Financial Services,Credit Services
 SATIA,Basic Materials,Paper & Paper Products
+SARDAEN,Basic Materials,Steel
 BPL,Technology,Consumer Electronics
-NDTV,Communication Services,Broadcasting
+GICHSGFIN,Financial Services,Mortgage Finance
 LAXMICOT,Consumer Cyclical,Textile Manufacturing
-HAVISHA,Consumer Cyclical,Lodging
+NDTV,Communication Services,Broadcasting
 SAMMAANCAP,Financial Services,Mortgage Finance
+HAVISHA,Consumer Cyclical,Lodging
 RADAAN,Communication Services,Entertainment
 MTNL,Communication Services,Telecom Services
 ARIHANTSUP,Real Estate,Real Estate - Development
 GEMAROMA,Basic Materials,Chemicals
 APCL,Basic Materials,Building Materials
 NITIRAJ,Technology,Scientific & Technical Instruments
+VISHWARAJ,Consumer Defensive,Confectioners
 GENCON,Industrials,Engineering & Construction
 SARLAPOLY,Consumer Cyclical,Textile Manufacturing
-NELCO,Technology,Communication Equipment
 ALPHAGEO,Energy,Oil & Gas Equipment & Services
+NELCO,Technology,Communication Equipment
 GOACARBON,Basic Materials,Specialty Chemicals
 TEJASNET,Technology,Communication Equipment
 BCONCEPTS,Consumer Cyclical,Footwear & Accessories
-NIBE,Industrials,Aerospace & Defense
 TRUALT,Energy,Oil & Gas Refining & Marketing
+NIBE,Industrials,Aerospace & Defense
 DELPHIFX,Financial Services,Capital Markets
 VIKASECO,Basic Materials,Specialty Chemicals
 MCLEODRUSS,Consumer Defensive,Packaged Foods
@@ -2227,83 +2209,86 @@ GLOBALVECT,Industrials,Airports & Air Services
 EIFFL,Consumer Defensive,Packaged Foods
 RIIL,Industrials,Engineering & Construction
 HBSL,Financial Services,Capital Markets
-INTENTECH,Technology,Software - Infrastructure
+VIKRAMSOLR,Technology,Solar
 INOXWIND,Industrials,Specialty Industrial Machinery
-OCCLLTD,Basic Materials,Chemicals
+INTENTECH,Technology,Software - Infrastructure
 ASIANENE,Energy,Oil & Gas Equipment & Services
 UFBL,Consumer Cyclical,Restaurants
+OCCLLTD,Basic Materials,Chemicals
 IONEXCHANG,Industrials,Pollution & Treatment Controls
 PALREDTEC,Technology,Consumer Electronics
 KREBSBIO,Healthcare,Drug Manufacturers - Specialty & Generic
-PAVNAIND,Consumer Cyclical,Auto Parts
 TCIFINANCE,Financial Services,Credit Services
 SUVIDHAA,Technology,Information Technology Services
-STANLEY,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+PAVNAIND,Consumer Cyclical,Auto Parts
 PUNJABCHEM,Basic Materials,Chemicals
+STANLEY,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+ONESOURCE,Healthcare,Biotechnology
 PEARLPOLY,Consumer Cyclical,Packaging & Containers
-DANGEE,Consumer Cyclical,Restaurants
 ASTEC,Basic Materials,Agricultural Inputs
+PANSARI,Real Estate,Real Estate - Development
+DANGEE,Consumer Cyclical,Restaurants
+TMPV,Consumer Cyclical,Auto Manufacturers
 TEAMGTY,Financial Services,Asset Management
 IRIS,Technology,Software - Application
-TMPV,Consumer Cyclical,Auto Manufacturers
-ACEINTEG,Industrials,Staffing & Employment Services
 SWELECTES,Technology,Solar
+ACEINTEG,Industrials,Staffing & Employment Services
 CURAA,Technology,Software - Application
 SUPREME,Real Estate,Real Estate - Development
 SURANAT&P,Utilities,Utilities - Independent Power Producers
-IITL,Financial Services,Credit Services
 AROGRANITE,Industrials,Building Products & Equipment
+IITL,Financial Services,Credit Services
 KEEPLEARN,Consumer Defensive,Education & Training Services
-DAVANGERE,Consumer Defensive,Confectioners
-TECILCHEM,Financial Services,Shell Companies
-DISHTV,Communication Services,Entertainment
-EIDPARRY,Basic Materials,Agricultural Inputs
-JIOFIN,Financial Services,Asset Management
-KAYNES,Technology,Electronic Components
 JITFINFRA,Industrials,Engineering & Construction
+JKIL,Industrials,Engineering & Construction
+KAYNES,Technology,Electronic Components
 MHRIL,Consumer Cyclical,Resorts & Casinos
 EUROBOND,Industrials,Building Products & Equipment
 ESSENTIA,Consumer Defensive,Food Distribution
-DUCON,Industrials,Specialty Industrial Machinery
 RICOAUTO,Consumer Cyclical,Auto Parts
+DUCON,Industrials,Specialty Industrial Machinery
+BAJAJHIND,Consumer Defensive,Confectioners
 CIFL,Financial Services,Credit Services
 PRITI,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
+JUBLFOOD,Consumer Cyclical,Restaurants
 EPACK,Consumer Cyclical,"Furnishings, Fixtures & Appliances"
 FINOPB,Financial Services,Banks - Regional
-RAJTV,Communication Services,Broadcasting
 FILATFASH,Consumer Cyclical,Apparel Manufacturing
+MCLOUD,Technology,Information Technology Services
 OSWALPUMPS,Industrials,Electrical Equipment & Parts
-SGIL,Industrials,Metal Fabrication
+RAJTV,Communication Services,Broadcasting
 MUKTAARTS,Communication Services,Entertainment
+SGIL,Industrials,Metal Fabrication
 NIBL,Industrials,Tools & Accessories
 RAMASTEEL,Basic Materials,Steel
+VIPULLTD,Real Estate,Real Estate - Diversified
 SHYAMCENT,Basic Materials,Steel
 VPRPL,Industrials,Engineering & Construction
-VIPULLTD,Real Estate,Real Estate - Diversified
 AAATECH,Technology,Information Technology Services
+IMAGICAA,Communication Services,Entertainment
 VLEGOV,Technology,Information Technology Services
 HEALTHX,Healthcare,Pharmaceutical Retailers
 AKG,Industrials,Industrial Distribution
 AKASH,Industrials,Engineering & Construction
 AJOONI,Consumer Defensive,Packaged Foods
 VGL,Consumer Cyclical,Textile Manufacturing
-LFIC,Financial Services,Asset Management
 NOVAAGRI,Basic Materials,Agricultural Inputs
-RNBDENIMS,Consumer Cyclical,Textile Manufacturing
+LFIC,Financial Services,Asset Management
 RITCO,Industrials,Integrated Freight & Logistics
+RNBDENIMS,Consumer Cyclical,Textile Manufacturing
 CEWATER,Utilities,Utilities - Regulated Water
 PVSL,Consumer Cyclical,Auto & Truck Dealerships
-SPANDANA,Financial Services,Credit Services
 SPIC,Basic Materials,Agricultural Inputs
+SPANDANA,Financial Services,Credit Services
 KAMOPAINTS,Basic Materials,Steel
-ORIENTPPR,Basic Materials,Paper & Paper Products
 FIRSTCRY,Consumer Cyclical,Internet Retail
 ORISSAMINE,Basic Materials,Steel
+ORIENTPPR,Basic Materials,Paper & Paper Products
 MOHITIND,Consumer Cyclical,Textile Manufacturing
 MAMATA,Industrials,Specialty Industrial Machinery
 HGS,Industrials,Specialty Business Services
 HGM,Technology,Information Technology Services
 TRACXN,Technology,Software - Application
-HERANBA,Basic Materials,Agricultural Inputs
 TVSELECT,Technology,Computer Hardware
+HERANBA,Basic Materials,Agricultural Inputs
 OSWALAGRO,Real Estate,Real Estate - Development
