@@ -1,10 +1,10 @@
 signal_type,horizon_bucket,signals,win_rate,avg_return,median_return,best_return,worst_return
 52W Low Opportunity,15D,3271,22.26,-3.27,-3.73,132.71,-51.03
-52W Low Opportunity,1D,1028,50.29,0.25,0.02,19.99,-19.98
+52W Low Opportunity,1D,1027,50.24,0.25,0.02,19.99,-19.98
 52W Low Opportunity,30D,11086,26.23,-4.06,-4.64,134.14,-81.79
 52W Low Opportunity,60D+,33398,33.83,-4.31,-4.96,102.7,-91.54
 Avoid / Risky,15D,6602,76.48,-3.54,-4.03,132.71,-51.03
-Avoid / Risky,1D,1871,46.71,0.22,0.07,20.0,-20.0
+Avoid / Risky,1D,1870,46.74,0.22,0.07,20.0,-20.0
 Avoid / Risky,30D,26029,74.52,-4.69,-5.4,134.14,-93.72
 Avoid / Risky,60D+,80326,69.28,-5.24,-6.7,664.23,-93.3
 High Conviction,15D,101,48.51,-0.08,-0.46,21.74,-25.06
@@ -40,7 +40,7 @@ Strong Fundamentals,1D,714,52.24,0.22,0.1,15.17,-94.03
 Strong Fundamentals,30D,8547,39.57,-0.88,-2.32,73.4,-93.52
 Strong Fundamentals,60D+,4295,40.26,-2.45,-2.83,53.96,-87.77
 Swing Candidate,15D,639,24.88,-2.76,-3.38,46.02,-24.98
-Swing Candidate,1D,371,50.67,0.47,0.03,19.99,-19.98
+Swing Candidate,1D,370,50.54,0.46,0.02,19.99,-19.98
 Swing Candidate,30D,2034,26.25,-4.09,-4.61,134.14,-80.35
 Swing Candidate,60D+,11372,36.74,-3.37,-4.06,657.62,-91.62
 Top Final Conviction,15D,96,47.92,-0.34,-0.54,18.07,-25.06
