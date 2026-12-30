@@ -1,70 +1,70 @@
 signal_type,horizon_bucket,signals,win_rate,avg_return,median_return,best_return,worst_return
-52W Low Opportunity,15D,825,18.67,-4.33,-4.28,102.0,-49.72
-52W Low Opportunity,1D,2108,40.8,-0.38,-0.23,67.1,-35.13
-52W Low Opportunity,30D,10751,22.57,-3.37,-5.14,1144.12,-82.3
-52W Low Opportunity,3D,11,18.18,-2.08,-1.09,1.09,-10.96
-52W Low Opportunity,60D+,34212,30.62,-3.71,-5.62,1221.88,-91.66
-52W Low Opportunity,7D,2025,34.07,-1.04,-0.94,23.87,-44.47
-Avoid / Risky,15D,1673,81.17,-4.33,-4.77,931.71,-57.4
-Avoid / Risky,1D,4762,57.81,-0.34,-0.3,850.56,-42.39
-Avoid / Risky,30D,23355,76.99,-4.72,-5.62,1144.12,-94.39
-Avoid / Risky,3D,13,84.62,-1.85,-0.8,1.09,-10.96
-Avoid / Risky,60D+,81642,71.81,-5.57,-7.31,1221.88,-94.12
-Avoid / Risky,7D,3690,66.07,-1.25,-1.1,39.15,-44.57
-High Conviction,15D,19,36.84,-3.02,-1.4,16.34,-43.28
-High Conviction,1D,1,100.0,4.31,4.31,4.31,4.31
-High Conviction,30D,240,59.58,2.77,1.83,38.44,-43.98
-High Conviction,60D+,163,46.63,-3.66,-0.53,35.77,-94.51
-High Conviction,7D,46,50.0,-0.35,0.1,11.74,-15.29
-Low Risk Quality,15D,247,42.51,-2.15,-1.15,36.01,-95.12
-Low Risk Quality,1D,10,80.0,0.81,0.97,4.32,-3.66
-Low Risk Quality,30D,3079,49.79,-0.36,-0.07,44.7,-95.08
-Low Risk Quality,3D,6,66.67,0.22,0.68,4.32,-3.66
-Low Risk Quality,60D+,3699,39.77,-5.45,-4.43,44.32,-94.51
-Low Risk Quality,7D,400,45.75,-1.35,-0.22,14.08,-94.94
-Near 52W High Momentum,15D,421,38.48,-2.76,-1.4,36.01,-95.12
-Near 52W High Momentum,1D,596,44.13,-0.87,-0.29,16.05,-42.39
-Near 52W High Momentum,30D,5796,42.7,-1.93,-1.74,47.66,-95.08
-Near 52W High Momentum,3D,9,44.44,-3.79,-1.15,4.32,-32.66
-Near 52W High Momentum,60D+,15661,35.96,-5.85,-6.87,71.19,-94.72
-Near 52W High Momentum,7D,650,38.46,-1.87,-0.86,17.07,-94.94
-Range Accumulation Zone,15D,1118,18.43,-4.43,-4.5,41.3,-46.5
-Range Accumulation Zone,1D,2712,41.81,-0.27,-0.2,67.1,-20.57
-Range Accumulation Zone,30D,14577,21.4,-5.28,-5.44,63.09,-82.72
-Range Accumulation Zone,3D,12,16.67,-1.09,-0.74,1.09,-3.51
-Range Accumulation Zone,60D+,54126,27.3,-5.67,-7.08,1126.09,-91.77
-Range Accumulation Zone,7D,2620,32.67,-1.01,-1.02,39.15,-27.93
-Range Breakdown Risk,15D,48,81.25,-4.77,-4.08,9.41,-18.85
-Range Breakdown Risk,1D,181,53.04,-0.2,-0.16,9.12,-20.12
-Range Breakdown Risk,30D,507,73.57,-5.69,-5.75,47.79,-56.86
-Range Breakdown Risk,60D+,4080,66.13,-2.52,-4.72,1091.55,-84.88
-Range Breakdown Risk,7D,215,56.74,-0.29,-0.52,25.47,-24.97
-Range Profit Booking Zone,15D,325,64.0,-2.49,-1.7,50.94,-95.12
-Range Profit Booking Zone,1D,549,49.91,1.31,0.01,850.56,-31.09
-Range Profit Booking Zone,30D,3916,57.05,-1.33,-1.64,57.12,-94.87
-Range Profit Booking Zone,3D,14,50.0,-0.38,-0.02,4.32,-4.86
-Range Profit Booking Zone,60D+,14211,65.99,-5.09,-7.11,572.87,-94.51
-Range Profit Booking Zone,7D,561,59.0,-1.19,-0.63,17.07,-94.94
-Relative Strength Leader,15D,63,38.1,-6.24,-4.54,16.34,-51.95
-Relative Strength Leader,1D,95,34.74,-2.05,-0.86,15.44,-41.65
-Relative Strength Leader,30D,731,50.07,-1.87,0.1,45.81,-52.46
-Relative Strength Leader,60D+,3935,27.29,-11.53,-14.79,72.13,-94.72
-Relative Strength Leader,7D,120,33.33,-3.05,-0.9,17.07,-42.33
-Strong Fundamentals,15D,700,27.0,-3.29,-3.65,36.01,-95.12
-Strong Fundamentals,1D,22,68.18,0.22,0.48,4.32,-3.66
-Strong Fundamentals,30D,8431,34.62,-2.21,-3.44,81.48,-95.08
-Strong Fundamentals,3D,11,54.55,-0.35,0.04,4.32,-3.66
-Strong Fundamentals,60D+,6355,36.99,-3.45,-3.94,79.23,-94.51
-Strong Fundamentals,7D,1417,33.24,-1.27,-1.01,14.46,-94.94
-Swing Candidate,15D,179,19.55,-3.57,-3.81,46.37,-36.94
-Swing Candidate,1D,503,47.71,-0.27,-0.03,13.73,-35.13
-Swing Candidate,30D,2110,23.93,-4.35,-4.97,1144.12,-80.98
-Swing Candidate,3D,2,0.0,-2.16,-2.16,-1.69,-2.62
-Swing Candidate,60D+,11152,33.8,-3.43,-4.89,1091.55,-91.74
-Swing Candidate,7D,637,36.73,-0.98,-0.9,23.87,-39.5
-Top Final Conviction,15D,24,41.67,-2.73,-1.16,16.34,-43.28
-Top Final Conviction,1D,50,54.0,-0.95,0.26,7.21,-32.66
-Top Final Conviction,30D,362,54.7,1.81,1.06,38.44,-94.39
-Top Final Conviction,3D,25,36.0,-1.89,-0.66,4.32,-32.66
-Top Final Conviction,60D+,1264,37.1,-8.23,-7.29,43.13,-94.51
-Top Final Conviction,7D,75,37.33,-2.53,-0.92,11.74,-94.94
+52W Low Opportunity,15D,825,12.12,-6.44,-6.28,102.0,-49.03
+52W Low Opportunity,1D,2104,14.88,-2.6,-2.49,68.09,-34.25
+52W Low Opportunity,30D,10751,16.63,-5.23,-7.01,1252.94,-83.05
+52W Low Opportunity,3D,11,18.18,-4.08,-3.17,0.42,-14.06
+52W Low Opportunity,60D+,34212,25.71,-5.51,-7.5,1337.5,-91.79
+52W Low Opportunity,7D,2023,17.1,-3.26,-2.99,18.87,-43.71
+Avoid / Risky,15D,1673,86.37,-6.21,-6.7,1021.95,-57.4
+Avoid / Risky,1D,4758,80.31,-2.28,-2.32,933.71,-42.39
+Avoid / Risky,30D,23355,82.38,-6.6,-7.54,1252.94,-94.32
+Avoid / Risky,3D,13,84.62,-3.82,-3.01,0.42,-14.06
+Avoid / Risky,60D+,81642,75.73,-7.4,-9.1,1337.5,-94.04
+Avoid / Risky,7D,3688,80.99,-3.29,-3.06,39.97,-44.57
+High Conviction,15D,19,21.05,-4.63,-4.32,10.98,-45.08
+High Conviction,1D,1,0.0,-1.36,-1.36,-1.36,-1.36
+High Conviction,30D,240,56.67,1.04,0.82,32.07,-45.76
+High Conviction,60D+,163,43.56,-5.17,-1.55,36.75,-94.44
+High Conviction,7D,46,39.13,-1.95,-1.64,8.92,-14.22
+Low Risk Quality,15D,247,36.03,-3.74,-3.0,30.2,-95.06
+Low Risk Quality,1D,10,0.0,-2.36,-1.6,-0.77,-7.58
+Low Risk Quality,30D,3079,43.94,-1.91,-2.0,38.04,-95.02
+Low Risk Quality,3D,6,0.0,-2.55,-1.54,-0.77,-7.58
+Low Risk Quality,60D+,3699,35.77,-6.81,-5.83,46.04,-94.45
+Low Risk Quality,7D,400,30.75,-2.98,-1.98,12.79,-94.88
+Near 52W High Momentum,15D,421,33.25,-4.26,-3.17,30.2,-95.06
+Near 52W High Momentum,1D,596,29.87,-2.16,-1.54,16.74,-42.39
+Near 52W High Momentum,30D,5796,37.82,-3.43,-3.39,47.91,-95.02
+Near 52W High Momentum,3D,9,0.0,-6.22,-3.26,-0.73,-31.23
+Near 52W High Momentum,60D+,15661,33.22,-7.28,-8.14,66.73,-94.65
+Near 52W High Momentum,7D,650,27.85,-3.25,-2.38,17.26,-94.88
+Range Accumulation Zone,15D,1118,12.97,-6.37,-6.25,42.13,-46.5
+Range Accumulation Zone,1D,2712,16.26,-2.28,-2.25,68.09,-23.17
+Range Accumulation Zone,30D,14577,15.98,-7.19,-7.37,59.8,-83.45
+Range Accumulation Zone,3D,12,16.67,-2.97,-2.44,0.42,-11.26
+Range Accumulation Zone,60D+,54126,23.03,-7.56,-8.93,1233.33,-91.9
+Range Accumulation Zone,7D,2620,17.1,-2.98,-2.89,39.97,-38.54
+Range Breakdown Risk,15D,48,91.67,-6.73,-5.72,4.52,-22.77
+Range Breakdown Risk,1D,181,79.01,-2.93,-2.59,6.8,-31.88
+Range Breakdown Risk,30D,507,79.68,-7.85,-7.73,48.66,-56.86
+Range Breakdown Risk,60D+,4080,71.57,-4.49,-6.95,1195.77,-84.88
+Range Breakdown Risk,7D,215,76.28,-2.58,-2.74,28.02,-23.34
+Range Profit Booking Zone,15D,325,69.85,-3.92,-3.5,42.28,-95.06
+Range Profit Booking Zone,1D,549,68.31,0.12,-1.26,933.71,-31.97
+Range Profit Booking Zone,30D,3916,62.72,-2.82,-3.22,56.66,-94.81
+Range Profit Booking Zone,3D,14,92.86,-2.6,-1.79,0.16,-7.58
+Range Profit Booking Zone,60D+,14211,68.68,-6.52,-8.23,554.45,-94.45
+Range Profit Booking Zone,7D,561,70.23,-2.54,-2.16,17.26,-94.88
+Relative Strength Leader,15D,63,30.16,-7.74,-6.17,14.13,-51.95
+Relative Strength Leader,1D,95,29.47,-3.04,-2.54,15.63,-41.65
+Relative Strength Leader,30D,731,45.42,-3.32,-1.64,45.38,-52.46
+Relative Strength Leader,60D+,3935,24.65,-13.32,-16.12,64.2,-94.65
+Relative Strength Leader,7D,120,28.33,-4.31,-2.4,17.26,-42.33
+Strong Fundamentals,15D,700,21.43,-5.1,-5.36,30.2,-95.06
+Strong Fundamentals,1D,22,13.64,-2.64,-1.6,0.42,-11.26
+Strong Fundamentals,30D,8431,29.33,-4.01,-4.99,69.87,-95.02
+Strong Fundamentals,3D,11,9.09,-3.19,-1.72,0.42,-11.26
+Strong Fundamentals,60D+,6355,31.96,-5.28,-5.51,67.78,-94.45
+Strong Fundamentals,7D,1417,20.47,-3.17,-2.74,14.04,-94.88
+Swing Candidate,15D,179,12.29,-5.45,-5.22,32.54,-39.23
+Swing Candidate,1D,501,18.76,-2.67,-2.38,20.0,-34.25
+Swing Candidate,30D,2110,17.25,-6.47,-6.82,1252.94,-81.79
+Swing Candidate,3D,2,0.0,-4.52,-4.52,-3.17,-5.86
+Swing Candidate,60D+,11152,28.86,-5.25,-6.87,1195.77,-91.87
+Swing Candidate,7D,635,19.21,-3.25,-3.15,19.02,-38.67
+Top Final Conviction,15D,24,25.0,-4.37,-3.91,10.98,-45.08
+Top Final Conviction,1D,50,20.0,-2.98,-1.87,5.99,-31.23
+Top Final Conviction,30D,362,50.28,0.13,0.06,32.07,-94.32
+Top Final Conviction,3D,25,12.0,-3.88,-1.86,0.42,-31.23
+Top Final Conviction,60D+,1264,32.99,-9.77,-9.09,45.12,-94.45
+Top Final Conviction,7D,75,22.67,-4.35,-3.11,8.92,-94.88
