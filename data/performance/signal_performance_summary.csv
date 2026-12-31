@@ -1,14 +1,14 @@
 signal_type,horizon_bucket,signals,win_rate,avg_return,median_return,best_return,worst_return
-52W Low Opportunity,1D,2226,46.95,-0.3,-0.14,26.0,-24.12
+52W Low Opportunity,1D,2223,46.96,-0.31,-0.14,26.0,-24.12
 52W Low Opportunity,30D,11572,18.86,-4.77,-6.26,1216.18,-84.15
-52W Low Opportunity,3D,1045,22.39,-2.57,-2.39,46.43,-35.7
+52W Low Opportunity,3D,1044,22.41,-2.56,-2.38,46.43,-35.7
 52W Low Opportunity,60D+,33742,27.63,-4.87,-6.85,1298.44,-91.86
-52W Low Opportunity,7D,2036,23.72,-2.63,-2.28,24.17,-44.96
-Avoid / Risky,1D,4760,50.88,-0.27,-0.06,26.0,-47.76
+52W Low Opportunity,7D,2034,23.75,-2.63,-2.28,24.17,-44.96
+Avoid / Risky,1D,4757,50.87,-0.27,-0.06,26.0,-47.76
 Avoid / Risky,30D,25014,80.57,-5.98,-6.83,1216.18,-94.22
-Avoid / Risky,3D,2375,72.55,-1.91,-2.06,905.62,-51.12
+Avoid / Risky,3D,2374,72.54,-1.91,-2.06,905.62,-51.12
 Avoid / Risky,60D+,80322,74.14,-6.68,-8.45,1298.44,-93.94
-Avoid / Risky,7D,3701,74.41,-2.63,-2.3,38.17,-47.33
+Avoid / Risky,7D,3699,74.4,-2.63,-2.3,38.17,-47.33
 High Conviction,1D,1,100.0,0.62,0.62,0.62,0.62
 High Conviction,30D,259,57.53,1.33,1.8,26.22,-48.47
 High Conviction,60D+,161,49.69,-3.68,-0.28,31.22,-94.35
@@ -48,11 +48,11 @@ Strong Fundamentals,30D,9131,31.94,-3.18,-4.14,76.13,-94.98
 Strong Fundamentals,3D,11,36.36,-1.67,-0.47,1.78,-9.85
 Strong Fundamentals,60D+,6305,35.1,-4.1,-4.59,73.95,-94.35
 Strong Fundamentals,7D,1428,28.99,-2.23,-1.87,18.11,-94.78
-Swing Candidate,1D,841,56.48,-0.02,0.32,26.0,-24.12
+Swing Candidate,1D,840,56.43,-0.02,0.32,26.0,-24.12
 Swing Candidate,30D,2287,19.85,-5.9,-6.1,1216.18,-82.96
-Swing Candidate,3D,226,22.57,-2.43,-2.17,18.11,-35.7
+Swing Candidate,3D,225,22.67,-2.42,-2.16,18.11,-35.7
 Swing Candidate,60D+,11039,31.26,-4.67,-6.36,1160.56,-91.94
-Swing Candidate,7D,639,25.67,-2.65,-2.56,24.17,-40.03
+Swing Candidate,7D,637,25.75,-2.66,-2.56,24.17,-40.03
 Top Final Conviction,1D,50,54.0,-0.6,0.18,10.82,-24.96
 Top Final Conviction,30D,386,52.07,0.65,0.48,26.92,-94.22
 Top Final Conviction,3D,25,36.0,-1.65,-0.82,10.99,-29.96
